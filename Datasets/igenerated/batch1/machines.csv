@@ -1,0 +1,31 @@
+machine_id,production_line,type,capacity_units_per_hour,installation_date,last_maintenance_date,maintenance_interval_days,status
+M1,L01,CNC Mill,90,2018-08-16,2026-06-25,180,Under Maintenance
+M2,L02,Drilling Machine,120,2018-12-12,2026-11-16,30,Under Maintenance
+M3,L03,Injection Molding Machine,150,2021-11-24,2026-11-13,30,Under Maintenance
+M4,L04,CNC Mill,180,2022-04-23,2026-10-15,180,Under Maintenance
+M5,L05,Injection Molding Machine,240,2023-01-04,2026-11-22,90,Operational
+M6,L06,CNC Mill,120,2016-10-12,2026-08-31,180,Operational
+M7,L07,Drilling Machine,180,2015-09-27,2026-10-21,90,Operational
+M8,L08,Injection Molding Machine,240,2018-09-27,2026-11-27,60,Operational
+M9,L09,Drilling Machine,120,2021-09-03,2026-10-18,60,Idle
+M10,L10,Welding Station,150,2016-01-18,2026-06-20,180,Under Maintenance
+M11,L01,Assembly Machine,90,2017-02-25,2026-11-04,120,Operational
+M12,L02,CNC Mill,180,2015-06-04,2026-06-16,180,Operational
+M13,L03,Drilling Machine,150,2016-11-09,2026-08-12,180,Operational
+M14,L04,Assembly Machine,120,2017-08-16,2026-09-25,120,Under Maintenance
+M15,L05,Conveyor Line,150,2020-03-06,2026-06-28,120,Under Maintenance
+M16,L06,Welding Station,150,2017-10-21,2026-11-29,60,Operational
+M17,L07,CNC Mill,150,2015-12-10,2026-11-12,90,Under Maintenance
+M18,L08,Drilling Machine,150,2018-12-02,2026-08-05,120,Operational
+M19,L09,Drilling Machine,240,2015-04-26,2026-08-23,60,Operational
+M20,L10,Packaging Machine,150,2023-07-06,2026-10-18,60,Breakdown
+M21,L01,Packaging Machine,60,2023-02-26,2026-03-29,180,Operational
+M22,L02,Drilling Machine,150,2020-02-16,2026-05-27,180,Breakdown
+M23,L03,Injection Molding Machine,120,2019-10-25,2026-12-02,90,Operational
+M24,L04,Injection Molding Machine,180,2015-10-05,2026-09-26,90,Under Maintenance
+M25,L05,CNC Mill,60,2017-11-04,2026-08-31,90,Operational
+M26,L06,CNC Mill,180,2016-06-30,2026-11-27,90,Operational
+M27,L07,Conveyor Line,90,2022-01-31,2026-11-09,120,Operational
+M28,L08,CNC Mill,180,2015-06-21,2026-11-12,60,Operational
+M29,L09,Conveyor Line,60,2018-03-17,2026-08-18,60,Operational
+M30,L10,Assembly Machine,150,2019-05-03,2026-10-20,120,Under Maintenance

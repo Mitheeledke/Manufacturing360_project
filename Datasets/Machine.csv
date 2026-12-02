@@ -1,0 +1,1001 @@
+machine_id,production_line,type,capacity,installation_date,maintenance_interval_days,last_maintenance_date,status
+M1,L05,Drilling Machine,180,8/7/2018,60,2026-08-09,Operational
+M2,L09,Assembly Machine,90,14/10/2020,120,2026-05-21,Under Maintenance
+M3,L04,Assembly Machine,120,22/11/2022,90,2026-09-16,Operational
+M4,L02,Textile Cutting Machine,90,18/4/2023,30,2026-10-30,Operational
+M5,L02,Textile Cutting Machine,90,16/1/2015,90,2026-11-07,Operational
+M6,L08,Hydraulic Press,60,18/6/2024,30,2026-10-17,Operational
+M7,L09,Injection Molding Machine,120,16/2/2016,60,2026-06-19,Operational
+M8,L03,Soldering Machine,60,21/12/2019,30,2026-11-04,Operational
+M9,L03,PCB Assembly Machine,90,30/9/2017,60,2026-06-14,Operational
+M10,L07,Liquid Filling Machine,30,25/11/2019,60,2026-11-27,Operational
+M11,L03,PCB Assembly Machine,60,11/4/2015,90,2026-06-02,Operational
+M12,L03,Electronic Assembly Machine,60,10/9/2019,90,2026-05-23,Operational
+M13,L03,Electronic Assembly Machine,60,4/6/2023,30,2026-07-06,Operational
+M14,L03,Electronic Assembly Machine,60,24/5/2017,30,2026-09-28,Operational
+M15,L03,Electronic Assembly Machine,30,27/11/2024,60,2026-08-21,Under Maintenance
+M16,L06,Welding Machine,30,8/1/2023,90,2026-11-23,Operational
+M17,L08,Hydraulic Press,90,16/12/2015,90,2026-08-23,Operational
+M18,L02,Weaving Machine,30,23/5/2023,60,2026-05-29,Operational
+M19,L10,Printing Machine,90,27/7/2024,90,2026-11-15,Breakdown
+M20,L01,Industrial Mixer,15,11/6/2023,30,2026-09-08,Idle
+M21,L01,Industrial Mixer,30,22/7/2018,60,2026-06-11,Operational
+M22,L08,CNC Machine,30,6/11/2023,60,2026-07-10,Operational
+M23,L01,Food Packaging Machine,60,19/10/2018,60,2026-06-25,Operational
+M24,L10,Binding Machine,60,13/7/2017,180,2026-09-25,Operational
+M25,L05,Wood Cutting Machine,90,19/5/2016,180,2026-11-11,Operational
+M26,L01,Conveyor,30,14/11/2021,60,2026-10-05,Operational
+M27,L06,Metal Cutting Machine,90,31/7/2021,90,2026-06-20,Operational
+M28,L01,Food Packaging Machine,60,17/2/2024,15,2026-06-12,Operational
+M29,L07,Liquid Filling Machine,30,20/8/2016,30,2026-05-21,Under Maintenance
+M30,L10,Binding Machine,180,10/11/2015,180,2026-06-02,Operational
+M31,L10,Printing Machine,180,1/5/2024,60,2026-11-27,Operational
+M32,L04,Injection Molding Machine,120,27/5/2020,90,2026-06-07,Operational
+M33,L09,Assembly Machine,120,6/7/2024,120,2026-06-03,Idle
+M34,L01,Food Filling Machine,60,7/1/2016,60,2026-07-19,Breakdown
+M35,L10,Binding Machine,90,31/1/2016,60,2026-08-10,Operational
+M36,L06,Molding Machine,60,12/10/2024,30,2026-11-08,Breakdown
+M37,L03,PCB Assembly Machine,30,10/8/2017,60,2026-09-06,Operational
+M38,L09,Assembly Machine,120,2/5/2018,120,2026-11-02,Operational
+M39,L02,Sewing Machine,60,16/4/2025,30,2026-11-27,Idle
+M40,L01,Food Filling Machine,60,2/6/2024,30,2026-11-18,Operational
+M41,L01,Food Packaging Machine,30,20/5/2024,30,2026-06-21,Idle
+M42,L05,Drilling Machine,90,29/12/2017,60,2026-06-27,Operational
+M43,L10,Paper Cutting Machine,60,31/12/2018,60,2026-06-11,Breakdown
+M44,L05,Drilling Machine,60,4/10/2024,180,2026-06-26,Operational
+M45,L03,PCB Assembly Machine,30,18/9/2016,90,2026-11-21,Operational
+M46,L03,Soldering Machine,60,8/1/2018,90,2026-09-10,Operational
+M47,L06,Welding Machine,60,17/7/2025,30,2026-07-26,Operational
+M48,L07,Blending Machine,15,21/9/2015,60,2026-08-01,Breakdown
+M49,L09,Packaging Machine,90,13/9/2016,90,2026-06-17,Operational
+M50,L10,Printing Machine,90,9/9/2019,60,2026-06-01,Operational
+M51,L09,Packaging Machine,120,10/11/2025,60,2026-10-25,Operational
+M52,L09,Packaging Machine,120,31/5/2017,90,2026-10-29,Operational
+M53,L08,CNC Machine,90,5/5/2024,60,2026-06-09,Operational
+M54,L03,Soldering Machine,60,12/1/2015,30,2026-06-23,Breakdown
+M55,L05,Wood Cutting Machine,60,13/5/2021,90,2026-07-14,Under Maintenance
+M56,L04,Metal Press,90,23/6/2024,60,2026-05-16,Operational
+M57,L05,Wood Cutting Machine,90,27/8/2020,180,2026-06-18,Operational
+M58,L06,Metal Cutting Machine,30,5/6/2018,60,2026-07-19,Operational
+M59,L07,Blending Machine,15,1/10/2020,30,2026-05-20,Operational
+M60,L01,Industrial Mixer,60,21/12/2018,15,2026-10-21,Operational
+M61,L07,Liquid Filling Machine,60,2/3/2019,30,2026-10-23,Operational
+M62,L01,Food Packaging Machine,30,23/9/2019,15,2026-06-12,Breakdown
+M63,L06,Molding Machine,60,31/3/2019,60,2026-10-07,Operational
+M64,L03,Soldering Machine,60,18/12/2023,60,2026-07-27,Operational
+M65,L07,Blending Machine,30,8/12/2021,30,2026-08-06,Under Maintenance
+M66,L08,Grinding Machine,90,18/9/2021,60,2026-08-29,Operational
+M67,L03,Electronic Assembly Machine,60,1/10/2016,30,2026-08-16,Operational
+M68,L06,Molding Machine,30,21/6/2025,90,2026-07-10,Operational
+M69,L07,Blending Machine,60,5/3/2015,60,2026-11-20,Operational
+M70,L02,Sewing Machine,30,28/11/2025,30,2026-07-19,Operational
+M71,L02,Knitting Machine,90,17/12/2024,60,2026-08-13,Operational
+M72,L09,Packaging Machine,60,8/10/2019,120,2026-06-28,Operational
+M73,L05,CNC Router,90,8/10/2025,90,2026-06-18,Under Maintenance
+M74,L07,Blending Machine,30,25/7/2023,30,2026-06-05,Operational
+M75,L08,Hydraulic Press,90,11/3/2020,90,2026-11-23,Operational
+M76,L07,Blending Machine,15,27/7/2023,30,2026-10-23,Under Maintenance
+M77,L10,Paper Cutting Machine,90,11/12/2023,60,2026-10-16,Breakdown
+M78,L07,Liquid Filling Machine,60,31/1/2019,30,2026-09-08,Idle
+M79,L05,Drilling Machine,180,9/4/2021,180,2026-06-06,Operational
+M80,L01,Industrial Mixer,15,20/7/2025,30,2026-09-03,Idle
+M81,L06,Molding Machine,90,23/1/2020,60,2026-09-16,Operational
+M82,L05,CNC Router,180,26/6/2015,180,2026-07-04,Operational
+M83,L08,Grinding Machine,30,14/12/2021,60,2026-09-07,Under Maintenance
+M84,L05,Drilling Machine,60,29/3/2021,180,2026-11-25,Operational
+M85,L06,Molding Machine,30,10/8/2021,90,2026-07-02,Operational
+M86,L01,Conveyor,30,23/6/2020,30,2026-11-20,Operational
+M87,L02,Knitting Machine,60,8/12/2024,90,2026-08-27,Under Maintenance
+M88,L10,Printing Machine,90,10/9/2019,90,2026-07-08,Operational
+M89,L08,Grinding Machine,90,6/1/2022,30,2026-09-02,Operational
+M90,L03,PCB Assembly Machine,90,18/3/2023,30,2026-10-03,Operational
+M91,L05,CNC Router,60,9/6/2018,60,2026-05-19,Breakdown
+M92,L10,Printing Machine,180,23/12/2020,90,2026-06-28,Operational
+M93,L08,CNC Machine,90,30/3/2024,30,2026-09-19,Operational
+M94,L01,Food Filling Machine,15,12/3/2021,15,2026-08-11,Operational
+M95,L04,Assembly Machine,60,25/8/2023,120,2026-10-09,Breakdown
+M96,L08,CNC Machine,60,1/10/2020,90,2026-10-05,Idle
+M97,L04,Metal Press,60,12/11/2017,120,2026-09-22,Operational
+M98,L08,Hydraulic Press,60,17/6/2023,90,2026-09-15,Operational
+M99,L10,Paper Cutting Machine,180,17/2/2022,180,2026-10-11,Operational
+M100,L08,CNC Machine,90,28/8/2023,60,2026-06-28,Operational
+M101,L02,Sewing Machine,90,12/5/2016,30,2026-07-13,Operational
+M102,L09,Injection Molding Machine,90,24/1/2022,90,2026-06-05,Operational
+M103,L05,Drilling Machine,90,30/5/2021,180,2026-09-01,Operational
+M104,L05,Drilling Machine,90,16/6/2023,90,2026-08-31,Operational
+M105,L05,CNC Router,180,20/1/2019,60,2026-07-23,Operational
+M106,L02,Weaving Machine,60,17/11/2024,90,2026-11-20,Operational
+M107,L06,Metal Cutting Machine,30,23/12/2021,60,2026-06-26,Operational
+M108,L05,Drilling Machine,90,5/7/2017,60,2026-09-20,Under Maintenance
+M109,L05,Wood Cutting Machine,60,30/7/2017,180,2026-05-22,Breakdown
+M110,L04,Assembly Machine,90,2/3/2017,60,2026-08-13,Under Maintenance
+M111,L08,CNC Machine,90,14/3/2017,30,2026-09-16,Operational
+M112,L08,CNC Machine,90,15/8/2023,90,2026-11-24,Operational
+M113,L02,Textile Cutting Machine,30,12/10/2025,60,2026-05-28,Breakdown
+M114,L01,Food Filling Machine,15,8/5/2024,15,2026-08-22,Operational
+M115,L02,Knitting Machine,30,22/3/2021,60,2026-10-31,Operational
+M116,L04,Assembly Machine,60,5/10/2024,60,2026-10-23,Operational
+M117,L07,Liquid Filling Machine,30,15/5/2021,60,2026-10-15,Operational
+M118,L02,Sewing Machine,60,29/9/2019,60,2026-10-14,Under Maintenance
+M119,L08,CNC Machine,30,17/3/2022,30,2026-06-29,Operational
+M120,L08,Grinding Machine,60,21/9/2024,60,2026-08-13,Operational
+M121,L05,Drilling Machine,90,20/10/2025,90,2026-09-08,Operational
+M122,L05,CNC Router,60,24/2/2025,90,2026-11-29,Operational
+M123,L07,Blending Machine,15,18/12/2016,30,2026-11-10,Operational
+M124,L10,Binding Machine,90,13/3/2025,90,2026-08-03,Operational
+M125,L02,Sewing Machine,30,9/3/2020,60,2026-07-24,Operational
+M126,L08,CNC Machine,60,12/11/2015,90,2026-06-25,Operational
+M127,L04,Metal Press,120,14/6/2022,120,2026-08-05,Operational
+M128,L09,Assembly Machine,120,17/9/2019,120,2026-11-08,Idle
+M129,L05,CNC Router,90,17/10/2019,60,2026-09-05,Operational
+M130,L05,CNC Router,180,11/11/2016,180,2026-08-10,Operational
+M131,L05,Drilling Machine,90,7/2/2020,60,2026-09-02,Operational
+M132,L09,Assembly Machine,90,23/9/2023,90,2026-09-10,Operational
+M133,L07,Blending Machine,60,8/6/2024,30,2026-06-06,Operational
+M134,L08,CNC Machine,30,6/5/2023,30,2026-06-25,Operational
+M135,L10,Printing Machine,90,31/12/2019,90,2026-05-23,Operational
+M136,L09,Injection Molding Machine,60,5/9/2016,90,2026-07-06,Under Maintenance
+M137,L07,Packaging Machine,60,25/6/2024,30,2026-07-22,Under Maintenance
+M138,L02,Weaving Machine,30,1/7/2021,30,2026-07-24,Operational
+M139,L07,Liquid Filling Machine,30,1/2/2019,60,2026-09-06,Operational
+M140,L02,Knitting Machine,30,28/8/2022,60,2026-06-24,Operational
+M141,L08,Hydraulic Press,30,25/5/2024,60,2026-09-28,Under Maintenance
+M142,L09,Assembly Machine,120,26/2/2016,120,2026-10-02,Under Maintenance
+M143,L08,CNC Machine,60,23/8/2017,60,2026-09-14,Operational
+M144,L07,Packaging Machine,60,1/11/2020,15,2026-07-31,Operational
+M145,L05,Drilling Machine,180,11/8/2017,60,2026-05-24,Operational
+M146,L03,PCB Assembly Machine,60,22/5/2022,90,2026-08-05,Breakdown
+M147,L08,Grinding Machine,60,28/8/2017,90,2026-06-23,Operational
+M148,L07,Packaging Machine,60,26/1/2021,60,2026-11-10,Operational
+M149,L05,CNC Router,60,8/12/2025,180,2026-08-06,Operational
+M150,L02,Knitting Machine,90,5/6/2019,90,2026-09-18,Operational
+M151,L05,Drilling Machine,90,28/2/2018,60,2026-06-12,Under Maintenance
+M152,L06,Molding Machine,60,25/9/2024,60,2026-11-26,Operational
+M153,L06,Molding Machine,60,13/9/2022,30,2026-05-23,Operational
+M154,L08,CNC Machine,60,25/7/2024,90,2026-09-27,Operational
+M155,L02,Knitting Machine,90,21/9/2015,30,2026-11-07,Operational
+M156,L01,Industrial Mixer,15,27/8/2021,30,2026-11-29,Breakdown
+M157,L06,Metal Cutting Machine,90,4/2/2022,90,2026-08-23,Operational
+M158,L01,Food Filling Machine,60,5/12/2019,30,2026-05-23,Operational
+M159,L05,Drilling Machine,60,10/1/2020,90,2026-09-03,Operational
+M160,L05,Drilling Machine,180,24/5/2025,180,2026-07-17,Operational
+M161,L09,Assembly Machine,120,3/2/2021,60,2026-07-31,Operational
+M162,L07,Liquid Filling Machine,60,18/7/2024,15,2026-10-22,Operational
+M163,L07,Blending Machine,60,7/4/2015,15,2026-11-27,Operational
+M164,L05,Drilling Machine,60,17/10/2017,90,2026-08-19,Operational
+M165,L06,Metal Cutting Machine,30,26/12/2023,90,2026-11-20,Operational
+M166,L05,CNC Router,60,27/4/2016,90,2026-10-13,Operational
+M167,L08,CNC Machine,60,20/6/2023,30,2026-07-06,Operational
+M168,L08,CNC Machine,90,20/11/2025,60,2026-09-01,Operational
+M169,L05,Wood Cutting Machine,90,29/4/2020,90,2026-08-02,Operational
+M170,L03,Soldering Machine,60,17/9/2018,30,2026-06-19,Operational
+M171,L08,Hydraulic Press,60,20/9/2016,90,2026-11-13,Operational
+M172,L02,Weaving Machine,30,23/8/2020,90,2026-10-27,Operational
+M173,L03,Electronic Assembly Machine,90,13/1/2019,90,2026-09-17,Operational
+M174,L03,Soldering Machine,30,14/9/2015,90,2026-11-27,Under Maintenance
+M175,L07,Blending Machine,15,14/10/2015,15,2026-07-27,Operational
+M176,L03,PCB Assembly Machine,30,17/2/2017,90,2026-10-01,Idle
+M177,L06,Molding Machine,90,17/1/2022,90,2026-07-14,Operational
+M178,L01,Industrial Mixer,30,18/7/2024,15,2026-10-13,Under Maintenance
+M179,L03,Electronic Assembly Machine,90,6/9/2020,90,2026-09-15,Breakdown
+M180,L05,Drilling Machine,180,25/4/2021,180,2026-11-23,Operational
+M181,L07,Blending Machine,15,7/9/2023,30,2026-07-06,Operational
+M182,L03,PCB Assembly Machine,90,15/9/2024,90,2026-08-12,Operational
+M183,L04,Metal Press,120,1/4/2017,90,2026-11-30,Operational
+M184,L06,Metal Cutting Machine,60,13/10/2023,30,2026-12-01,Operational
+M185,L09,Injection Molding Machine,120,11/2/2025,90,2026-08-02,Operational
+M186,L03,PCB Assembly Machine,60,30/10/2023,30,2026-07-19,Operational
+M187,L04,Metal Press,90,23/8/2021,60,2026-06-20,Operational
+M188,L10,Printing Machine,180,1/1/2017,60,2026-05-21,Operational
+M189,L10,Binding Machine,180,25/3/2017,180,2026-06-08,Idle
+M190,L06,Metal Cutting Machine,60,19/12/2021,60,2026-11-06,Operational
+M191,L03,Soldering Machine,90,11/4/2023,30,2026-08-26,Idle
+M192,L02,Knitting Machine,90,15/12/2020,30,2026-11-15,Operational
+M193,L04,Injection Molding Machine,120,31/1/2021,120,2026-10-23,Operational
+M194,L07,Liquid Filling Machine,30,8/11/2025,30,2026-09-14,Operational
+M195,L09,Injection Molding Machine,90,11/1/2017,60,2026-09-25,Operational
+M196,L10,Printing Machine,90,28/7/2025,90,2026-10-31,Operational
+M197,L02,Knitting Machine,30,11/5/2022,60,2026-06-16,Idle
+M198,L08,Grinding Machine,60,29/1/2021,60,2026-10-03,Operational
+M199,L06,Metal Cutting Machine,60,23/2/2022,90,2026-08-12,Under Maintenance
+M200,L05,CNC Router,60,28/2/2024,90,2026-06-01,Operational
+M201,L09,Packaging Machine,120,12/5/2025,90,2026-06-13,Operational
+M202,L05,Wood Cutting Machine,180,1/4/2016,180,2026-06-10,Under Maintenance
+M203,L09,Assembly Machine,120,22/7/2023,60,2026-07-21,Operational
+M204,L03,PCB Assembly Machine,30,24/6/2021,60,2026-10-01,Operational
+M205,L06,Metal Cutting Machine,60,2/7/2023,30,2026-07-25,Operational
+M206,L05,Drilling Machine,60,30/7/2023,60,2026-08-21,Operational
+M207,L02,Sewing Machine,60,23/10/2022,30,2026-06-15,Operational
+M208,L02,Textile Cutting Machine,30,22/10/2015,90,2026-10-06,Operational
+M209,L07,Packaging Machine,30,30/1/2024,15,2026-10-17,Breakdown
+M210,L10,Paper Cutting Machine,90,25/11/2018,180,2026-11-13,Operational
+M211,L05,CNC Router,60,17/4/2022,60,2026-07-06,Operational
+M212,L01,Conveyor,60,7/4/2018,15,2026-05-23,Operational
+M213,L06,Molding Machine,90,1/7/2019,60,2026-08-29,Breakdown
+M214,L05,CNC Router,180,11/2/2020,180,2026-09-24,Operational
+M215,L08,Hydraulic Press,30,31/7/2018,90,2026-06-16,Operational
+M216,L07,Liquid Filling Machine,30,12/3/2019,15,2026-05-18,Operational
+M217,L08,CNC Machine,60,22/5/2017,90,2026-10-24,Operational
+M218,L03,Soldering Machine,90,8/7/2020,90,2026-08-01,Operational
+M219,L02,Textile Cutting Machine,90,19/7/2022,90,2026-08-19,Operational
+M220,L04,Injection Molding Machine,120,8/8/2015,90,2026-11-23,Idle
+M221,L09,Packaging Machine,90,21/10/2018,60,2026-07-18,Operational
+M222,L09,Packaging Machine,60,12/3/2024,90,2026-08-09,Operational
+M223,L04,Metal Press,90,20/11/2016,120,2026-07-08,Operational
+M224,L08,Grinding Machine,90,15/4/2020,30,2026-06-15,Idle
+M225,L09,Injection Molding Machine,120,5/2/2020,120,2026-11-29,Under Maintenance
+M226,L03,PCB Assembly Machine,90,21/6/2020,60,2026-05-21,Idle
+M227,L02,Sewing Machine,60,6/7/2024,30,2026-08-10,Operational
+M228,L06,Metal Cutting Machine,90,15/3/2025,60,2026-06-06,Breakdown
+M229,L01,Conveyor,15,18/4/2017,60,2026-11-19,Idle
+M230,L02,Weaving Machine,90,5/12/2016,30,2026-06-01,Operational
+M231,L09,Assembly Machine,90,17/4/2019,60,2026-10-02,Operational
+M232,L03,Soldering Machine,90,2/4/2025,60,2026-07-11,Operational
+M233,L07,Packaging Machine,60,25/8/2018,30,2026-09-09,Operational
+M234,L02,Textile Cutting Machine,90,29/8/2018,30,2026-11-02,Operational
+M235,L09,Assembly Machine,120,1/7/2020,60,2026-05-19,Operational
+M236,L09,Packaging Machine,120,4/7/2018,60,2026-06-21,Operational
+M237,L02,Sewing Machine,30,20/12/2023,60,2026-10-06,Operational
+M238,L08,CNC Machine,60,26/10/2015,90,2026-10-18,Operational
+M239,L08,Grinding Machine,60,2/8/2022,30,2026-05-31,Breakdown
+M240,L01,Conveyor,30,9/11/2020,60,2026-11-05,Operational
+M241,L09,Injection Molding Machine,60,23/5/2015,120,2026-10-11,Operational
+M242,L06,Molding Machine,30,2/12/2021,60,2026-08-08,Operational
+M243,L03,PCB Assembly Machine,30,22/6/2021,30,2026-05-20,Operational
+M244,L10,Printing Machine,60,12/8/2017,180,2026-07-14,Operational
+M245,L09,Assembly Machine,60,15/11/2019,60,2026-06-16,Operational
+M246,L04,Metal Press,120,5/12/2025,60,2026-09-08,Operational
+M247,L03,PCB Assembly Machine,30,7/8/2015,60,2026-05-16,Breakdown
+M248,L07,Liquid Filling Machine,15,3/4/2021,15,2026-10-19,Breakdown
+M249,L06,Metal Cutting Machine,60,3/3/2022,90,2026-11-24,Under Maintenance
+M250,L09,Assembly Machine,90,4/2/2019,60,2026-08-31,Operational
+M251,L09,Packaging Machine,60,14/2/2015,90,2026-07-04,Breakdown
+M252,L06,Welding Machine,30,29/3/2018,90,2026-08-06,Operational
+M253,L03,Soldering Machine,30,15/2/2016,30,2026-11-11,Operational
+M254,L04,Assembly Machine,120,14/2/2023,90,2026-05-17,Operational
+M255,L03,Electronic Assembly Machine,90,11/10/2022,90,2026-06-23,Operational
+M256,L07,Blending Machine,30,9/10/2017,30,2026-10-12,Breakdown
+M257,L08,Grinding Machine,30,23/5/2025,90,2026-07-01,Operational
+M258,L10,Binding Machine,60,5/7/2022,60,2026-06-04,Operational
+M259,L03,Soldering Machine,90,12/2/2018,30,2026-06-03,Operational
+M260,L08,Hydraulic Press,90,11/2/2019,30,2026-10-06,Operational
+M261,L09,Injection Molding Machine,60,27/7/2019,120,2026-10-19,Breakdown
+M262,L05,Wood Cutting Machine,60,22/8/2023,60,2026-10-05,Operational
+M263,L10,Printing Machine,180,14/12/2024,60,2026-11-06,Operational
+M264,L08,CNC Machine,90,29/7/2018,60,2026-07-21,Operational
+M265,L05,Drilling Machine,90,29/6/2018,180,2026-11-17,Operational
+M266,L03,Electronic Assembly Machine,30,18/7/2017,60,2026-05-16,Operational
+M267,L08,Hydraulic Press,60,17/9/2023,90,2026-10-15,Operational
+M268,L01,Food Packaging Machine,30,21/6/2022,60,2026-06-29,Operational
+M269,L06,Molding Machine,90,10/7/2017,30,2026-10-18,Operational
+M270,L05,Wood Cutting Machine,60,11/2/2016,60,2026-10-07,Operational
+M271,L03,Electronic Assembly Machine,60,28/3/2019,60,2026-07-08,Operational
+M272,L10,Printing Machine,180,18/10/2019,180,2026-09-07,Operational
+M273,L05,Wood Cutting Machine,180,1/10/2016,180,2026-08-08,Operational
+M274,L03,Soldering Machine,90,15/3/2015,60,2026-11-13,Operational
+M275,L10,Binding Machine,90,3/10/2016,180,2026-09-11,Operational
+M276,L02,Knitting Machine,90,28/10/2017,30,2026-06-03,Under Maintenance
+M277,L10,Paper Cutting Machine,180,12/11/2016,60,2026-11-29,Under Maintenance
+M278,L09,Assembly Machine,120,28/6/2016,90,2026-09-29,Operational
+M279,L10,Printing Machine,180,7/1/2022,60,2026-08-31,Operational
+M280,L04,Assembly Machine,90,30/10/2023,90,2026-09-15,Operational
+M281,L02,Sewing Machine,30,15/2/2015,90,2026-06-02,Operational
+M282,L03,PCB Assembly Machine,90,5/10/2022,30,2026-07-13,Operational
+M283,L03,Soldering Machine,60,7/2/2018,60,2026-08-06,Operational
+M284,L04,Assembly Machine,120,5/12/2017,60,2026-07-06,Operational
+M285,L04,Metal Press,90,12/11/2016,60,2026-07-11,Breakdown
+M286,L04,Assembly Machine,90,11/10/2019,120,2026-10-05,Operational
+M287,L02,Textile Cutting Machine,60,7/5/2016,30,2026-05-25,Operational
+M288,L05,Drilling Machine,90,9/12/2019,90,2026-11-15,Operational
+M289,L07,Packaging Machine,60,22/5/2022,15,2026-10-17,Operational
+M290,L08,CNC Machine,90,21/9/2018,30,2026-07-30,Operational
+M291,L06,Metal Cutting Machine,30,10/7/2015,90,2026-07-15,Operational
+M292,L07,Packaging Machine,30,2/10/2025,15,2026-07-27,Operational
+M293,L06,Metal Cutting Machine,30,3/4/2024,60,2026-10-14,Operational
+M294,L01,Industrial Mixer,30,2/4/2022,30,2026-10-20,Breakdown
+M295,L04,Assembly Machine,90,26/10/2018,60,2026-06-02,Breakdown
+M296,L09,Injection Molding Machine,90,19/3/2024,120,2026-08-08,Breakdown
+M297,L06,Welding Machine,60,28/2/2019,30,2026-08-18,Operational
+M298,L10,Paper Cutting Machine,90,25/8/2019,90,2026-10-20,Under Maintenance
+M299,L06,Metal Cutting Machine,30,21/9/2016,90,2026-06-25,Operational
+M300,L10,Paper Cutting Machine,180,4/10/2016,90,2026-09-18,Operational
+M301,L03,PCB Assembly Machine,30,31/1/2022,30,2026-11-05,Operational
+M302,L01,Conveyor,15,22/6/2023,60,2026-07-04,Operational
+M303,L09,Assembly Machine,90,9/7/2017,120,2026-10-13,Operational
+M304,L07,Packaging Machine,15,11/3/2019,60,2026-05-21,Operational
+M305,L09,Assembly Machine,90,15/9/2025,90,2026-08-28,Operational
+M306,L09,Assembly Machine,120,1/1/2024,60,2026-08-29,Under Maintenance
+M307,L01,Food Filling Machine,30,16/2/2018,60,2026-08-25,Operational
+M308,L08,Grinding Machine,30,28/6/2017,30,2026-09-13,Operational
+M309,L04,Assembly Machine,90,22/11/2025,120,2026-07-27,Operational
+M310,L06,Welding Machine,90,2/11/2016,30,2026-06-18,Operational
+M311,L07,Liquid Filling Machine,15,11/1/2017,60,2026-11-12,Operational
+M312,L07,Liquid Filling Machine,30,30/10/2020,60,2026-09-06,Idle
+M313,L04,Assembly Machine,120,15/7/2025,120,2026-06-11,Operational
+M314,L05,Drilling Machine,90,14/11/2015,180,2026-11-06,Operational
+M315,L06,Molding Machine,60,3/10/2023,60,2026-09-02,Operational
+M316,L01,Food Packaging Machine,30,4/7/2020,60,2026-07-23,Under Maintenance
+M317,L04,Injection Molding Machine,120,21/8/2024,90,2026-10-09,Idle
+M318,L07,Packaging Machine,15,21/8/2017,15,2026-12-02,Idle
+M319,L10,Binding Machine,180,28/8/2023,180,2026-10-18,Operational
+M320,L06,Welding Machine,60,6/6/2016,30,2026-05-25,Operational
+M321,L09,Assembly Machine,90,7/8/2018,120,2026-09-19,Operational
+M322,L01,Food Packaging Machine,60,19/2/2017,15,2026-10-27,Under Maintenance
+M323,L02,Sewing Machine,90,9/9/2024,60,2026-09-02,Operational
+M324,L09,Injection Molding Machine,120,24/11/2023,60,2026-11-06,Operational
+M325,L05,Drilling Machine,60,16/7/2017,180,2026-06-01,Operational
+M326,L04,Metal Press,120,28/7/2023,120,2026-06-19,Breakdown
+M327,L10,Binding Machine,60,22/7/2018,60,2026-11-07,Operational
+M328,L04,Assembly Machine,90,16/3/2025,60,2026-07-03,Operational
+M329,L08,Hydraulic Press,90,29/7/2019,30,2026-10-17,Operational
+M330,L10,Paper Cutting Machine,60,1/3/2015,90,2026-05-18,Operational
+M331,L10,Printing Machine,180,16/2/2022,90,2026-06-23,Operational
+M332,L03,Soldering Machine,30,23/4/2016,90,2026-09-08,Operational
+M333,L05,Drilling Machine,90,27/4/2021,60,2026-07-02,Operational
+M334,L01,Food Packaging Machine,60,12/12/2022,15,2026-06-16,Operational
+M335,L02,Weaving Machine,60,17/3/2018,60,2026-07-22,Operational
+M336,L02,Knitting Machine,30,30/4/2023,60,2026-11-03,Operational
+M337,L01,Food Filling Machine,15,25/3/2023,30,2026-10-07,Operational
+M338,L08,CNC Machine,30,15/2/2021,30,2026-06-25,Operational
+M339,L04,Injection Molding Machine,120,13/7/2021,120,2026-11-29,Operational
+M340,L09,Assembly Machine,90,31/3/2018,120,2026-06-04,Operational
+M341,L03,PCB Assembly Machine,60,31/10/2022,30,2026-08-17,Operational
+M342,L10,Binding Machine,180,11/5/2021,90,2026-06-29,Operational
+M343,L10,Printing Machine,180,2/10/2015,180,2026-10-12,Operational
+M344,L05,Wood Cutting Machine,60,20/10/2025,90,2026-10-05,Operational
+M345,L06,Molding Machine,90,4/1/2019,90,2026-07-15,Operational
+M346,L09,Injection Molding Machine,60,15/8/2025,60,2026-10-03,Operational
+M347,L03,Electronic Assembly Machine,30,17/2/2024,60,2026-07-23,Operational
+M348,L08,CNC Machine,90,17/9/2022,30,2026-11-12,Under Maintenance
+M349,L02,Textile Cutting Machine,60,16/9/2021,30,2026-05-27,Operational
+M350,L04,Assembly Machine,90,5/3/2020,120,2026-05-29,Operational
+M351,L02,Knitting Machine,60,12/9/2023,90,2026-10-22,Operational
+M352,L05,CNC Router,60,12/7/2021,60,2026-08-30,Under Maintenance
+M353,L07,Blending Machine,30,15/2/2016,30,2026-09-03,Operational
+M354,L03,Soldering Machine,90,28/5/2018,90,2026-11-26,Operational
+M355,L10,Paper Cutting Machine,90,8/9/2016,180,2026-10-13,Operational
+M356,L09,Injection Molding Machine,60,29/12/2015,120,2026-09-03,Operational
+M357,L10,Paper Cutting Machine,60,1/9/2015,90,2026-10-20,Operational
+M358,L08,Grinding Machine,60,23/8/2020,30,2026-08-05,Operational
+M359,L05,Wood Cutting Machine,60,10/12/2022,180,2026-09-24,Under Maintenance
+M360,L05,CNC Router,60,8/1/2023,90,2026-07-22,Breakdown
+M361,L05,Wood Cutting Machine,90,16/2/2018,90,2026-07-16,Breakdown
+M362,L10,Paper Cutting Machine,90,27/7/2018,60,2026-11-04,Operational
+M363,L08,Hydraulic Press,60,22/7/2016,90,2026-11-10,Breakdown
+M364,L03,Electronic Assembly Machine,60,9/11/2015,90,2026-11-01,Operational
+M365,L01,Food Filling Machine,60,7/3/2017,30,2026-07-05,Operational
+M366,L01,Food Filling Machine,15,2/10/2018,30,2026-09-20,Operational
+M367,L08,Hydraulic Press,60,21/8/2020,60,2026-07-11,Operational
+M368,L03,PCB Assembly Machine,60,21/11/2023,60,2026-11-12,Operational
+M369,L05,Wood Cutting Machine,60,28/11/2015,60,2026-05-22,Operational
+M370,L03,Electronic Assembly Machine,90,1/9/2019,30,2026-09-28,Operational
+M371,L05,Wood Cutting Machine,90,2/9/2020,90,2026-07-29,Operational
+M372,L04,Assembly Machine,60,23/6/2017,60,2026-10-17,Operational
+M373,L03,Electronic Assembly Machine,90,9/12/2016,30,2026-11-12,Operational
+M374,L05,CNC Router,60,1/1/2018,180,2026-05-23,Operational
+M375,L08,Grinding Machine,30,13/3/2016,30,2026-11-29,Operational
+M376,L09,Packaging Machine,90,12/4/2025,90,2026-07-18,Idle
+M377,L02,Weaving Machine,30,29/7/2022,90,2026-11-06,Breakdown
+M378,L02,Sewing Machine,90,4/3/2025,90,2026-09-19,Breakdown
+M379,L10,Printing Machine,90,12/4/2019,180,2026-10-31,Operational
+M380,L10,Paper Cutting Machine,90,13/5/2024,90,2026-07-08,Operational
+M381,L05,Wood Cutting Machine,90,24/7/2018,60,2026-09-05,Operational
+M382,L01,Conveyor,30,13/12/2016,30,2026-08-08,Operational
+M383,L03,PCB Assembly Machine,60,29/11/2017,90,2026-11-04,Operational
+M384,L08,Hydraulic Press,30,26/11/2019,30,2026-10-02,Operational
+M385,L07,Packaging Machine,15,26/5/2022,60,2026-10-21,Breakdown
+M386,L06,Molding Machine,30,13/11/2025,60,2026-09-29,Operational
+M387,L10,Printing Machine,180,9/5/2023,60,2026-09-10,Breakdown
+M388,L10,Paper Cutting Machine,90,19/7/2022,60,2026-07-12,Operational
+M389,L03,PCB Assembly Machine,60,2/8/2024,90,2026-07-23,Breakdown
+M390,L01,Industrial Mixer,15,1/5/2017,30,2026-08-16,Operational
+M391,L08,CNC Machine,90,14/7/2021,60,2026-05-20,Operational
+M392,L02,Knitting Machine,30,2/6/2017,90,2026-10-03,Breakdown
+M393,L02,Textile Cutting Machine,60,18/4/2024,60,2026-10-10,Operational
+M394,L01,Food Packaging Machine,30,24/4/2020,30,2026-11-26,Idle
+M395,L10,Printing Machine,60,28/5/2020,60,2026-09-10,Operational
+M396,L10,Paper Cutting Machine,180,12/1/2023,60,2026-10-12,Operational
+M397,L08,Grinding Machine,60,13/2/2020,90,2026-05-25,Under Maintenance
+M398,L05,Wood Cutting Machine,180,31/10/2015,180,2026-07-27,Operational
+M399,L01,Food Packaging Machine,30,18/5/2018,30,2026-05-22,Idle
+M400,L05,Drilling Machine,60,28/3/2017,60,2026-07-18,Operational
+M401,L05,Wood Cutting Machine,180,5/9/2015,90,2026-08-23,Operational
+M402,L02,Textile Cutting Machine,60,14/8/2020,90,2026-06-03,Operational
+M403,L10,Printing Machine,90,3/12/2025,60,2026-09-14,Operational
+M404,L08,Hydraulic Press,90,15/2/2024,60,2026-10-06,Operational
+M405,L10,Printing Machine,180,9/11/2018,180,2026-05-28,Operational
+M406,L02,Knitting Machine,30,10/10/2016,60,2026-09-09,Under Maintenance
+M407,L03,Electronic Assembly Machine,60,10/4/2016,30,2026-09-22,Operational
+M408,L03,Electronic Assembly Machine,60,19/10/2022,30,2026-09-15,Operational
+M409,L08,Hydraulic Press,30,24/10/2024,60,2026-09-23,Operational
+M410,L08,Grinding Machine,60,3/9/2019,60,2026-06-16,Operational
+M411,L04,Assembly Machine,90,26/10/2024,60,2026-05-28,Operational
+M412,L09,Injection Molding Machine,120,12/5/2018,90,2026-06-13,Operational
+M413,L03,PCB Assembly Machine,60,22/10/2023,60,2026-10-08,Operational
+M414,L05,CNC Router,60,3/11/2019,180,2026-07-29,Operational
+M415,L04,Assembly Machine,60,22/6/2021,120,2026-09-05,Operational
+M416,L01,Food Packaging Machine,60,3/7/2023,60,2026-08-03,Under Maintenance
+M417,L01,Food Filling Machine,15,18/1/2021,30,2026-07-29,Breakdown
+M418,L02,Knitting Machine,30,10/2/2016,60,2026-09-27,Operational
+M419,L01,Food Filling Machine,15,16/4/2024,30,2026-11-27,Operational
+M420,L08,Grinding Machine,30,5/2/2015,30,2026-10-28,Idle
+M421,L03,Electronic Assembly Machine,30,2/5/2023,60,2026-10-28,Operational
+M422,L08,CNC Machine,90,10/4/2024,90,2026-11-09,Operational
+M423,L08,CNC Machine,30,9/11/2018,90,2026-07-21,Operational
+M424,L03,Electronic Assembly Machine,90,28/4/2020,90,2026-07-28,Operational
+M425,L06,Metal Cutting Machine,30,23/1/2024,90,2026-08-08,Operational
+M426,L10,Paper Cutting Machine,60,13/4/2020,60,2026-09-25,Operational
+M427,L03,Electronic Assembly Machine,30,3/2/2025,90,2026-06-02,Under Maintenance
+M428,L08,CNC Machine,90,17/6/2022,30,2026-07-15,Under Maintenance
+M429,L10,Binding Machine,90,5/1/2023,180,2026-07-17,Operational
+M430,L10,Binding Machine,90,26/10/2020,60,2026-08-08,Operational
+M431,L06,Molding Machine,30,4/7/2023,90,2026-09-22,Operational
+M432,L09,Assembly Machine,120,16/6/2021,120,2026-08-13,Operational
+M433,L01,Industrial Mixer,60,27/6/2024,15,2026-07-08,Operational
+M434,L02,Textile Cutting Machine,60,8/3/2016,60,2026-10-31,Operational
+M435,L08,Grinding Machine,90,12/4/2016,60,2026-10-02,Operational
+M436,L07,Packaging Machine,30,15/10/2022,15,2026-11-04,Operational
+M437,L05,Wood Cutting Machine,180,14/2/2022,180,2026-08-24,Under Maintenance
+M438,L01,Food Filling Machine,30,4/11/2021,15,2026-10-09,Operational
+M439,L05,CNC Router,60,15/6/2017,90,2026-09-23,Operational
+M440,L10,Printing Machine,90,29/1/2016,60,2026-10-25,Idle
+M441,L06,Welding Machine,60,15/2/2022,90,2026-10-19,Operational
+M442,L05,Wood Cutting Machine,180,17/5/2019,90,2026-10-17,Operational
+M443,L01,Conveyor,15,13/1/2018,30,2026-05-22,Idle
+M444,L09,Injection Molding Machine,60,19/2/2016,60,2026-06-07,Operational
+M445,L01,Food Filling Machine,30,14/7/2020,15,2026-09-11,Under Maintenance
+M446,L02,Textile Cutting Machine,90,8/9/2023,60,2026-07-28,Operational
+M447,L02,Textile Cutting Machine,60,3/5/2019,30,2026-10-26,Operational
+M448,L04,Assembly Machine,90,31/10/2025,90,2026-08-10,Operational
+M449,L05,CNC Router,180,5/3/2023,90,2026-05-22,Operational
+M450,L03,Electronic Assembly Machine,60,29/5/2023,30,2026-05-29,Idle
+M451,L06,Welding Machine,90,28/11/2015,30,2026-08-20,Operational
+M452,L10,Binding Machine,90,8/5/2021,90,2026-07-04,Breakdown
+M453,L09,Packaging Machine,90,27/2/2025,60,2026-07-20,Operational
+M454,L06,Molding Machine,60,18/9/2016,60,2026-06-10,Operational
+M455,L05,Wood Cutting Machine,60,22/7/2015,90,2026-10-14,Under Maintenance
+M456,L10,Binding Machine,60,2/4/2015,90,2026-09-13,Operational
+M457,L08,Grinding Machine,30,31/7/2017,30,2026-11-15,Operational
+M458,L06,Molding Machine,30,18/2/2016,30,2026-07-20,Breakdown
+M459,L05,Drilling Machine,60,1/2/2020,180,2026-10-18,Operational
+M460,L09,Injection Molding Machine,60,2/8/2017,120,2026-10-10,Operational
+M461,L02,Sewing Machine,60,15/1/2025,90,2026-06-05,Operational
+M462,L07,Blending Machine,30,18/12/2017,30,2026-09-24,Operational
+M463,L07,Liquid Filling Machine,15,29/10/2022,60,2026-06-16,Operational
+M464,L05,Drilling Machine,180,23/6/2017,180,2026-08-18,Under Maintenance
+M465,L02,Weaving Machine,60,10/9/2015,60,2026-10-31,Under Maintenance
+M466,L01,Food Filling Machine,60,13/12/2021,30,2026-10-11,Operational
+M467,L01,Food Filling Machine,30,23/12/2025,30,2026-10-28,Operational
+M468,L08,CNC Machine,60,8/8/2024,60,2026-11-14,Operational
+M469,L07,Packaging Machine,60,15/2/2025,60,2026-08-25,Operational
+M470,L01,Food Filling Machine,60,12/3/2017,15,2026-08-31,Operational
+M471,L06,Welding Machine,60,1/3/2022,30,2026-10-31,Under Maintenance
+M472,L06,Welding Machine,90,15/11/2018,30,2026-11-17,Idle
+M473,L05,Wood Cutting Machine,180,8/5/2016,180,2026-09-26,Operational
+M474,L04,Assembly Machine,120,15/3/2015,120,2026-07-26,Operational
+M475,L08,Hydraulic Press,30,19/6/2017,90,2026-07-27,Operational
+M476,L02,Textile Cutting Machine,30,28/1/2022,60,2026-09-20,Operational
+M477,L06,Metal Cutting Machine,60,13/11/2019,30,2026-08-26,Operational
+M478,L02,Sewing Machine,30,30/5/2019,30,2026-08-13,Under Maintenance
+M479,L04,Metal Press,120,24/12/2019,120,2026-07-07,Operational
+M480,L08,Hydraulic Press,90,17/1/2019,60,2026-06-24,Operational
+M481,L08,CNC Machine,90,4/8/2016,60,2026-07-05,Under Maintenance
+M482,L09,Injection Molding Machine,90,4/11/2015,60,2026-11-12,Operational
+M483,L06,Molding Machine,30,16/10/2015,60,2026-08-18,Operational
+M484,L08,Grinding Machine,30,20/2/2020,90,2026-09-05,Under Maintenance
+M485,L05,Wood Cutting Machine,180,14/3/2024,90,2026-09-15,Under Maintenance
+M486,L06,Metal Cutting Machine,30,11/3/2020,90,2026-08-22,Operational
+M487,L05,Drilling Machine,90,31/5/2023,60,2026-05-19,Breakdown
+M488,L07,Packaging Machine,60,28/6/2024,15,2026-05-17,Idle
+M489,L09,Injection Molding Machine,120,3/7/2020,60,2026-07-16,Idle
+M490,L08,Grinding Machine,60,4/7/2016,60,2026-05-26,Operational
+M491,L06,Metal Cutting Machine,60,2/10/2017,90,2026-09-03,Under Maintenance
+M492,L03,Electronic Assembly Machine,90,30/4/2017,90,2026-11-07,Operational
+M493,L01,Industrial Mixer,60,23/1/2016,60,2026-08-16,Operational
+M494,L01,Food Packaging Machine,30,22/2/2019,60,2026-08-13,Operational
+M495,L09,Injection Molding Machine,120,25/4/2021,90,2026-06-16,Operational
+M496,L09,Assembly Machine,60,13/3/2020,60,2026-06-07,Operational
+M497,L04,Assembly Machine,60,23/6/2016,120,2026-10-22,Operational
+M498,L02,Textile Cutting Machine,90,29/1/2020,90,2026-06-17,Operational
+M499,L05,CNC Router,90,9/2/2025,90,2026-06-19,Operational
+M500,L06,Molding Machine,90,24/7/2023,30,2026-05-30,Operational
+M501,L04,Assembly Machine,120,10/9/2019,120,2026-05-24,Operational
+M502,L04,Injection Molding Machine,60,21/3/2021,90,2026-09-07,Operational
+M503,L05,CNC Router,60,27/6/2017,180,2026-11-07,Operational
+M504,L02,Textile Cutting Machine,30,18/2/2019,60,2026-08-14,Operational
+M505,L07,Liquid Filling Machine,60,14/3/2015,60,2026-11-07,Operational
+M506,L01,Food Filling Machine,15,27/11/2020,60,2026-11-20,Breakdown
+M507,L09,Packaging Machine,60,1/9/2017,120,2026-06-23,Operational
+M508,L01,Food Packaging Machine,60,21/7/2022,60,2026-08-23,Operational
+M509,L09,Packaging Machine,60,6/12/2023,90,2026-09-23,Operational
+M510,L05,Wood Cutting Machine,180,28/11/2018,60,2026-11-25,Operational
+M511,L05,CNC Router,90,7/2/2022,60,2026-08-23,Operational
+M512,L06,Molding Machine,30,11/5/2015,60,2026-11-20,Operational
+M513,L10,Paper Cutting Machine,180,29/8/2017,90,2026-11-09,Operational
+M514,L05,Drilling Machine,60,3/11/2021,60,2026-09-10,Under Maintenance
+M515,L03,Soldering Machine,30,5/6/2025,90,2026-10-10,Operational
+M516,L05,Wood Cutting Machine,180,26/7/2022,60,2026-10-28,Operational
+M517,L06,Welding Machine,60,17/9/2019,30,2026-09-09,Operational
+M518,L07,Blending Machine,30,29/4/2016,60,2026-07-02,Operational
+M519,L01,Industrial Mixer,30,7/10/2025,30,2026-06-12,Idle
+M520,L06,Molding Machine,90,15/12/2022,60,2026-05-21,Operational
+M521,L02,Textile Cutting Machine,90,11/5/2020,60,2026-05-25,Operational
+M522,L05,CNC Router,60,28/3/2022,60,2026-10-28,Idle
+M523,L10,Printing Machine,60,24/4/2019,90,2026-06-19,Under Maintenance
+M524,L10,Binding Machine,180,1/2/2021,90,2026-11-26,Operational
+M525,L05,Drilling Machine,180,20/3/2015,180,2026-11-25,Operational
+M526,L08,Hydraulic Press,60,30/9/2022,90,2026-05-31,Operational
+M527,L09,Packaging Machine,60,3/3/2015,120,2026-10-09,Operational
+M528,L06,Metal Cutting Machine,30,30/1/2017,30,2026-08-05,Idle
+M529,L01,Industrial Mixer,60,15/10/2015,15,2026-11-30,Operational
+M530,L04,Injection Molding Machine,60,4/1/2015,90,2026-10-24,Idle
+M531,L09,Assembly Machine,60,19/3/2017,120,2026-07-30,Under Maintenance
+M532,L02,Sewing Machine,90,29/12/2024,60,2026-09-11,Operational
+M533,L05,CNC Router,180,25/4/2015,180,2026-07-31,Breakdown
+M534,L09,Injection Molding Machine,120,18/5/2020,60,2026-07-23,Operational
+M535,L06,Metal Cutting Machine,60,26/7/2024,60,2026-06-07,Operational
+M536,L04,Injection Molding Machine,90,12/9/2017,120,2026-06-08,Operational
+M537,L01,Food Packaging Machine,60,13/5/2018,60,2026-10-15,Idle
+M538,L10,Paper Cutting Machine,90,23/9/2015,60,2026-08-04,Idle
+M539,L10,Printing Machine,60,30/11/2016,60,2026-10-20,Under Maintenance
+M540,L02,Weaving Machine,90,25/12/2016,90,2026-07-30,Operational
+M541,L07,Packaging Machine,15,11/4/2024,60,2026-08-14,Operational
+M542,L10,Binding Machine,90,19/11/2025,180,2026-10-15,Operational
+M543,L01,Industrial Mixer,60,23/6/2024,60,2026-11-10,Operational
+M544,L08,Grinding Machine,30,16/10/2018,30,2026-09-23,Operational
+M545,L01,Conveyor,60,17/2/2025,60,2026-07-13,Under Maintenance
+M546,L09,Injection Molding Machine,90,16/6/2017,90,2026-06-17,Operational
+M547,L09,Assembly Machine,120,24/6/2021,90,2026-05-24,Under Maintenance
+M548,L02,Weaving Machine,90,15/10/2019,60,2026-07-19,Operational
+M549,L01,Food Packaging Machine,30,29/7/2018,60,2026-09-22,Operational
+M550,L08,Grinding Machine,90,1/3/2024,30,2026-10-06,Operational
+M551,L08,Grinding Machine,30,23/8/2021,60,2026-08-19,Breakdown
+M552,L06,Molding Machine,30,20/8/2023,60,2026-07-17,Operational
+M553,L04,Metal Press,120,8/10/2023,60,2026-08-16,Operational
+M554,L04,Assembly Machine,120,19/2/2017,60,2026-07-26,Operational
+M555,L10,Binding Machine,180,22/5/2017,180,2026-06-17,Idle
+M556,L01,Food Packaging Machine,30,18/6/2021,30,2026-06-17,Operational
+M557,L01,Conveyor,60,23/5/2019,60,2026-06-18,Operational
+M558,L06,Welding Machine,30,4/4/2017,30,2026-06-29,Under Maintenance
+M559,L09,Assembly Machine,120,19/3/2019,60,2026-11-18,Operational
+M560,L04,Assembly Machine,90,26/6/2015,90,2026-06-27,Operational
+M561,L07,Liquid Filling Machine,15,29/11/2024,60,2026-10-12,Operational
+M562,L03,Soldering Machine,90,14/6/2016,90,2026-10-23,Operational
+M563,L04,Assembly Machine,90,26/6/2023,60,2026-08-29,Operational
+M564,L04,Metal Press,120,10/4/2018,60,2026-10-28,Operational
+M565,L01,Conveyor,15,29/4/2018,15,2026-10-17,Operational
+M566,L05,CNC Router,60,21/9/2018,90,2026-06-06,Operational
+M567,L04,Injection Molding Machine,60,20/3/2015,60,2026-10-04,Operational
+M568,L08,Grinding Machine,60,5/5/2021,60,2026-10-15,Operational
+M569,L04,Assembly Machine,90,8/11/2019,90,2026-07-27,Operational
+M570,L02,Weaving Machine,60,4/2/2020,30,2026-06-24,Idle
+M571,L01,Industrial Mixer,15,1/6/2020,30,2026-09-02,Operational
+M572,L03,Electronic Assembly Machine,90,27/7/2017,30,2026-10-23,Operational
+M573,L05,Wood Cutting Machine,90,18/7/2024,90,2026-08-29,Under Maintenance
+M574,L02,Knitting Machine,60,6/3/2024,30,2026-11-01,Breakdown
+M575,L05,Wood Cutting Machine,180,18/3/2023,60,2026-11-21,Operational
+M576,L06,Welding Machine,90,28/7/2021,60,2026-10-19,Operational
+M577,L10,Printing Machine,90,1/5/2015,90,2026-07-23,Under Maintenance
+M578,L10,Printing Machine,180,27/7/2015,180,2026-06-23,Operational
+M579,L05,CNC Router,180,29/3/2024,60,2026-09-16,Operational
+M580,L02,Sewing Machine,30,21/10/2020,60,2026-05-27,Operational
+M581,L08,Grinding Machine,30,12/12/2020,90,2026-11-21,Operational
+M582,L07,Liquid Filling Machine,15,4/4/2019,15,2026-06-13,Operational
+M583,L05,Wood Cutting Machine,90,28/7/2024,90,2026-07-17,Operational
+M584,L08,Grinding Machine,90,15/9/2025,90,2026-08-06,Operational
+M585,L09,Injection Molding Machine,60,22/8/2021,120,2026-10-08,Operational
+M586,L01,Conveyor,15,25/3/2020,15,2026-08-09,Operational
+M587,L04,Assembly Machine,120,31/10/2017,60,2026-08-27,Under Maintenance
+M588,L07,Packaging Machine,60,31/7/2020,15,2026-10-01,Operational
+M589,L02,Weaving Machine,30,14/1/2020,90,2026-08-21,Operational
+M590,L08,Grinding Machine,90,3/10/2016,60,2026-09-26,Idle
+M591,L10,Paper Cutting Machine,60,25/5/2021,60,2026-06-06,Idle
+M592,L08,CNC Machine,30,9/3/2015,90,2026-08-10,Idle
+M593,L01,Food Filling Machine,15,19/8/2019,15,2026-07-11,Operational
+M594,L02,Sewing Machine,30,17/6/2024,60,2026-08-10,Operational
+M595,L01,Conveyor,30,27/9/2022,60,2026-11-08,Operational
+M596,L09,Packaging Machine,120,29/12/2016,60,2026-09-15,Operational
+M597,L03,Electronic Assembly Machine,30,29/8/2023,90,2026-07-19,Operational
+M598,L09,Packaging Machine,60,28/3/2020,120,2026-10-23,Operational
+M599,L04,Assembly Machine,60,29/6/2024,120,2026-09-12,Operational
+M600,L10,Printing Machine,60,4/11/2015,60,2026-07-31,Operational
+M601,L10,Binding Machine,180,27/2/2015,90,2026-06-14,Operational
+M602,L06,Molding Machine,90,23/6/2023,60,2026-09-10,Operational
+M603,L02,Weaving Machine,60,20/7/2020,60,2026-11-08,Operational
+M604,L01,Industrial Mixer,15,10/3/2024,60,2026-10-22,Operational
+M605,L05,CNC Router,180,16/10/2022,180,2026-07-05,Operational
+M606,L09,Packaging Machine,120,24/6/2023,90,2026-08-13,Operational
+M607,L10,Paper Cutting Machine,180,31/8/2024,90,2026-07-25,Operational
+M608,L06,Molding Machine,30,26/12/2019,30,2026-06-24,Operational
+M609,L05,Drilling Machine,180,17/9/2016,90,2026-10-10,Operational
+M610,L02,Textile Cutting Machine,60,9/7/2025,30,2026-10-11,Operational
+M611,L10,Printing Machine,180,4/11/2025,60,2026-08-08,Breakdown
+M612,L07,Liquid Filling Machine,60,10/6/2024,60,2026-06-15,Operational
+M613,L08,Hydraulic Press,30,14/2/2025,60,2026-07-20,Breakdown
+M614,L10,Paper Cutting Machine,180,6/9/2018,60,2026-11-11,Operational
+M615,L07,Liquid Filling Machine,60,27/1/2023,15,2026-07-27,Operational
+M616,L09,Injection Molding Machine,60,8/4/2022,120,2026-08-19,Operational
+M617,L09,Packaging Machine,60,10/7/2021,90,2026-07-05,Operational
+M618,L07,Packaging Machine,30,23/4/2021,15,2026-05-17,Operational
+M619,L05,Wood Cutting Machine,180,15/11/2020,90,2026-09-20,Operational
+M620,L06,Welding Machine,90,16/9/2020,30,2026-08-23,Operational
+M621,L06,Welding Machine,90,28/4/2017,60,2026-07-17,Operational
+M622,L05,CNC Router,60,11/2/2018,90,2026-11-06,Operational
+M623,L03,Electronic Assembly Machine,60,17/3/2015,30,2026-07-10,Operational
+M624,L05,CNC Router,180,3/12/2016,90,2026-05-19,Operational
+M625,L10,Paper Cutting Machine,180,17/3/2015,60,2026-08-13,Operational
+M626,L08,Hydraulic Press,60,3/4/2020,90,2026-10-30,Operational
+M627,L02,Weaving Machine,90,5/12/2019,90,2026-09-27,Operational
+M628,L01,Conveyor,60,22/9/2021,60,2026-09-05,Operational
+M629,L06,Welding Machine,90,28/7/2023,60,2026-09-17,Operational
+M630,L08,Grinding Machine,90,16/9/2018,30,2026-07-20,Operational
+M631,L02,Textile Cutting Machine,90,5/10/2021,60,2026-07-05,Operational
+M632,L10,Printing Machine,180,29/4/2022,90,2026-10-18,Idle
+M633,L03,Soldering Machine,30,7/8/2022,90,2026-11-19,Under Maintenance
+M634,L04,Injection Molding Machine,120,28/9/2024,90,2026-11-05,Under Maintenance
+M635,L01,Industrial Mixer,30,15/2/2019,60,2026-08-30,Under Maintenance
+M636,L02,Weaving Machine,60,18/4/2025,90,2026-11-23,Operational
+M637,L07,Packaging Machine,30,22/4/2015,60,2026-11-25,Operational
+M638,L08,Hydraulic Press,90,27/11/2021,90,2026-09-27,Operational
+M639,L04,Metal Press,60,13/4/2020,120,2026-09-14,Operational
+M640,L02,Knitting Machine,60,30/6/2018,90,2026-05-22,Operational
+M641,L10,Printing Machine,90,4/6/2016,90,2026-07-13,Operational
+M642,L10,Printing Machine,90,5/12/2025,180,2026-07-14,Operational
+M643,L01,Conveyor,15,10/8/2018,30,2026-06-04,Operational
+M644,L08,Hydraulic Press,90,13/1/2020,60,2026-05-19,Operational
+M645,L06,Welding Machine,60,24/7/2024,60,2026-10-25,Operational
+M646,L10,Binding Machine,60,29/1/2018,180,2026-06-13,Operational
+M647,L06,Molding Machine,90,19/5/2025,60,2026-08-16,Operational
+M648,L06,Metal Cutting Machine,90,29/8/2019,30,2026-08-07,Under Maintenance
+M649,L08,Grinding Machine,30,5/5/2021,60,2026-07-02,Operational
+M650,L03,Soldering Machine,90,9/4/2021,30,2026-09-26,Operational
+M651,L05,Wood Cutting Machine,90,20/9/2024,180,2026-10-28,Operational
+M652,L06,Welding Machine,90,9/7/2022,60,2026-10-19,Operational
+M653,L10,Printing Machine,180,7/11/2016,60,2026-06-05,Operational
+M654,L02,Sewing Machine,90,18/3/2018,60,2026-10-09,Operational
+M655,L08,CNC Machine,60,29/9/2022,90,2026-06-27,Operational
+M656,L01,Food Packaging Machine,60,5/9/2021,60,2026-07-21,Operational
+M657,L09,Packaging Machine,60,16/6/2020,120,2026-10-16,Operational
+M658,L07,Liquid Filling Machine,30,25/6/2019,15,2026-11-08,Operational
+M659,L04,Assembly Machine,90,12/3/2022,60,2026-06-07,Under Maintenance
+M660,L04,Injection Molding Machine,90,26/2/2017,60,2026-07-29,Operational
+M661,L01,Conveyor,60,27/10/2015,15,2026-06-21,Operational
+M662,L10,Printing Machine,60,17/4/2023,60,2026-06-22,Operational
+M663,L03,Electronic Assembly Machine,30,24/8/2022,30,2026-05-20,Breakdown
+M664,L03,Soldering Machine,60,22/12/2020,30,2026-05-18,Idle
+M665,L02,Textile Cutting Machine,30,24/1/2019,30,2026-05-30,Operational
+M666,L10,Paper Cutting Machine,60,27/4/2016,60,2026-06-14,Idle
+M667,L09,Assembly Machine,60,21/5/2018,120,2026-09-21,Operational
+M668,L03,Soldering Machine,90,2/3/2021,90,2026-06-09,Operational
+M669,L01,Industrial Mixer,15,4/12/2017,60,2026-05-23,Operational
+M670,L10,Binding Machine,180,29/7/2018,60,2026-06-13,Operational
+M671,L06,Molding Machine,30,1/3/2016,90,2026-11-20,Operational
+M672,L09,Packaging Machine,90,4/10/2016,120,2026-08-09,Operational
+M673,L08,CNC Machine,30,6/12/2017,60,2026-08-17,Operational
+M674,L05,Wood Cutting Machine,90,25/2/2023,180,2026-07-14,Operational
+M675,L10,Printing Machine,90,25/3/2019,90,2026-09-06,Operational
+M676,L07,Packaging Machine,15,12/6/2021,30,2026-11-19,Operational
+M677,L02,Weaving Machine,30,2/12/2021,30,2026-07-21,Under Maintenance
+M678,L08,Hydraulic Press,60,5/3/2022,90,2026-09-20,Under Maintenance
+M679,L06,Molding Machine,30,7/9/2023,90,2026-08-28,Operational
+M680,L02,Textile Cutting Machine,60,21/4/2025,60,2026-06-19,Operational
+M681,L10,Printing Machine,90,14/9/2020,180,2026-08-14,Idle
+M682,L03,PCB Assembly Machine,90,2/2/2021,60,2026-10-24,Breakdown
+M683,L01,Industrial Mixer,60,31/10/2018,30,2026-08-18,Operational
+M684,L05,CNC Router,180,19/3/2017,180,2026-10-30,Operational
+M685,L10,Printing Machine,60,16/8/2019,60,2026-05-20,Operational
+M686,L08,Grinding Machine,90,31/7/2018,30,2026-05-29,Operational
+M687,L04,Assembly Machine,120,8/2/2020,60,2026-09-26,Operational
+M688,L05,CNC Router,180,17/12/2025,60,2026-09-11,Operational
+M689,L05,CNC Router,90,7/4/2023,60,2026-05-19,Breakdown
+M690,L06,Molding Machine,60,26/11/2017,90,2026-10-23,Operational
+M691,L06,Molding Machine,30,14/8/2016,30,2026-06-17,Operational
+M692,L08,CNC Machine,60,10/8/2021,30,2026-10-30,Operational
+M693,L03,PCB Assembly Machine,30,9/6/2017,60,2026-07-16,Operational
+M694,L10,Paper Cutting Machine,180,28/10/2023,90,2026-06-21,Operational
+M695,L08,Grinding Machine,30,2/4/2019,90,2026-06-09,Operational
+M696,L05,CNC Router,180,30/10/2019,180,2026-08-02,Operational
+M697,L03,Electronic Assembly Machine,60,3/3/2021,30,2026-06-27,Operational
+M698,L03,Soldering Machine,90,11/6/2016,60,2026-08-30,Operational
+M699,L03,Soldering Machine,60,4/5/2024,60,2026-06-17,Operational
+M700,L05,Drilling Machine,60,26/1/2024,180,2026-09-26,Operational
+M701,L05,Wood Cutting Machine,90,29/6/2024,180,2026-06-28,Operational
+M702,L01,Food Packaging Machine,15,21/7/2020,60,2026-08-15,Breakdown
+M703,L04,Metal Press,120,15/10/2016,120,2026-08-17,Operational
+M704,L04,Assembly Machine,60,2/3/2016,60,2026-10-19,Operational
+M705,L02,Knitting Machine,90,28/6/2018,60,2026-07-15,Operational
+M706,L06,Welding Machine,60,1/3/2015,90,2026-10-15,Operational
+M707,L05,Wood Cutting Machine,180,30/3/2024,60,2026-10-13,Operational
+M708,L09,Assembly Machine,90,21/10/2019,120,2026-07-10,Operational
+M709,L08,CNC Machine,90,7/9/2017,30,2026-10-14,Breakdown
+M710,L01,Food Filling Machine,60,13/1/2024,15,2026-08-04,Operational
+M711,L05,Wood Cutting Machine,90,16/2/2016,180,2026-10-17,Operational
+M712,L03,PCB Assembly Machine,30,1/7/2018,30,2026-06-11,Operational
+M713,L10,Printing Machine,180,10/1/2022,90,2026-06-13,Operational
+M714,L03,Soldering Machine,90,25/6/2020,60,2026-11-16,Operational
+M715,L07,Blending Machine,60,27/7/2016,30,2026-05-18,Operational
+M716,L08,Hydraulic Press,30,6/10/2015,60,2026-11-23,Operational
+M717,L04,Injection Molding Machine,120,19/8/2023,90,2026-09-09,Operational
+M718,L01,Food Packaging Machine,15,10/12/2025,60,2026-10-28,Operational
+M719,L01,Food Filling Machine,60,22/12/2020,30,2026-10-05,Operational
+M720,L08,Hydraulic Press,30,28/6/2019,90,2026-10-22,Under Maintenance
+M721,L07,Packaging Machine,30,17/3/2023,60,2026-10-31,Under Maintenance
+M722,L09,Assembly Machine,120,16/4/2024,90,2026-10-04,Operational
+M723,L08,CNC Machine,60,6/2/2019,60,2026-08-24,Operational
+M724,L02,Knitting Machine,30,9/3/2017,60,2026-09-18,Operational
+M725,L01,Food Packaging Machine,30,2/4/2018,30,2026-07-09,Breakdown
+M726,L06,Welding Machine,90,28/5/2019,90,2026-09-02,Operational
+M727,L09,Injection Molding Machine,90,30/10/2019,90,2026-07-24,Operational
+M728,L10,Printing Machine,180,24/7/2018,60,2026-06-15,Operational
+M729,L03,Soldering Machine,60,1/6/2015,90,2026-05-16,Operational
+M730,L02,Sewing Machine,90,14/5/2020,60,2026-08-25,Operational
+M731,L09,Injection Molding Machine,60,10/11/2019,120,2026-09-07,Breakdown
+M732,L07,Blending Machine,30,18/3/2020,60,2026-10-26,Operational
+M733,L09,Injection Molding Machine,90,31/3/2018,120,2026-06-30,Operational
+M734,L02,Weaving Machine,30,17/8/2016,30,2026-07-06,Operational
+M735,L01,Food Packaging Machine,15,22/1/2017,60,2026-09-04,Under Maintenance
+M736,L06,Molding Machine,60,5/8/2024,30,2026-10-27,Operational
+M737,L01,Industrial Mixer,60,26/12/2017,30,2026-07-28,Operational
+M738,L06,Welding Machine,30,25/5/2025,30,2026-08-21,Operational
+M739,L01,Conveyor,30,16/12/2015,30,2026-11-26,Operational
+M740,L02,Textile Cutting Machine,30,16/7/2020,30,2026-05-29,Operational
+M741,L01,Food Filling Machine,15,10/12/2023,60,2026-08-18,Under Maintenance
+M742,L09,Assembly Machine,90,7/7/2022,120,2026-08-25,Operational
+M743,L02,Textile Cutting Machine,30,14/7/2025,90,2026-08-05,Operational
+M744,L01,Industrial Mixer,60,7/2/2022,60,2026-06-18,Operational
+M745,L06,Molding Machine,90,2/4/2024,90,2026-11-26,Operational
+M746,L10,Binding Machine,180,21/5/2015,60,2026-08-21,Under Maintenance
+M747,L01,Food Filling Machine,60,18/6/2017,30,2026-09-02,Operational
+M748,L01,Conveyor,60,17/8/2021,60,2026-07-08,Operational
+M749,L05,Wood Cutting Machine,90,7/12/2023,180,2026-06-06,Operational
+M750,L03,Soldering Machine,90,11/8/2017,60,2026-11-18,Breakdown
+M751,L09,Packaging Machine,60,28/8/2022,120,2026-08-11,Operational
+M752,L08,CNC Machine,30,30/8/2016,30,2026-07-05,Operational
+M753,L08,Grinding Machine,60,13/7/2023,30,2026-07-20,Operational
+M754,L10,Binding Machine,60,14/7/2017,60,2026-07-19,Breakdown
+M755,L05,Drilling Machine,180,1/12/2015,60,2026-09-07,Operational
+M756,L01,Food Packaging Machine,15,21/7/2023,15,2026-10-15,Under Maintenance
+M757,L08,CNC Machine,60,1/12/2019,90,2026-11-05,Operational
+M758,L08,Grinding Machine,60,12/7/2018,30,2026-10-24,Operational
+M759,L07,Liquid Filling Machine,60,10/2/2024,60,2026-10-18,Breakdown
+M760,L09,Packaging Machine,90,19/4/2020,60,2026-06-10,Operational
+M761,L04,Metal Press,90,19/7/2019,60,2026-06-08,Operational
+M762,L04,Metal Press,60,1/10/2022,120,2026-08-23,Operational
+M763,L02,Weaving Machine,90,10/11/2023,60,2026-10-16,Operational
+M764,L02,Knitting Machine,30,21/1/2023,60,2026-09-28,Operational
+M765,L06,Metal Cutting Machine,90,23/1/2024,30,2026-11-02,Operational
+M766,L10,Binding Machine,90,14/10/2022,60,2026-11-13,Operational
+M767,L02,Weaving Machine,60,27/1/2017,90,2026-11-29,Breakdown
+M768,L05,CNC Router,60,25/6/2025,60,2026-11-29,Under Maintenance
+M769,L07,Blending Machine,60,24/1/2015,60,2026-11-18,Operational
+M770,L04,Assembly Machine,120,10/5/2018,60,2026-10-18,Breakdown
+M771,L04,Metal Press,120,15/3/2020,60,2026-11-12,Breakdown
+M772,L07,Blending Machine,60,6/6/2016,15,2026-08-25,Breakdown
+M773,L06,Welding Machine,90,7/1/2017,30,2026-12-02,Operational
+M774,L04,Assembly Machine,60,6/4/2017,90,2026-06-10,Operational
+M775,L07,Blending Machine,30,19/11/2015,15,2026-11-04,Operational
+M776,L09,Injection Molding Machine,120,12/2/2021,120,2026-06-01,Operational
+M777,L08,Hydraulic Press,90,12/3/2015,90,2026-11-04,Operational
+M778,L09,Injection Molding Machine,120,18/12/2022,120,2026-09-11,Operational
+M779,L08,Hydraulic Press,60,30/11/2024,60,2026-06-07,Operational
+M780,L10,Paper Cutting Machine,180,3/12/2024,90,2026-10-01,Operational
+M781,L04,Assembly Machine,120,8/7/2019,120,2026-08-02,Operational
+M782,L08,CNC Machine,60,3/5/2018,30,2026-10-09,Operational
+M783,L03,PCB Assembly Machine,30,4/7/2018,60,2026-08-07,Operational
+M784,L10,Paper Cutting Machine,90,14/11/2015,180,2026-06-30,Operational
+M785,L07,Blending Machine,30,30/1/2022,30,2026-09-23,Breakdown
+M786,L03,Electronic Assembly Machine,90,30/12/2017,60,2026-07-16,Operational
+M787,L05,Wood Cutting Machine,60,9/6/2016,180,2026-07-06,Operational
+M788,L01,Conveyor,30,5/11/2017,15,2026-09-04,Operational
+M789,L02,Sewing Machine,30,1/3/2018,60,2026-10-05,Under Maintenance
+M790,L07,Packaging Machine,30,19/8/2022,60,2026-07-27,Operational
+M791,L03,Electronic Assembly Machine,30,5/11/2017,90,2026-10-23,Operational
+M792,L05,CNC Router,60,9/2/2021,180,2026-08-31,Operational
+M793,L04,Metal Press,90,11/10/2021,120,2026-08-13,Operational
+M794,L05,Drilling Machine,60,4/8/2016,90,2026-05-22,Breakdown
+M795,L07,Liquid Filling Machine,60,27/10/2019,15,2026-07-21,Operational
+M796,L09,Injection Molding Machine,90,13/7/2020,120,2026-07-14,Operational
+M797,L08,Grinding Machine,30,11/6/2023,30,2026-11-24,Operational
+M798,L08,Grinding Machine,90,23/5/2017,90,2026-07-06,Operational
+M799,L10,Binding Machine,90,11/12/2020,60,2026-06-20,Operational
+M800,L02,Knitting Machine,60,3/4/2020,90,2026-09-29,Operational
+M801,L01,Food Filling Machine,15,7/3/2016,15,2026-05-17,Operational
+M802,L05,Wood Cutting Machine,60,16/8/2019,60,2026-08-21,Operational
+M803,L07,Blending Machine,60,7/1/2018,15,2026-05-19,Operational
+M804,L07,Liquid Filling Machine,30,15/5/2025,15,2026-09-05,Operational
+M805,L10,Binding Machine,180,29/3/2016,60,2026-10-06,Operational
+M806,L03,PCB Assembly Machine,90,28/8/2017,90,2026-11-03,Operational
+M807,L09,Assembly Machine,90,9/11/2024,60,2026-09-26,Under Maintenance
+M808,L07,Blending Machine,15,15/7/2015,15,2026-09-11,Operational
+M809,L08,CNC Machine,90,20/5/2025,60,2026-10-05,Idle
+M810,L09,Packaging Machine,90,27/12/2019,90,2026-10-11,Operational
+M811,L09,Assembly Machine,120,23/4/2023,60,2026-09-06,Operational
+M812,L01,Industrial Mixer,60,26/5/2024,30,2026-05-20,Idle
+M813,L05,Wood Cutting Machine,60,27/9/2024,180,2026-05-20,Operational
+M814,L02,Sewing Machine,60,25/5/2022,90,2026-08-17,Breakdown
+M815,L01,Food Packaging Machine,60,23/10/2015,30,2026-06-09,Operational
+M816,L07,Packaging Machine,60,23/5/2024,15,2026-09-06,Operational
+M817,L09,Injection Molding Machine,60,19/11/2017,60,2026-07-09,Under Maintenance
+M818,L04,Metal Press,120,28/1/2021,90,2026-05-31,Operational
+M819,L01,Industrial Mixer,60,1/7/2023,60,2026-07-02,Under Maintenance
+M820,L09,Assembly Machine,60,16/3/2018,120,2026-09-19,Operational
+M821,L10,Binding Machine,60,28/6/2017,60,2026-10-15,Idle
+M822,L02,Sewing Machine,60,22/11/2015,90,2026-09-10,Operational
+M823,L05,CNC Router,180,20/9/2023,60,2026-08-03,Breakdown
+M824,L06,Welding Machine,30,12/8/2021,30,2026-08-01,Operational
+M825,L05,CNC Router,90,15/1/2024,90,2026-10-27,Operational
+M826,L04,Injection Molding Machine,60,17/2/2021,120,2026-08-21,Operational
+M827,L03,Electronic Assembly Machine,30,22/8/2020,60,2026-08-08,Operational
+M828,L09,Assembly Machine,120,24/6/2015,90,2026-11-10,Idle
+M829,L09,Injection Molding Machine,60,7/2/2015,90,2026-09-25,Operational
+M830,L09,Injection Molding Machine,120,12/8/2023,90,2026-07-28,Operational
+M831,L10,Binding Machine,180,15/4/2023,180,2026-06-23,Operational
+M832,L09,Injection Molding Machine,60,12/8/2016,60,2026-05-24,Under Maintenance
+M833,L08,Hydraulic Press,60,1/7/2024,90,2026-06-23,Operational
+M834,L04,Metal Press,120,15/2/2021,120,2026-10-31,Operational
+M835,L10,Printing Machine,60,17/8/2017,180,2026-10-20,Idle
+M836,L01,Food Filling Machine,60,17/9/2015,30,2026-10-23,Under Maintenance
+M837,L10,Printing Machine,90,23/6/2018,90,2026-08-27,Operational
+M838,L10,Binding Machine,180,19/5/2023,60,2026-06-04,Idle
+M839,L02,Sewing Machine,30,18/8/2024,90,2026-09-29,Operational
+M840,L04,Metal Press,120,30/8/2022,90,2026-07-01,Operational
+M841,L09,Packaging Machine,120,3/6/2021,90,2026-08-31,Operational
+M842,L06,Welding Machine,60,21/8/2022,30,2026-08-24,Breakdown
+M843,L07,Blending Machine,15,20/9/2025,15,2026-08-01,Operational
+M844,L04,Assembly Machine,60,5/2/2025,60,2026-05-24,Operational
+M845,L09,Assembly Machine,90,26/5/2018,90,2026-10-29,Operational
+M846,L10,Binding Machine,180,21/2/2016,180,2026-10-03,Operational
+M847,L01,Industrial Mixer,30,26/5/2015,15,2026-06-15,Operational
+M848,L01,Industrial Mixer,30,16/3/2021,60,2026-09-20,Operational
+M849,L01,Industrial Mixer,60,6/4/2022,60,2026-06-28,Operational
+M850,L05,Wood Cutting Machine,180,19/9/2023,180,2026-07-16,Operational
+M851,L03,PCB Assembly Machine,60,7/5/2025,90,2026-05-29,Operational
+M852,L04,Metal Press,60,20/3/2016,60,2026-06-13,Operational
+M853,L01,Conveyor,15,3/1/2024,60,2026-09-16,Operational
+M854,L02,Weaving Machine,90,22/8/2015,60,2026-10-10,Operational
+M855,L09,Packaging Machine,60,2/9/2019,90,2026-10-30,Operational
+M856,L08,Grinding Machine,30,21/11/2021,30,2026-11-02,Breakdown
+M857,L03,Soldering Machine,90,13/9/2019,90,2026-10-02,Under Maintenance
+M858,L05,Wood Cutting Machine,60,21/1/2018,180,2026-10-17,Under Maintenance
+M859,L10,Binding Machine,60,25/4/2025,90,2026-11-11,Under Maintenance
+M860,L10,Printing Machine,90,2/5/2016,180,2026-11-13,Operational
+M861,L09,Assembly Machine,90,23/9/2019,60,2026-08-31,Operational
+M862,L10,Printing Machine,60,4/3/2020,180,2026-10-20,Operational
+M863,L09,Injection Molding Machine,60,12/7/2021,60,2026-10-22,Operational
+M864,L06,Molding Machine,90,15/2/2018,30,2026-11-29,Operational
+M865,L04,Injection Molding Machine,90,8/2/2021,90,2026-05-29,Operational
+M866,L08,CNC Machine,90,18/9/2020,90,2026-10-08,Operational
+M867,L07,Blending Machine,60,3/8/2016,15,2026-07-24,Operational
+M868,L05,Drilling Machine,180,4/8/2017,60,2026-06-28,Operational
+M869,L07,Liquid Filling Machine,15,16/4/2019,60,2026-08-20,Breakdown
+M870,L05,Drilling Machine,90,29/4/2018,180,2026-11-01,Breakdown
+M871,L04,Injection Molding Machine,120,20/6/2024,60,2026-09-06,Breakdown
+M872,L06,Metal Cutting Machine,30,8/9/2023,60,2026-08-03,Operational
+M873,L08,Hydraulic Press,30,23/4/2025,30,2026-10-29,Operational
+M874,L04,Injection Molding Machine,120,27/4/2025,60,2026-07-06,Operational
+M875,L02,Knitting Machine,30,29/9/2023,90,2026-08-07,Operational
+M876,L04,Metal Press,60,2/8/2023,120,2026-09-04,Under Maintenance
+M877,L04,Assembly Machine,120,21/9/2022,90,2026-09-13,Operational
+M878,L01,Food Packaging Machine,60,1/6/2016,60,2026-11-06,Operational
+M879,L08,Hydraulic Press,60,25/11/2016,90,2026-06-01,Idle
+M880,L05,Wood Cutting Machine,60,20/11/2016,90,2026-10-04,Operational
+M881,L04,Assembly Machine,120,5/3/2025,60,2026-10-04,Operational
+M882,L10,Binding Machine,180,8/7/2017,60,2026-07-02,Operational
+M883,L03,Electronic Assembly Machine,60,26/8/2015,30,2026-06-05,Operational
+M884,L03,PCB Assembly Machine,60,18/5/2022,30,2026-11-24,Operational
+M885,L06,Welding Machine,60,6/1/2015,60,2026-07-19,Operational
+M886,L05,Wood Cutting Machine,180,4/2/2016,60,2026-09-07,Breakdown
+M887,L01,Food Packaging Machine,60,31/8/2021,15,2026-09-16,Operational
+M888,L08,Grinding Machine,30,10/7/2024,30,2026-10-08,Operational
+M889,L01,Industrial Mixer,60,21/2/2023,30,2026-11-03,Operational
+M890,L01,Food Packaging Machine,60,8/5/2020,15,2026-09-04,Operational
+M891,L08,Grinding Machine,30,20/12/2017,60,2026-07-23,Operational
+M892,L05,Drilling Machine,90,25/6/2021,180,2026-08-10,Idle
+M893,L03,Soldering Machine,30,8/1/2022,60,2026-11-30,Operational
+M894,L05,Drilling Machine,60,9/10/2023,90,2026-05-23,Operational
+M895,L04,Assembly Machine,60,16/12/2016,120,2026-08-08,Operational
+M896,L08,Hydraulic Press,30,13/7/2020,60,2026-08-01,Operational
+M897,L04,Assembly Machine,120,30/5/2022,60,2026-11-14,Operational
+M898,L04,Metal Press,90,18/3/2024,90,2026-09-12,Operational
+M899,L08,CNC Machine,90,3/6/2017,60,2026-08-22,Operational
+M900,L09,Injection Molding Machine,90,29/1/2018,120,2026-06-18,Operational
+M901,L08,Grinding Machine,30,26/1/2017,90,2026-10-03,Operational
+M902,L07,Packaging Machine,60,8/10/2021,30,2026-10-30,Operational
+M903,L07,Blending Machine,30,21/5/2015,60,2026-07-08,Breakdown
+M904,L02,Knitting Machine,30,27/8/2025,30,2026-10-17,Operational
+M905,L09,Injection Molding Machine,120,16/1/2021,90,2026-08-12,Operational
+M906,L09,Packaging Machine,120,9/10/2017,60,2026-07-17,Operational
+M907,L07,Blending Machine,15,18/5/2025,30,2026-06-03,Operational
+M908,L08,Hydraulic Press,30,25/4/2025,90,2026-09-12,Operational
+M909,L05,Wood Cutting Machine,90,1/6/2016,180,2026-08-07,Operational
+M910,L07,Packaging Machine,30,12/5/2023,60,2026-11-13,Breakdown
+M911,L06,Metal Cutting Machine,30,14/5/2021,60,2026-07-15,Operational
+M912,L06,Molding Machine,90,10/1/2018,60,2026-10-17,Under Maintenance
+M913,L05,Drilling Machine,90,12/10/2019,60,2026-10-25,Operational
+M914,L01,Industrial Mixer,30,18/6/2017,60,2026-10-31,Operational
+M915,L04,Injection Molding Machine,60,29/10/2023,90,2026-11-12,Operational
+M916,L02,Sewing Machine,60,16/10/2019,30,2026-07-24,Breakdown
+M917,L04,Injection Molding Machine,60,16/8/2019,60,2026-09-05,Operational
+M918,L07,Liquid Filling Machine,30,16/11/2025,15,2026-05-29,Operational
+M919,L03,Electronic Assembly Machine,60,24/3/2020,60,2026-10-09,Operational
+M920,L05,Wood Cutting Machine,60,24/9/2022,180,2026-11-29,Operational
+M921,L05,Drilling Machine,90,24/12/2016,180,2026-05-31,Operational
+M922,L02,Knitting Machine,60,4/3/2022,30,2026-10-26,Operational
+M923,L02,Weaving Machine,30,28/2/2024,30,2026-10-06,Operational
+M924,L09,Injection Molding Machine,90,29/4/2024,120,2026-09-11,Breakdown
+M925,L04,Injection Molding Machine,120,14/2/2022,120,2026-05-18,Operational
+M926,L07,Blending Machine,15,10/2/2019,30,2026-07-14,Operational
+M927,L03,Electronic Assembly Machine,90,12/5/2017,30,2026-06-15,Operational
+M928,L09,Assembly Machine,120,28/6/2015,60,2026-07-20,Operational
+M929,L08,Hydraulic Press,30,13/3/2025,90,2026-06-29,Operational
+M930,L09,Packaging Machine,90,11/9/2021,60,2026-05-20,Operational
+M931,L04,Metal Press,120,17/10/2016,90,2026-06-05,Operational
+M932,L03,PCB Assembly Machine,90,15/10/2018,30,2026-06-17,Operational
+M933,L05,Drilling Machine,180,21/9/2017,90,2026-07-04,Operational
+M934,L01,Industrial Mixer,60,19/11/2022,15,2026-11-03,Operational
+M935,L09,Assembly Machine,120,26/4/2018,60,2026-08-03,Idle
+M936,L10,Paper Cutting Machine,60,30/7/2017,180,2026-08-03,Operational
+M937,L03,PCB Assembly Machine,60,11/1/2015,60,2026-05-29,Operational
+M938,L09,Injection Molding Machine,90,15/12/2021,90,2026-11-12,Operational
+M939,L04,Assembly Machine,120,1/9/2015,60,2026-10-25,Operational
+M940,L01,Industrial Mixer,60,1/11/2019,30,2026-10-08,Operational
+M941,L01,Food Packaging Machine,60,21/4/2019,30,2026-10-25,Operational
+M942,L08,Hydraulic Press,30,6/8/2019,30,2026-06-24,Operational
+M943,L09,Injection Molding Machine,120,9/5/2024,60,2026-11-16,Operational
+M944,L09,Injection Molding Machine,120,11/5/2024,120,2026-06-24,Operational
+M945,L01,Food Filling Machine,15,20/12/2017,60,2026-08-20,Operational
+M946,L05,Wood Cutting Machine,60,24/7/2015,60,2026-05-18,Operational
+M947,L10,Binding Machine,60,20/9/2024,180,2026-10-04,Operational
+M948,L08,Hydraulic Press,30,15/10/2017,60,2026-11-12,Under Maintenance
+M949,L05,CNC Router,180,15/4/2023,90,2026-05-27,Under Maintenance
+M950,L01,Conveyor,30,18/1/2015,60,2026-09-27,Under Maintenance
+M951,L08,Grinding Machine,30,9/9/2024,90,2026-11-26,Operational
+M952,L04,Injection Molding Machine,90,11/7/2025,60,2026-06-24,Idle
+M953,L09,Injection Molding Machine,120,26/10/2017,90,2026-06-02,Operational
+M954,L07,Blending Machine,60,11/11/2023,15,2026-11-26,Operational
+M955,L02,Textile Cutting Machine,60,31/10/2017,60,2026-10-10,Operational
+M956,L03,Electronic Assembly Machine,60,12/5/2024,60,2026-08-26,Operational
+M957,L03,Soldering Machine,30,22/5/2021,90,2026-05-19,Operational
+M958,L07,Packaging Machine,15,9/9/2018,30,2026-08-17,Operational
+M959,L06,Welding Machine,60,9/3/2023,90,2026-11-04,Operational
+M960,L09,Assembly Machine,60,1/6/2017,60,2026-10-01,Operational
+M961,L07,Liquid Filling Machine,15,1/11/2015,15,2026-08-01,Operational
+M962,L08,CNC Machine,60,24/9/2019,60,2026-11-02,Operational
+M963,L04,Injection Molding Machine,120,30/10/2015,60,2026-10-15,Under Maintenance
+M964,L06,Welding Machine,30,21/4/2019,90,2026-10-30,Operational
+M965,L01,Food Filling Machine,15,28/5/2023,30,2026-08-17,Operational
+M966,L04,Assembly Machine,60,9/5/2016,90,2026-10-10,Operational
+M967,L08,CNC Machine,90,28/1/2016,30,2026-07-10,Operational
+M968,L04,Assembly Machine,120,12/11/2019,60,2026-11-15,Operational
+M969,L04,Assembly Machine,120,20/4/2023,60,2026-05-19,Under Maintenance
+M970,L07,Packaging Machine,15,5/9/2017,30,2026-07-23,Operational
+M971,L05,Drilling Machine,180,26/11/2022,60,2026-05-21,Operational
+M972,L01,Conveyor,60,19/1/2024,60,2026-06-23,Operational
+M973,L10,Printing Machine,60,4/8/2022,90,2026-09-06,Breakdown
+M974,L10,Binding Machine,180,11/5/2023,60,2026-08-31,Operational
+M975,L10,Paper Cutting Machine,90,30/5/2015,180,2026-06-06,Idle
+M976,L07,Packaging Machine,60,28/8/2019,60,2026-11-09,Operational
+M977,L07,Packaging Machine,30,7/4/2016,15,2026-07-27,Operational
+M978,L04,Assembly Machine,60,14/11/2017,90,2026-10-08,Operational
+M979,L01,Food Packaging Machine,15,6/5/2021,30,2026-10-04,Operational
+M980,L07,Packaging Machine,60,17/10/2015,60,2026-08-11,Operational
+M981,L02,Knitting Machine,90,4/11/2020,60,2026-08-28,Operational
+M982,L09,Injection Molding Machine,90,22/6/2019,90,2026-06-08,Operational
+M983,L10,Binding Machine,180,4/5/2025,90,2026-06-26,Operational
+M984,L07,Packaging Machine,60,5/11/2017,60,2026-10-05,Operational
+M985,L07,Blending Machine,60,24/4/2024,30,2026-06-08,Operational
+M986,L04,Injection Molding Machine,90,30/12/2025,60,2026-09-08,Idle
+M987,L07,Blending Machine,15,6/2/2017,15,2026-10-14,Operational
+M988,L01,Conveyor,30,19/5/2024,30,2026-09-14,Operational
+M989,L02,Knitting Machine,90,14/2/2017,30,2026-09-19,Operational
+M990,L10,Printing Machine,90,22/11/2020,90,2026-06-11,Operational
+M991,L05,Wood Cutting Machine,60,11/9/2019,60,2026-07-07,Breakdown
+M992,L10,Binding Machine,90,29/7/2017,180,2026-09-30,Operational
+M993,L08,CNC Machine,60,12/4/2019,90,2026-11-08,Breakdown
+M994,L01,Food Packaging Machine,15,2/9/2015,15,2026-06-09,Operational
+M995,L10,Binding Machine,90,23/11/2019,60,2026-08-05,Idle
+M996,L08,CNC Machine,30,27/3/2018,30,2026-07-05,Breakdown
+M997,L08,Grinding Machine,90,25/1/2025,90,2026-09-04,Operational
+M998,L06,Metal Cutting Machine,30,18/5/2019,30,2026-09-25,Under Maintenance
+M999,L05,Drilling Machine,180,23/4/2020,90,2026-06-21,Operational
+M1000,L07,Liquid Filling Machine,60,5/7/2015,60,2026-11-22,Operational

@@ -1,0 +1,241 @@
+product_id,name,category,unit_cost,stock_quantity,reorder_level,maximum_stock_level
+P1,Family Pack Frozen Pizza,Food - Frozen,2172.74,458,56,336
+P2,Deluxe Power Bank,Electronics,4157.23,13,22,66
+P3,Family Pack Caesar Dressing,Food - Dressings,1108.04,49,36,216
+P4,Organic Foam Roller,Fitness,1782.19,46,51,153
+P5,Family Pack Wireless Mouse,Electronics,2551.37,93,16,64
+P6,Deluxe Sports Socks,Apparel,2438.4,30,21,105
+P7,Deluxe Rain Poncho,Apparel,4245.73,34,45,135
+P8,Classic Cooking Pot,Home & Kitchen,2184.75,76,15,60
+P9,Family Pack Toothpaste,Personal Care,1185.31,106,35,105
+P10,Premium Frozen Pizza,Food - Frozen,1063.15,150,26,156
+P11,Classic Storage Container,Home & Kitchen,3075.08,102,28,112
+P12,Organic Sports Socks,Apparel,2593.23,9,13,65
+P13,Deluxe Italian Dressing,Food - Dressings,396.13,32,43,172
+P14,Classic Jump Rope,Fitness,1949.82,36,21,63
+P15,Organic LED Desk Lamp,Electronics,6145.36,56,46,184
+P16,Premium Bamboo Cutting Board,Home & Kitchen,2844.04,88,36,180
+P17,Family Pack Honey Mustard,Food - Dressings,1106.03,129,30,120
+P18,Family Pack Cutlery Set,Home & Kitchen,532.6,47,29,174
+P19,Value Denim Jacket,Apparel,2727.07,13,49,147
+P20,Premium Rain Poncho,Apparel,2099.82,49,18,90
+P21,Deluxe Brake Pad Set,Automotive,2303.34,110,20,120
+P22,Premium Car Phone Mount,Automotive,2286.71,121,51,153
+P23,Classic Yoga Mat,Fitness,1587.61,69,52,156
+P24,Premium Cutlery Set,Home & Kitchen,1237.2,54,16,64
+P25,Deluxe Water Bottle,Home & Kitchen,2268.93,64,31,124
+P26,Classic Face Wash,Personal Care,1029.35,13,26,78
+P27,Classic Foam Roller,Fitness,2556.49,16,12,36
+P28,Classic Toothpaste,Personal Care,905.67,96,26,104
+P29,Value Wool Beanie,Apparel,4558.07,44,45,135
+P30,Deluxe LED Desk Lamp,Electronics,5643.94,118,44,132
+P31,Classic Wiper Blade,Automotive,5464.6,23,37,148
+P32,Organic Resistance Bands,Fitness,2673.37,86,60,180
+P33,Organic Dumbbell Set,Fitness,3198.75,123,52,156
+P34,Deluxe Toothpaste,Personal Care,1064.61,66,36,144
+P35,Classic Balsamic Vinaigrette,Food - Dressings,1238.86,10,21,126
+P36,Deluxe Hand Soap,Personal Care,582.54,158,36,144
+P37,Value Bluetooth Speaker,Electronics,4122.44,102,12,72
+P38,Family Pack Italian Dressing,Food - Dressings,531.76,325,60,240
+P39,Family Pack Wool Beanie,Apparel,3957.3,154,31,155
+P40,Organic Power Bank,Electronics,3983.62,169,32,192
+P41,Classic Bamboo Cutting Board,Home & Kitchen,1124.99,19,11,33
+P42,Value Caesar Dressing,Food - Dressings,714.82,13,26,78
+P43,Premium Body Lotion,Personal Care,315.65,190,60,300
+P44,Classic Berry Smoothie Pack,Food - Frozen,1541.3,275,46,184
+P45,Classic Frozen Pizza,Food - Frozen,2413.09,60,43,172
+P46,Value Shampoo,Personal Care,919.75,46,31,155
+P47,Organic Wireless Mouse,Electronics,4518.0,70,29,145
+P48,Deluxe Foam Roller,Fitness,3344.95,155,28,112
+P49,Value Ranch Dressing,Food - Dressings,787.29,130,53,212
+P50,Premium Cotton T-Shirt,Apparel,4014.49,37,10,50
+P51,Classic Cutlery Set,Home & Kitchen,2864.7,161,48,240
+P52,Value Ice Cream Tub,Food - Frozen,2051.13,245,42,252
+P53,Deluxe Ranch Dressing,Food - Dressings,1059.53,136,52,156
+P54,Deluxe Storage Container,Home & Kitchen,1322.04,79,31,93
+P55,Classic Resistance Bands,Fitness,963.51,47,29,116
+P56,Family Pack Ranch Dressing,Food - Dressings,387.39,123,25,150
+P57,Family Pack Balsamic Vinaigrette,Food - Dressings,893.25,85,36,144
+P58,Classic Dumbbell Set,Fitness,3220.92,25,25,100
+P59,Organic Cutlery Set,Home & Kitchen,1115.6,87,59,177
+P60,Organic Oil Filter,Automotive,5562.59,15,54,324
+P61,Premium Water Bottle,Home & Kitchen,2836.52,14,17,102
+P62,Classic Sports Socks,Apparel,3218.2,158,45,225
+P63,Family Pack Bluetooth Speaker,Electronics,4844.35,336,56,336
+P64,Deluxe Wool Beanie,Apparel,1537.3,116,20,120
+P65,Premium Ranch Dressing,Food - Dressings,881.52,183,50,250
+P66,Premium Brake Pad Set,Automotive,2214.36,116,25,125
+P67,Family Pack Face Wash,Personal Care,280.58,96,27,135
+P68,Family Pack Jump Rope,Fitness,2736.69,28,19,76
+P69,Premium Bluetooth Speaker,Electronics,4994.43,83,14,84
+P70,Value Water Bottle,Home & Kitchen,3666.93,37,13,52
+P71,Organic Water Bottle,Home & Kitchen,1831.33,120,47,141
+P72,Deluxe Frozen Pizza,Food - Frozen,2250.86,34,10,50
+P73,Value Power Bank,Electronics,4768.77,70,36,144
+P74,Family Pack Wiper Blade,Automotive,4930.15,54,11,66
+P75,Deluxe Dumbbell Set,Fitness,3449.88,88,56,224
+P76,Premium Veggie Stir Fry Mix,Food - Frozen,1759.47,119,44,132
+P77,Organic Balsamic Vinaigrette,Food - Dressings,1340.22,15,11,33
+P78,Organic Jump Rope,Fitness,1450.32,74,21,63
+P79,Value Face Wash,Personal Care,478.26,78,30,150
+P80,Value Resistance Bands,Fitness,950.4,156,36,180
+P81,Family Pack Berry Smoothie Pack,Food - Frozen,1181.18,88,44,132
+P82,Classic Ranch Dressing,Food - Dressings,539.23,21,14,42
+P83,Deluxe Shampoo,Personal Care,869.46,60,11,44
+P84,Premium Wool Beanie,Apparel,3927.73,111,46,184
+P85,Value Sports Socks,Apparel,4837.72,30,20,60
+P86,Organic Veggie Stir Fry Mix,Food - Frozen,1474.31,40,16,48
+P87,Deluxe Oil Filter,Automotive,5102.03,44,55,220
+P88,Organic Denim Jacket,Apparel,4311.35,44,25,75
+P89,Value Jump Rope,Fitness,2934.85,120,48,144
+P90,Value Berry Smoothie Pack,Food - Frozen,1660.13,49,32,192
+P91,Classic Shampoo,Personal Care,690.2,83,31,93
+P92,Family Pack Oil Filter,Automotive,4448.74,154,37,185
+P93,Family Pack Power Bank,Electronics,3525.62,120,37,148
+P94,Organic Car Phone Mount,Automotive,4574.44,255,44,264
+P95,Value Wireless Mouse,Electronics,8509.66,133,27,135
+P96,Classic Rain Poncho,Apparel,3021.31,222,27,162
+P97,Organic Hand Soap,Personal Care,1050.95,305,52,312
+P98,Premium Berry Smoothie Pack,Food - Frozen,1239.2,178,21,126
+P99,Premium Cooking Pot,Home & Kitchen,3818.22,93,27,135
+P100,Premium Shampoo,Personal Care,755.18,46,15,60
+P101,Premium Wireless Mouse,Electronics,4861.31,87,25,150
+P102,Classic Ice Cream Tub,Food - Frozen,1976.04,23,11,33
+P103,Organic Toothpaste,Personal Care,543.76,96,29,145
+P104,Classic Car Phone Mount,Automotive,2135.86,173,57,285
+P105,Value Dumbbell Set,Fitness,1720.42,6,26,104
+P106,Value Cutlery Set,Home & Kitchen,2194.7,323,57,228
+P107,Organic Wool Beanie,Apparel,1292.94,269,56,280
+P108,Organic Cooking Pot,Home & Kitchen,2978.06,121,24,120
+P109,Deluxe Wiper Blade,Automotive,3632.8,1,18,90
+P110,Family Pack Brake Pad Set,Automotive,1243.71,179,54,216
+P111,Organic Honey Mustard,Food - Dressings,708.85,38,10,50
+P112,Classic Water Bottle,Home & Kitchen,899.3,43,13,65
+P113,Premium Power Bank,Electronics,2637.95,20,14,84
+P114,Classic Body Lotion,Personal Care,318.45,15,46,230
+P115,Organic Cotton T-Shirt,Apparel,3968.19,173,58,348
+P116,Family Pack Spark Plug Kit,Automotive,5258.88,110,34,204
+P117,Premium Storage Container,Home & Kitchen,2633.71,52,37,185
+P118,Deluxe Resistance Bands,Fitness,2526.34,83,57,171
+P119,Value Spark Plug Kit,Automotive,3625.56,90,26,78
+P120,Value Hand Soap,Personal Care,669.91,58,20,60
+P121,Value Frozen Pizza,Food - Frozen,1995.08,30,12,48
+P122,Family Pack Ice Cream Tub,Food - Frozen,2139.31,72,39,117
+P123,Deluxe Cutlery Set,Home & Kitchen,1286.83,189,50,200
+P124,Family Pack Rain Poncho,Apparel,674.33,28,19,95
+P125,Family Pack Cooking Pot,Home & Kitchen,2492.22,271,60,300
+P126,Classic Spark Plug Kit,Automotive,2311.68,22,28,168
+P127,Deluxe USB-C Charger,Electronics,4783.19,161,35,175
+P128,Value Storage Container,Home & Kitchen,1628.13,142,48,144
+P129,Family Pack Resistance Bands,Fitness,3073.49,21,26,78
+P130,Value Toothpaste,Personal Care,1021.42,132,46,138
+P131,Classic Denim Jacket,Apparel,2564.3,68,46,138
+P132,Classic Veggie Stir Fry Mix,Food - Frozen,2494.81,143,51,306
+P133,Value Cotton T-Shirt,Apparel,2000.62,157,37,222
+P134,Deluxe Bluetooth Speaker,Electronics,2706.19,140,31,155
+P135,Organic Storage Container,Home & Kitchen,3347.48,138,36,216
+P136,Family Pack Shampoo,Personal Care,452.4,85,45,135
+P137,Organic Shampoo,Personal Care,857.66,17,17,102
+P138,Classic Frozen Waffles,Food - Frozen,1681.35,92,44,264
+P139,Value Balsamic Vinaigrette,Food - Dressings,361.93,243,49,294
+P140,Classic Oil Filter,Automotive,5368.49,83,27,108
+P141,Classic Wireless Mouse,Electronics,6066.54,40,41,123
+P142,Premium Jump Rope,Fitness,2335.85,26,25,100
+P143,Organic Face Wash,Personal Care,661.45,22,15,60
+P144,Premium Spark Plug Kit,Automotive,2246.87,62,17,68
+P145,Premium Balsamic Vinaigrette,Food - Dressings,1476.29,178,55,275
+P146,Deluxe Jump Rope,Fitness,1395.59,74,25,150
+P147,Value Rain Poncho,Apparel,3954.31,118,48,192
+P148,Value Bamboo Cutting Board,Home & Kitchen,1435.1,165,36,180
+P149,Family Pack Yoga Mat,Fitness,2407.8,47,10,50
+P150,Premium Wiper Blade,Automotive,3554.48,280,52,312
+P151,Value LED Desk Lamp,Electronics,4915.08,128,32,160
+P152,Family Pack Car Phone Mount,Automotive,3730.53,60,30,120
+P153,Classic Hand Soap,Personal Care,672.98,23,24,144
+P154,Value Cooking Pot,Home & Kitchen,3932.86,200,34,204
+P155,Organic Frozen Pizza,Food - Frozen,1364.39,37,41,123
+P156,Classic Honey Mustard,Food - Dressings,318.42,14,16,96
+P157,Premium Yoga Mat,Fitness,1094.55,38,19,114
+P158,Deluxe Ice Cream Tub,Food - Frozen,1475.72,237,60,300
+P159,Classic USB-C Charger,Electronics,5502.17,69,15,75
+P160,Value USB-C Charger,Electronics,6130.95,39,30,180
+P161,Deluxe Veggie Stir Fry Mix,Food - Frozen,953.64,120,25,125
+P162,Family Pack USB-C Charger,Electronics,8275.68,35,16,48
+P163,Premium LED Desk Lamp,Electronics,4188.48,30,12,60
+P164,Classic Wool Beanie,Apparel,3003.27,201,37,148
+P165,Deluxe Denim Jacket,Apparel,3203.66,251,60,240
+P166,Organic Italian Dressing,Food - Dressings,471.74,108,34,136
+P167,Family Pack Body Lotion,Personal Care,1098.91,41,39,195
+P168,Classic Cotton T-Shirt,Apparel,739.76,79,39,195
+P169,Premium Dumbbell Set,Fitness,2694.82,140,32,160
+P170,Value Frozen Waffles,Food - Frozen,2250.67,245,39,195
+P171,Organic Spark Plug Kit,Automotive,3746.5,38,16,64
+P172,Deluxe Cotton T-Shirt,Apparel,3427.86,53,54,270
+P173,Deluxe Balsamic Vinaigrette,Food - Dressings,1233.97,70,27,81
+P174,Organic Ice Cream Tub,Food - Frozen,2118.76,49,13,78
+P175,Family Pack Water Bottle,Home & Kitchen,2673.12,133,24,120
+P176,Premium USB-C Charger,Electronics,3817.0,63,53,212
+P177,Premium Oil Filter,Automotive,1177.71,54,38,114
+P178,Value Oil Filter,Automotive,1764.21,50,28,140
+P179,Family Pack Dumbbell Set,Fitness,1608.57,293,60,300
+P180,Family Pack Bamboo Cutting Board,Home & Kitchen,3885.84,81,20,100
+P181,Premium Honey Mustard,Food - Dressings,1455.47,87,28,140
+P182,Classic Bluetooth Speaker,Electronics,6558.05,65,19,76
+P183,Organic Berry Smoothie Pack,Food - Frozen,823.66,25,35,175
+P184,Deluxe Cooking Pot,Home & Kitchen,3121.54,130,44,132
+P185,Family Pack LED Desk Lamp,Electronics,2312.6,121,26,156
+P186,Deluxe Caesar Dressing,Food - Dressings,693.61,17,24,144
+P187,Organic Yoga Mat,Fitness,3264.41,167,49,196
+P188,Organic Body Lotion,Personal Care,1146.26,1,29,174
+P189,Value Foam Roller,Fitness,3206.87,7,29,174
+P190,Organic USB-C Charger,Electronics,8620.36,103,18,108
+P191,Classic Italian Dressing,Food - Dressings,1362.5,133,54,324
+P192,Organic Bluetooth Speaker,Electronics,4560.87,129,51,153
+P193,Deluxe Body Lotion,Personal Care,643.38,40,27,81
+P194,Premium Toothpaste,Personal Care,567.33,21,25,125
+P195,Premium Foam Roller,Fitness,1393.5,17,51,255
+P196,Family Pack Sports Socks,Apparel,3351.84,6,17,102
+P197,Value Body Lotion,Personal Care,443.57,21,48,144
+P198,Family Pack Veggie Stir Fry Mix,Food - Frozen,1152.17,17,18,72
+P199,Organic Rain Poncho,Apparel,4027.76,41,23,92
+P200,Family Pack Foam Roller,Fitness,3467.57,66,48,144
+P201,Premium Face Wash,Personal Care,861.06,72,44,220
+P202,Value Car Phone Mount,Automotive,3820.92,3,11,44
+P203,Value Veggie Stir Fry Mix,Food - Frozen,2060.92,49,11,44
+P204,Premium Sports Socks,Apparel,2462.07,103,43,129
+P205,Organic Ranch Dressing,Food - Dressings,1434.5,61,33,99
+P206,Deluxe Yoga Mat,Fitness,1058.15,13,12,60
+P207,Classic Brake Pad Set,Automotive,3298.42,67,40,240
+P208,Classic LED Desk Lamp,Electronics,6062.23,79,38,114
+P209,Premium Frozen Waffles,Food - Frozen,1795.12,54,14,56
+P210,Deluxe Wireless Mouse,Electronics,5479.18,207,55,275
+P211,Deluxe Face Wash,Personal Care,1052.79,7,39,234
+P212,Deluxe Car Phone Mount,Automotive,2893.21,109,51,204
+P213,Value Wiper Blade,Automotive,2356.51,63,39,234
+P214,Family Pack Cotton T-Shirt,Apparel,3559.38,49,30,150
+P215,Premium Ice Cream Tub,Food - Frozen,958.49,5,40,120
+P216,Deluxe Bamboo Cutting Board,Home & Kitchen,2552.63,23,16,80
+P217,Family Pack Hand Soap,Personal Care,553.6,150,45,225
+P218,Value Brake Pad Set,Automotive,5832.51,78,52,312
+P219,Family Pack Storage Container,Home & Kitchen,2275.94,195,48,240
+P220,Deluxe Frozen Waffles,Food - Frozen,1395.19,121,19,114
+P221,Organic Frozen Waffles,Food - Frozen,1775.97,17,45,225
+P222,Deluxe Honey Mustard,Food - Dressings,334.74,71,37,111
+P223,Organic Caesar Dressing,Food - Dressings,307.33,71,27,135
+P224,Premium Caesar Dressing,Food - Dressings,410.11,0,19,114
+P225,Classic Power Bank,Electronics,4056.72,159,43,172
+P226,Organic Brake Pad Set,Automotive,5381.71,54,33,165
+P227,Value Honey Mustard,Food - Dressings,1108.76,22,19,76
+P228,Organic Bamboo Cutting Board,Home & Kitchen,2624.77,151,27,162
+P229,Premium Hand Soap,Personal Care,313.82,246,36,180
+P230,Deluxe Spark Plug Kit,Automotive,3492.75,99,37,111
+P231,Premium Italian Dressing,Food - Dressings,365.74,126,29,87
+P232,Premium Denim Jacket,Apparel,3915.14,40,23,115
+P233,Deluxe Berry Smoothie Pack,Food - Frozen,2069.92,15,28,140
+P234,Family Pack Frozen Waffles,Food - Frozen,1650.45,50,21,84
+P235,Premium Resistance Bands,Fitness,1009.99,47,52,260
+P236,Value Yoga Mat,Fitness,1713.96,66,11,66
+P237,Family Pack Denim Jacket,Apparel,1731.77,143,37,222
+P238,Classic Caesar Dressing,Food - Dressings,1261.59,56,35,105
+P239,Value Italian Dressing,Food - Dressings,734.22,284,49,294
+P240,Organic Wiper Blade,Automotive,2822.38,149,37,111

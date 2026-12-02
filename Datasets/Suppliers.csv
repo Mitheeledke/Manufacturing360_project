@@ -1,0 +1,1001 @@
+supplier_id,name,country,material_category,contracted_lead_time_days,rating
+SUP1,Aibox,United Kingdom,Paper and Pulp,18,3.9
+SUP2,Centidel,India,Packaging Materials,2,4.2
+SUP3,Skinder,Indonesia,Textiles and Fabrics,11,4.2
+SUP4,Linkbuzz,United Kingdom,Rubber Materials,30,2.9
+SUP5,Mita,United Kingdom,Mechanical Components,20,3
+SUP6,Meevee,Germany,Electronic Components,26,2.9
+SUP7,Agimba,France,Plastics and Polymers,15,3.2
+SUP8,JumpXS,United States,Chemicals,39,4.1
+SUP9,Babbleset,Taiwan,Textiles and Fabrics,12,3.9
+SUP10,Wikizz,France,Textiles and Fabrics,19,2
+SUP11,Buzzdog,Indonesia,Plastics and Polymers,10,3.3
+SUP12,Livetube,United Kingdom,Rubber Materials,21,2.2
+SUP13,Devshare,India,Wood and Timber,2,2.7
+SUP14,Shufflebeat,South Korea,Paper and Pulp,10,2.9
+SUP15,Demizz,Germany,Leather,18,1.9
+SUP16,Shufflebeat,Malaysia,Leather,7,2.1
+SUP17,Fadeo,South Korea,Textiles and Fabrics,25,2.4
+SUP18,Realbuzz,China,Chemicals,14,2.8
+SUP19,Dabtype,Vietnam,Textiles and Fabrics,20,2.2
+SUP20,Twimbo,Vietnam,Electronic Components,10,3.3
+SUP21,Zoombeat,France,Textiles and Fabrics,27,1.1
+SUP22,Dablist,Taiwan,Metals and Alloys,25,3.1
+SUP23,Topicblab,China,Glass and Ceramics,19,3.9
+SUP24,Photolist,United Kingdom,Plastics and Polymers,27,1.3
+SUP25,Avaveo,Turkey,Paper and Pulp,16,2.1
+SUP26,Roombo,Italy,Paper and Pulp,34,3.4
+SUP27,Izio,Japan,Textiles and Fabrics,23,4.3
+SUP28,Skilith,Italy,Food Ingredients,16,2.3
+SUP29,Aimbu,France,Chemicals,33,4.8
+SUP30,Ailane,Vietnam,Mechanical Components,8,4.9
+SUP31,Twitterlist,South Korea,Food Ingredients,24,5
+SUP32,Skilith,Japan,Electronic Components,17,4.9
+SUP33,Quimba,Indonesia,Glass and Ceramics,15,3.9
+SUP34,Kwideo,Vietnam,Electronic Components,18,4.9
+SUP35,Izio,China,Metals and Alloys,11,3.2
+SUP36,Skidoo,Indonesia,Wood and Timber,17,4.1
+SUP37,Cogilith,Japan,Leather,22,1.5
+SUP38,Chatterbridge,United States,Rubber Materials,35,5
+SUP39,Voonder,Japan,Wood and Timber,16,2.9
+SUP40,Meedoo,Germany,Rubber Materials,31,3.2
+SUP41,Buzzster,India,Mechanical Components,5,2.9
+SUP42,Devpulse,Japan,Leather,16,3.6
+SUP43,Edgeblab,Indonesia,Leather,16,3.6
+SUP44,Meetz,Germany,Electronic Components,32,2.2
+SUP45,Photobug,India,Metals and Alloys,7,4.3
+SUP46,Shuffletag,France,Paper and Pulp,31,2.8
+SUP47,Kimia,Malaysia,Mechanical Components,15,2.9
+SUP48,Shuffledrive,Turkey,Paper and Pulp,17,5
+SUP49,Yata,India,Electronic Components,4,1.3
+SUP50,Devshare,United States,Paper and Pulp,38,2.3
+SUP51,Oyope,Thailand,Rubber Materials,11,2.9
+SUP52,Flashset,India,Rubber Materials,3,1.6
+SUP53,Tagcat,Turkey,Leather,27,3.4
+SUP54,DabZ,Turkey,Rubber Materials,28,3.9
+SUP55,Skinder,Japan,Metals and Alloys,15,1.1
+SUP56,Mymm,Japan,Plastics and Polymers,13,1.3
+SUP57,Omba,Indonesia,Plastics and Polymers,9,2.9
+SUP58,Jetpulse,Germany,Plastics and Polymers,21,1.4
+SUP59,Skivee,Thailand,Chemicals,7,3.2
+SUP60,Skinix,Germany,Plastics and Polymers,32,2.1
+SUP61,Quamba,South Korea,Food Ingredients,25,4.4
+SUP62,Aimbo,Vietnam,Electronic Components,14,4.6
+SUP63,Buzzbean,Vietnam,Paper and Pulp,10,4.2
+SUP64,Kaymbo,South Korea,Chemicals,14,2.3
+SUP65,Plambee,Vietnam,Paper and Pulp,7,1.3
+SUP66,Oodoo,Turkey,Metals and Alloys,29,3.5
+SUP67,Kazu,China,Leather,7,1.1
+SUP68,Aibox,China,Paper and Pulp,16,3.5
+SUP69,Thoughtstorm,India,Chemicals,4,3.4
+SUP70,Realcube,United States,Metals and Alloys,29,3.4
+SUP71,Omba,France,Rubber Materials,32,4.9
+SUP72,Bubbletube,Turkey,Plastics and Polymers,32,4.3
+SUP73,Yadel,South Korea,Rubber Materials,23,2.2
+SUP74,Ntag,Italy,Food Ingredients,34,5
+SUP75,Flashspan,Germany,Textiles and Fabrics,17,1.1
+SUP76,Devpulse,United Kingdom,Metals and Alloys,17,4
+SUP77,Voolia,United States,Metals and Alloys,23,4.6
+SUP78,Livefish,Vietnam,Packaging Materials,9,1
+SUP79,Linklinks,United States,Mechanical Components,37,1.6
+SUP80,Kwideo,Malaysia,Chemicals,7,3.3
+SUP81,Trupe,Italy,Plastics and Polymers,27,1.1
+SUP82,Bubbletube,India,Metals and Alloys,2,3.4
+SUP83,Kwilith,United States,Glass and Ceramics,36,1
+SUP84,Digitube,Indonesia,Food Ingredients,7,4.2
+SUP85,Linkbuzz,France,Glass and Ceramics,21,2.5
+SUP86,Oozz,South Korea,Wood and Timber,10,2.1
+SUP87,Skajo,Indonesia,Wood and Timber,11,1.2
+SUP88,Zoonder,Malaysia,Food Ingredients,20,5
+SUP89,Meevee,Japan,Glass and Ceramics,19,3.8
+SUP90,Tazz,Japan,Glass and Ceramics,16,1.5
+SUP91,Rhyloo,United States,Wood and Timber,30,2.6
+SUP92,Gabspot,South Korea,Wood and Timber,14,3.2
+SUP93,Bluezoom,Japan,Chemicals,11,3.1
+SUP94,Divape,France,Chemicals,30,1.8
+SUP95,Shuffletag,United Kingdom,Plastics and Polymers,35,2.3
+SUP96,Photobug,India,Electronic Components,4,4
+SUP97,Fanoodle,India,Rubber Materials,5,1.6
+SUP98,Zoonoodle,South Korea,Paper and Pulp,21,2.8
+SUP99,Brainverse,Turkey,Leather,34,2.6
+SUP100,Realblab,Turkey,Glass and Ceramics,23,3.5
+SUP101,Janyx,Italy,Metals and Alloys,33,4.9
+SUP102,Quinu,United States,Mechanical Components,26,3.3
+SUP103,Voonder,Taiwan,Mechanical Components,14,1.1
+SUP104,Twitterwire,Japan,Leather,20,1.4
+SUP105,Eazzy,United Kingdom,Packaging Materials,24,1.7
+SUP106,Skilith,Malaysia,Leather,21,3.9
+SUP107,Quimm,Taiwan,Paper and Pulp,10,3.6
+SUP108,Zoombeat,Japan,Textiles and Fabrics,23,1.4
+SUP109,Bubblebox,Malaysia,Chemicals,12,3.1
+SUP110,Tazz,Indonesia,Chemicals,7,2.8
+SUP111,Myworks,Turkey,Food Ingredients,15,3
+SUP112,Linklinks,Italy,Food Ingredients,34,3.4
+SUP113,Tagfeed,United Kingdom,Packaging Materials,17,3.7
+SUP114,Skynoodle,Thailand,Mechanical Components,17,3.7
+SUP115,Jaxspan,Japan,Leather,14,2.9
+SUP116,Jatri,Indonesia,Textiles and Fabrics,9,2.5
+SUP117,Roodel,Indonesia,Plastics and Polymers,18,1.2
+SUP118,Rhyzio,Japan,Packaging Materials,21,1.6
+SUP119,Zoombeat,Turkey,Chemicals,25,1.7
+SUP120,Quimm,France,Textiles and Fabrics,30,2
+SUP121,Roomm,Vietnam,Leather,18,1
+SUP122,Mita,Italy,Glass and Ceramics,30,4.5
+SUP123,Realblab,Malaysia,Metals and Alloys,10,3.8
+SUP124,Chatterbridge,Thailand,Food Ingredients,19,4.2
+SUP125,Jaxnation,South Korea,Wood and Timber,24,1.5
+SUP126,Yakidoo,South Korea,Textiles and Fabrics,15,3.6
+SUP127,Twimbo,Thailand,Metals and Alloys,8,4.1
+SUP128,Tagopia,Japan,Glass and Ceramics,10,3.2
+SUP129,Yozio,United States,Chemicals,21,2.8
+SUP130,Plambee,Malaysia,Wood and Timber,17,3.9
+SUP131,JumpXS,Vietnam,Electronic Components,11,1.8
+SUP132,Gigazoom,Taiwan,Packaging Materials,25,2.5
+SUP133,Bubblemix,United States,Glass and Ceramics,23,3.5
+SUP134,Quimm,Malaysia,Rubber Materials,20,1.1
+SUP135,Tagtune,Italy,Glass and Ceramics,33,3.7
+SUP136,Vinte,United States,Wood and Timber,37,4.7
+SUP137,Rhycero,Turkey,Plastics and Polymers,23,2.7
+SUP138,Meetz,South Korea,Wood and Timber,21,3.7
+SUP139,Buzzdog,Indonesia,Mechanical Components,21,3.5
+SUP140,Fliptune,South Korea,Metals and Alloys,10,3.4
+SUP141,Rhyloo,Turkey,Paper and Pulp,17,4.5
+SUP142,Fiveclub,India,Chemicals,3,1.6
+SUP143,Geba,United Kingdom,Metals and Alloys,29,3.2
+SUP144,Brainbox,Thailand,Electronic Components,18,1.7
+SUP145,Wikizz,Turkey,Metals and Alloys,15,3
+SUP146,Voomm,Vietnam,Mechanical Components,13,2.5
+SUP147,Voomm,United States,Textiles and Fabrics,24,4.1
+SUP148,Mydeo,Germany,Packaging Materials,25,1.1
+SUP149,Quinu,Indonesia,Chemicals,11,2.4
+SUP150,Tagfeed,Germany,Plastics and Polymers,30,3.5
+SUP151,Trupe,South Korea,Plastics and Polymers,21,3.9
+SUP152,Trupe,United States,Textiles and Fabrics,22,3.9
+SUP153,Ailane,Malaysia,Rubber Materials,8,4.7
+SUP154,Twimbo,Malaysia,Paper and Pulp,17,2.2
+SUP155,Youtags,Indonesia,Metals and Alloys,15,4.3
+SUP156,Fadeo,Germany,Packaging Materials,23,5
+SUP157,Youopia,France,Mechanical Components,31,4.1
+SUP158,Yadel,Germany,Packaging Materials,19,3.3
+SUP159,Oloo,Malaysia,Food Ingredients,14,4.3
+SUP160,Livefish,South Korea,Wood and Timber,18,4.5
+SUP161,Mynte,Vietnam,Rubber Materials,12,1.5
+SUP162,Realbuzz,Vietnam,Leather,15,5
+SUP163,Flipopia,Turkey,Packaging Materials,28,3.8
+SUP164,Rhycero,Taiwan,Electronic Components,22,3.4
+SUP165,Kazio,Japan,Plastics and Polymers,18,3.8
+SUP166,Linkbridge,India,Leather,3,1.1
+SUP167,Ainyx,Thailand,Leather,13,1.4
+SUP168,Thoughtbeat,Thailand,Food Ingredients,10,2.5
+SUP169,Roombo,United Kingdom,Packaging Materials,33,1.1
+SUP170,Katz,Turkey,Wood and Timber,16,2.7
+SUP171,Quatz,Turkey,Paper and Pulp,23,1.4
+SUP172,Quamba,China,Plastics and Polymers,17,1.2
+SUP173,Feedfish,Vietnam,Leather,7,4.1
+SUP174,Reallinks,Taiwan,Chemicals,17,3.3
+SUP175,Meezzy,China,Packaging Materials,21,1.8
+SUP176,Kaymbo,Turkey,Electronic Components,32,2.1
+SUP177,Snaptags,Vietnam,Plastics and Polymers,8,2.9
+SUP178,Latz,France,Rubber Materials,17,3.8
+SUP179,Fiveclub,India,Metals and Alloys,6,1.8
+SUP180,Riffpedia,Japan,Metals and Alloys,11,1.2
+SUP181,Jabbersphere,China,Rubber Materials,11,1.9
+SUP182,Skimia,Turkey,Packaging Materials,23,3.1
+SUP183,Bubbletube,Indonesia,Mechanical Components,20,3.3
+SUP184,Centizu,United States,Packaging Materials,32,3.3
+SUP185,Tavu,Japan,Glass and Ceramics,13,2.3
+SUP186,Mybuzz,Turkey,Electronic Components,33,1.4
+SUP187,Youopia,Indonesia,Wood and Timber,11,4.1
+SUP188,Geba,Japan,Rubber Materials,11,3.5
+SUP189,Oyoloo,Thailand,Chemicals,15,4.3
+SUP190,Thoughtstorm,Turkey,Rubber Materials,16,4.9
+SUP191,Edgepulse,Japan,Paper and Pulp,10,1.2
+SUP192,Katz,Italy,Wood and Timber,15,3.6
+SUP193,Chatterpoint,Indonesia,Electronic Components,18,1.4
+SUP194,Ntag,United States,Metals and Alloys,41,1.4
+SUP195,Zava,Thailand,Plastics and Polymers,9,5
+SUP196,Vitz,Japan,Rubber Materials,16,4
+SUP197,Devpulse,South Korea,Glass and Ceramics,15,3.2
+SUP198,Snaptags,South Korea,Packaging Materials,14,3.8
+SUP199,Mydo,China,Chemicals,14,4.3
+SUP200,Roodel,China,Rubber Materials,9,4.3
+SUP201,Topicshots,Japan,Plastics and Polymers,14,2.5
+SUP202,Vidoo,China,Chemicals,9,2.5
+SUP203,Linkbridge,China,Paper and Pulp,12,3.6
+SUP204,Rhynyx,Indonesia,Electronic Components,8,3.3
+SUP205,Feedbug,Turkey,Chemicals,35,4.6
+SUP206,Oozz,Malaysia,Paper and Pulp,20,3.5
+SUP207,Zooxo,Italy,Wood and Timber,31,1.3
+SUP208,Tagchat,Germany,Metals and Alloys,21,4.8
+SUP209,Avaveo,Vietnam,Metals and Alloys,7,2.1
+SUP210,Skimia,United States,Metals and Alloys,37,2.6
+SUP211,Skiptube,France,Packaging Materials,26,4.6
+SUP212,Twimbo,Turkey,Glass and Ceramics,27,4.8
+SUP213,Yombu,Germany,Plastics and Polymers,32,3.5
+SUP214,Youbridge,United Kingdom,Chemicals,17,4.6
+SUP215,Eare,Thailand,Metals and Alloys,21,4
+SUP216,Avamm,Malaysia,Electronic Components,8,1.4
+SUP217,Flipbug,France,Leather,27,4.8
+SUP218,Twitterwire,Taiwan,Packaging Materials,23,1.4
+SUP219,Photobug,France,Plastics and Polymers,29,2.3
+SUP220,Realmix,Italy,Wood and Timber,33,4.7
+SUP221,Vidoo,Italy,Electronic Components,17,4.8
+SUP222,Katz,Malaysia,Mechanical Components,19,2.6
+SUP223,Katz,Indonesia,Packaging Materials,17,3.3
+SUP224,Jabbertype,Indonesia,Packaging Materials,8,1.6
+SUP225,Blognation,Indonesia,Leather,20,4.1
+SUP226,Twinder,Indonesia,Rubber Materials,11,3.4
+SUP227,Eare,Turkey,Leather,25,3.3
+SUP228,Riffwire,Japan,Wood and Timber,19,3.3
+SUP229,Flashspan,Thailand,Packaging Materials,11,2.2
+SUP230,Twitterbridge,Indonesia,Metals and Alloys,16,4
+SUP231,Jabbercube,Italy,Electronic Components,22,3.8
+SUP232,Twimbo,Turkey,Paper and Pulp,17,2.9
+SUP233,Dazzlesphere,United Kingdom,Rubber Materials,21,4.4
+SUP234,Topiczoom,India,Rubber Materials,2,1.6
+SUP235,Skiptube,Italy,Mechanical Components,27,3.2
+SUP236,Fivechat,Malaysia,Plastics and Polymers,15,2
+SUP237,Photolist,China,Wood and Timber,19,5
+SUP238,Lazz,South Korea,Glass and Ceramics,22,2.6
+SUP239,Flipbug,United States,Food Ingredients,43,1.9
+SUP240,Twiyo,South Korea,Wood and Timber,15,1.6
+SUP241,Youtags,Indonesia,Rubber Materials,18,3.5
+SUP242,Wikibox,Indonesia,Leather,21,2.4
+SUP243,Wikizz,Vietnam,Wood and Timber,21,3.3
+SUP244,Babbleset,Germany,Metals and Alloys,20,3.9
+SUP245,Twimm,Taiwan,Electronic Components,10,4.6
+SUP246,Vinder,China,Leather,21,2.4
+SUP247,Jabberstorm,France,Textiles and Fabrics,25,1.3
+SUP248,Pixoboo,France,Glass and Ceramics,31,2.5
+SUP249,Agimba,Taiwan,Packaging Materials,16,1.3
+SUP250,Fivechat,Italy,Rubber Materials,17,2.6
+SUP251,Meedoo,France,Leather,19,3.8
+SUP252,Skajo,South Korea,Metals and Alloys,13,3.7
+SUP253,Devify,Italy,Paper and Pulp,33,3.3
+SUP254,Muxo,Japan,Food Ingredients,11,2.9
+SUP255,Buzzster,India,Leather,5,4.7
+SUP256,Jamia,Germany,Paper and Pulp,21,1.4
+SUP257,Rhynoodle,Malaysia,Mechanical Components,20,3.8
+SUP258,Edgetag,Malaysia,Wood and Timber,21,3.2
+SUP259,Mydeo,United States,Paper and Pulp,29,3
+SUP260,Lazzy,France,Textiles and Fabrics,16,4.8
+SUP261,Twinder,India,Plastics and Polymers,6,4.1
+SUP262,Layo,Malaysia,Electronic Components,12,4.8
+SUP263,Twitternation,United Kingdom,Plastics and Polymers,30,2.7
+SUP264,Tekfly,Indonesia,Paper and Pulp,13,2.6
+SUP265,Jabberstorm,Germany,Chemicals,25,3.7
+SUP266,Trupe,France,Plastics and Polymers,19,2
+SUP267,Tagfeed,United States,Rubber Materials,45,4.1
+SUP268,Eamia,Thailand,Packaging Materials,7,4.1
+SUP269,Edgeblab,United Kingdom,Metals and Alloys,32,2.3
+SUP270,Divape,Germany,Metals and Alloys,25,4.9
+SUP271,Flashdog,Taiwan,Mechanical Components,15,2.2
+SUP272,Trudoo,Malaysia,Paper and Pulp,20,3
+SUP273,Mudo,China,Paper and Pulp,12,2.6
+SUP274,Oodoo,Japan,Glass and Ceramics,16,3.4
+SUP275,Voonyx,China,Metals and Alloys,14,5
+SUP276,Flashset,United States,Wood and Timber,45,4.3
+SUP277,Skidoo,France,Packaging Materials,24,1.8
+SUP278,Cogibox,United Kingdom,Metals and Alloys,32,3.3
+SUP279,Kimia,France,Wood and Timber,35,3.7
+SUP280,Devify,Italy,Rubber Materials,20,3.2
+SUP281,Blogpad,Thailand,Electronic Components,16,4.5
+SUP282,Meedoo,India,Food Ingredients,5,4.9
+SUP283,Gevee,France,Rubber Materials,26,2.3
+SUP284,Ainyx,Indonesia,Plastics and Polymers,13,1.2
+SUP285,Skalith,United States,Mechanical Components,41,4.8
+SUP286,Yamia,United States,Leather,35,2.2
+SUP287,Dazzlesphere,Taiwan,Glass and Ceramics,12,4.4
+SUP288,Vimbo,United Kingdom,Food Ingredients,35,3.2
+SUP289,Skyba,Japan,Food Ingredients,10,4
+SUP290,Meevee,Thailand,Paper and Pulp,21,3.9
+SUP291,Livepath,Turkey,Metals and Alloys,35,3.6
+SUP292,Teklist,Malaysia,Metals and Alloys,8,3.3
+SUP293,Kwimbee,United States,Wood and Timber,21,3.8
+SUP294,Blogtag,United Kingdom,Food Ingredients,31,3.2
+SUP295,Lazz,China,Plastics and Polymers,18,1.3
+SUP296,Katz,China,Food Ingredients,13,4.5
+SUP297,Vidoo,India,Chemicals,2,1.6
+SUP298,Kazu,Indonesia,Electronic Components,21,5
+SUP299,Yotz,Vietnam,Food Ingredients,19,1.1
+SUP300,Zoozzy,France,Chemicals,23,5
+SUP301,Devpulse,United Kingdom,Mechanical Components,21,2.3
+SUP302,Yacero,Germany,Food Ingredients,27,2.4
+SUP303,Thoughtsphere,Malaysia,Mechanical Components,14,1
+SUP304,Voomm,Germany,Chemicals,17,3.2
+SUP305,Flipbug,Indonesia,Metals and Alloys,8,1.9
+SUP306,Fivebridge,South Korea,Food Ingredients,13,1.2
+SUP307,Twitterwire,Thailand,Rubber Materials,19,4.4
+SUP308,Jaxnation,United States,Glass and Ceramics,41,2.1
+SUP309,Cogilith,Turkey,Packaging Materials,18,2.6
+SUP310,Jabbertype,France,Textiles and Fabrics,26,1.2
+SUP311,Zazio,South Korea,Metals and Alloys,24,3.7
+SUP312,Livepath,United States,Packaging Materials,22,4.7
+SUP313,Zoomcast,India,Electronic Components,4,1.7
+SUP314,Linktype,United States,Plastics and Polymers,41,5
+SUP315,Topiclounge,Indonesia,Electronic Components,21,3.5
+SUP316,Twitterwire,Thailand,Chemicals,9,2.3
+SUP317,Browsezoom,India,Paper and Pulp,5,2.8
+SUP318,Jaxspan,Thailand,Plastics and Polymers,12,1.4
+SUP319,Devify,United States,Packaging Materials,31,2.1
+SUP320,Lazzy,Thailand,Electronic Components,18,3.2
+SUP321,Dabtype,Japan,Plastics and Polymers,18,2.6
+SUP322,Shuffledrive,Japan,Wood and Timber,20,3.7
+SUP323,Livetube,Malaysia,Textiles and Fabrics,8,4.4
+SUP324,Youbridge,United States,Food Ingredients,29,4.2
+SUP325,Dabjam,Vietnam,Glass and Ceramics,12,3.3
+SUP326,Oozz,China,Chemicals,12,1.9
+SUP327,Shuffledrive,France,Paper and Pulp,32,3.4
+SUP328,Skipfire,Japan,Glass and Ceramics,23,4.3
+SUP329,Ntags,China,Mechanical Components,20,3.9
+SUP330,Dablist,Malaysia,Metals and Alloys,15,3
+SUP331,Babbleset,United Kingdom,Textiles and Fabrics,17,1.2
+SUP332,DabZ,Italy,Mechanical Components,29,1
+SUP333,Midel,Malaysia,Textiles and Fabrics,7,1.2
+SUP334,Blogspan,United States,Plastics and Polymers,45,1.9
+SUP335,Skinder,Japan,Wood and Timber,24,3.1
+SUP336,Buzzshare,Italy,Electronic Components,25,3.6
+SUP337,Buzzbean,Japan,Glass and Ceramics,14,4.2
+SUP338,Muxo,Taiwan,Rubber Materials,15,2.5
+SUP339,Omba,South Korea,Plastics and Polymers,23,4.2
+SUP340,Thoughtbeat,United States,Mechanical Components,32,1
+SUP341,Mita,United Kingdom,Paper and Pulp,20,3.5
+SUP342,Myworks,United Kingdom,Plastics and Polymers,20,1.5
+SUP343,Meevee,Japan,Mechanical Components,15,4.3
+SUP344,Wikido,Turkey,Rubber Materials,17,3
+SUP345,Roomm,Turkey,Electronic Components,29,4.2
+SUP346,Quimba,Thailand,Paper and Pulp,17,4.3
+SUP347,Kwinu,India,Mechanical Components,6,1.2
+SUP348,Ntags,Vietnam,Leather,20,4.6
+SUP349,Aivee,South Korea,Metals and Alloys,21,2.2
+SUP350,Twinte,Taiwan,Rubber Materials,21,3.9
+SUP351,Myworks,Indonesia,Chemicals,18,1.7
+SUP352,Voonder,China,Metals and Alloys,9,4.4
+SUP353,Thoughtblab,Italy,Food Ingredients,31,1.1
+SUP354,Brainsphere,China,Chemicals,18,1.6
+SUP355,Fanoodle,Vietnam,Paper and Pulp,11,2.9
+SUP356,Oyoyo,Indonesia,Metals and Alloys,10,4.8
+SUP357,Meemm,Indonesia,Plastics and Polymers,21,4.1
+SUP358,Yata,Taiwan,Food Ingredients,17,4.7
+SUP359,Skimia,Vietnam,Paper and Pulp,13,1.3
+SUP360,Einti,Thailand,Mechanical Components,15,2.2
+SUP361,Edgetag,Turkey,Mechanical Components,24,3.8
+SUP362,Skidoo,France,Electronic Components,22,4
+SUP363,Skyndu,Germany,Electronic Components,30,1.7
+SUP364,Jaxbean,Japan,Electronic Components,24,3.1
+SUP365,Leenti,China,Leather,12,2
+SUP366,InnoZ,Indonesia,Metals and Alloys,21,4.9
+SUP367,Skippad,China,Glass and Ceramics,17,3.9
+SUP368,Brightbean,United States,Leather,29,4.3
+SUP369,Browsedrive,Thailand,Chemicals,11,4.3
+SUP370,Voomm,Indonesia,Packaging Materials,10,5
+SUP371,Plajo,Japan,Wood and Timber,16,3.4
+SUP372,Centimia,Vietnam,Leather,19,3.3
+SUP373,Topdrive,Taiwan,Metals and Alloys,14,1.6
+SUP374,Einti,India,Electronic Components,6,4.1
+SUP375,Mybuzz,Japan,Leather,16,3.9
+SUP376,Skinte,China,Glass and Ceramics,15,4.8
+SUP377,Zoombox,Malaysia,Glass and Ceramics,14,3.5
+SUP378,Blogpad,United Kingdom,Glass and Ceramics,19,1.8
+SUP379,Babbleopia,Vietnam,Electronic Components,7,1.3
+SUP380,Browsebug,United States,Plastics and Polymers,36,1.6
+SUP381,Eamia,China,Mechanical Components,7,4.9
+SUP382,Lazzy,France,Food Ingredients,28,3.9
+SUP383,Browsezoom,Malaysia,Rubber Materials,9,1.1
+SUP384,Brainsphere,Turkey,Chemicals,18,3
+SUP385,InnoZ,Germany,Mechanical Components,32,3.6
+SUP386,Kazio,China,Paper and Pulp,15,2.8
+SUP387,Aimbo,Turkey,Paper and Pulp,22,3
+SUP388,Feedmix,Indonesia,Metals and Alloys,11,4.4
+SUP389,Buzzster,Thailand,Metals and Alloys,7,4.8
+SUP390,Gabtune,South Korea,Plastics and Polymers,21,3.9
+SUP391,BlogXS,Germany,Leather,17,3.2
+SUP392,Gigaclub,United Kingdom,Plastics and Polymers,35,3.9
+SUP393,Skynoodle,Germany,Metals and Alloys,31,4
+SUP394,Cogilith,United Kingdom,Mechanical Components,22,2
+SUP395,Skivee,Japan,Wood and Timber,19,1.7
+SUP396,Voolia,United States,Food Ingredients,25,1.3
+SUP397,Tagcat,Germany,Rubber Materials,19,3.1
+SUP398,Meetz,South Korea,Plastics and Polymers,15,1
+SUP399,Einti,Germany,Rubber Materials,24,3.8
+SUP400,Fanoodle,France,Textiles and Fabrics,20,4.2
+SUP401,Chatterpoint,Taiwan,Electronic Components,22,4.9
+SUP402,Oba,United States,Mechanical Components,24,2.4
+SUP403,Midel,United Kingdom,Chemicals,34,2.6
+SUP404,Youtags,China,Rubber Materials,16,3.9
+SUP405,Divape,Germany,Textiles and Fabrics,24,3
+SUP406,Skiba,France,Packaging Materials,15,2.3
+SUP407,Twimbo,Germany,Electronic Components,35,1.3
+SUP408,Izio,Turkey,Leather,20,1.5
+SUP409,Lazz,Japan,Mechanical Components,11,1.4
+SUP410,Kanoodle,Malaysia,Plastics and Polymers,13,2.5
+SUP411,Realbridge,Malaysia,Metals and Alloys,12,3.2
+SUP412,Kwimbee,Vietnam,Glass and Ceramics,7,2
+SUP413,Quire,United Kingdom,Food Ingredients,17,2.5
+SUP414,Wordtune,Germany,Wood and Timber,18,2.8
+SUP415,Vidoo,Taiwan,Packaging Materials,24,4
+SUP416,Flashpoint,Italy,Chemicals,32,3.1
+SUP417,Gabvine,Taiwan,Textiles and Fabrics,21,3.7
+SUP418,Mynte,South Korea,Packaging Materials,22,1.2
+SUP419,Yacero,Indonesia,Wood and Timber,14,2.2
+SUP420,Dablist,Turkey,Plastics and Polymers,23,1.3
+SUP421,Browsebug,Indonesia,Mechanical Components,14,4.5
+SUP422,Buzzdog,United States,Metals and Alloys,24,2
+SUP423,Aivee,United States,Rubber Materials,45,2.9
+SUP424,Youbridge,United States,Textiles and Fabrics,22,2.4
+SUP425,Tavu,Malaysia,Mechanical Components,12,2.9
+SUP426,Roodel,Germany,Mechanical Components,24,1
+SUP427,Jaxnation,Indonesia,Metals and Alloys,12,4
+SUP428,Plajo,Germany,Electronic Components,35,2.6
+SUP429,Mydeo,Turkey,Paper and Pulp,20,4.5
+SUP430,Browsedrive,Malaysia,Metals and Alloys,7,2.5
+SUP431,Tagcat,Thailand,Packaging Materials,8,3.5
+SUP432,Jabbertype,South Korea,Rubber Materials,16,2
+SUP433,Feedbug,India,Glass and Ceramics,7,1.7
+SUP434,Livefish,Vietnam,Glass and Ceramics,20,1
+SUP435,Gabtype,Italy,Food Ingredients,20,3.6
+SUP436,Minyx,Turkey,Wood and Timber,26,2.3
+SUP437,Innojam,United States,Metals and Alloys,21,2.1
+SUP438,Mycat,Italy,Glass and Ceramics,32,1.4
+SUP439,Topicstorm,India,Plastics and Polymers,4,2.1
+SUP440,Feednation,France,Electronic Components,17,2.3
+SUP441,Kwinu,Germany,Rubber Materials,22,1.6
+SUP442,Ooba,Germany,Glass and Ceramics,23,2.1
+SUP443,Brainverse,Japan,Wood and Timber,25,4.1
+SUP444,Voolith,Germany,Rubber Materials,26,1.2
+SUP445,Rhybox,Turkey,Packaging Materials,23,4.5
+SUP446,Dabvine,Malaysia,Plastics and Polymers,14,2.6
+SUP447,Realcube,United Kingdom,Mechanical Components,26,4.2
+SUP448,Zoomcast,South Korea,Plastics and Polymers,22,4
+SUP449,Skynoodle,Japan,Plastics and Polymers,11,1.2
+SUP450,Blogpad,South Korea,Food Ingredients,17,2.8
+SUP451,Tekfly,France,Electronic Components,15,1.8
+SUP452,Topdrive,Taiwan,Packaging Materials,17,4.9
+SUP453,Twitterbridge,Italy,Textiles and Fabrics,16,1.2
+SUP454,Eazzy,Malaysia,Chemicals,13,1.6
+SUP455,Abatz,United States,Paper and Pulp,38,2.4
+SUP456,Meedoo,China,Chemicals,19,2.5
+SUP457,Yakidoo,Italy,Chemicals,27,1
+SUP458,Skipstorm,Vietnam,Chemicals,18,2.4
+SUP459,Jabbersphere,China,Rubber Materials,19,4.1
+SUP460,Realbridge,Vietnam,Paper and Pulp,9,3
+SUP461,Viva,United States,Leather,36,4.4
+SUP462,Centidel,Japan,Leather,19,1.7
+SUP463,Kwimbee,Germany,Wood and Timber,34,4.2
+SUP464,Chatterbridge,India,Food Ingredients,4,3.1
+SUP465,Realfire,United States,Packaging Materials,39,3.2
+SUP466,DabZ,South Korea,Wood and Timber,19,2.9
+SUP467,Gabvine,United States,Chemicals,45,3.3
+SUP468,Dabtype,Malaysia,Wood and Timber,12,4.4
+SUP469,Linklinks,China,Glass and Ceramics,21,2.3
+SUP470,Miboo,Turkey,Electronic Components,30,4.9
+SUP471,Mydeo,Thailand,Paper and Pulp,21,4.6
+SUP472,Divape,Vietnam,Glass and Ceramics,16,4.7
+SUP473,Wordware,South Korea,Glass and Ceramics,16,2.7
+SUP474,Mydo,South Korea,Textiles and Fabrics,16,1
+SUP475,Youtags,Indonesia,Wood and Timber,15,2
+SUP476,Trudoo,China,Metals and Alloys,8,1.1
+SUP477,Bubblebox,United States,Packaging Materials,36,3.8
+SUP478,Jazzy,Indonesia,Paper and Pulp,15,3.2
+SUP479,Tagopia,France,Paper and Pulp,27,4.6
+SUP480,Muxo,Indonesia,Paper and Pulp,7,4.5
+SUP481,Realfire,South Korea,Textiles and Fabrics,25,1.1
+SUP482,Eidel,Thailand,Glass and Ceramics,17,4.6
+SUP483,Livepath,Thailand,Electronic Components,9,1
+SUP484,Blogtag,Japan,Wood and Timber,11,3
+SUP485,Meeveo,France,Glass and Ceramics,20,3.2
+SUP486,Pixope,Vietnam,Glass and Ceramics,14,3.8
+SUP487,Janyx,France,Glass and Ceramics,31,1.2
+SUP488,Demimbu,Germany,Electronic Components,27,2.2
+SUP489,Jaxworks,Malaysia,Chemicals,15,3.6
+SUP490,Skibox,Vietnam,Rubber Materials,13,1.3
+SUP491,Wordtune,China,Wood and Timber,20,1
+SUP492,Digitube,India,Mechanical Components,3,4.3
+SUP493,Gabtype,Germany,Glass and Ceramics,17,1.7
+SUP494,Edgewire,India,Wood and Timber,6,1.6
+SUP495,Topicshots,South Korea,Wood and Timber,16,4.2
+SUP496,Minyx,India,Textiles and Fabrics,6,4.8
+SUP497,Bubblebox,France,Packaging Materials,20,2.7
+SUP498,Linklinks,Germany,Paper and Pulp,23,2.8
+SUP499,Midel,Japan,Food Ingredients,18,4.3
+SUP500,Fivechat,Turkey,Chemicals,24,1.9
+SUP501,Babbleset,Vietnam,Plastics and Polymers,11,4.2
+SUP502,Agimba,United States,Packaging Materials,34,4.9
+SUP503,Brightbean,Thailand,Metals and Alloys,21,3.9
+SUP504,Blogtags,Turkey,Plastics and Polymers,17,3.2
+SUP505,Roodel,Indonesia,Glass and Ceramics,11,1.1
+SUP506,Bubblemix,Japan,Leather,21,4.3
+SUP507,Tagpad,Indonesia,Mechanical Components,20,1.6
+SUP508,Browseblab,India,Rubber Materials,4,1.4
+SUP509,Voonte,Vietnam,Glass and Ceramics,20,2.9
+SUP510,Talane,Indonesia,Textiles and Fabrics,16,2.2
+SUP511,Innotype,Indonesia,Mechanical Components,15,4.3
+SUP512,Gabvine,Germany,Chemicals,28,4.8
+SUP513,Layo,Italy,Electronic Components,27,4.2
+SUP514,Zoomcast,Turkey,Wood and Timber,31,1.3
+SUP515,Abata,Thailand,Rubber Materials,16,4.5
+SUP516,Jayo,Japan,Plastics and Polymers,10,2.2
+SUP517,Lazz,United Kingdom,Chemicals,18,1.1
+SUP518,Edgeify,Vietnam,Packaging Materials,19,2.5
+SUP519,Digitube,Vietnam,Plastics and Polymers,8,2.4
+SUP520,Aimbu,United States,Plastics and Polymers,38,2.9
+SUP521,Voomm,United Kingdom,Plastics and Polymers,16,1.7
+SUP522,Nlounge,Indonesia,Leather,20,4.7
+SUP523,Zoozzy,China,Electronic Components,18,4.3
+SUP524,Gigashots,Vietnam,Packaging Materials,10,1.8
+SUP525,Voomm,United Kingdom,Mechanical Components,18,3.8
+SUP526,Twitterwire,Japan,Electronic Components,19,4.7
+SUP527,Skinder,Turkey,Mechanical Components,25,2.7
+SUP528,Buzzster,United States,Chemicals,35,2.4
+SUP529,Tagpad,Vietnam,Leather,18,4.4
+SUP530,Rhyloo,China,Glass and Ceramics,16,1.6
+SUP531,Youtags,Japan,Food Ingredients,12,1.2
+SUP532,Skyvu,United Kingdom,Leather,18,4.6
+SUP533,Topicshots,United Kingdom,Electronic Components,18,3.2
+SUP534,Buzzster,Germany,Paper and Pulp,25,4.8
+SUP535,Jaxworks,Japan,Mechanical Components,15,2.8
+SUP536,Devshare,Italy,Glass and Ceramics,22,4.8
+SUP537,Plambee,India,Leather,2,4
+SUP538,Skaboo,Germany,Textiles and Fabrics,28,4.1
+SUP539,Photolist,India,Mechanical Components,2,1.5
+SUP540,Flipstorm,United States,Packaging Materials,29,3.2
+SUP541,Skajo,Malaysia,Electronic Components,7,1.5
+SUP542,Roomm,Turkey,Plastics and Polymers,32,3.2
+SUP543,Twitterworks,France,Electronic Components,30,1.3
+SUP544,Kwinu,South Korea,Food Ingredients,20,1.9
+SUP545,Trilith,Turkey,Paper and Pulp,30,3.9
+SUP546,Dynava,Vietnam,Paper and Pulp,19,1.7
+SUP547,Zava,Italy,Metals and Alloys,17,1.4
+SUP548,Tazzy,South Korea,Packaging Materials,24,1.4
+SUP549,Pixope,Vietnam,Mechanical Components,10,4.5
+SUP550,Rhynoodle,Taiwan,Rubber Materials,24,2.9
+SUP551,Nlounge,United States,Glass and Ceramics,20,1.4
+SUP552,Voolia,Vietnam,Plastics and Polymers,9,4.5
+SUP553,Ooba,Taiwan,Leather,12,2.4
+SUP554,Reallinks,Germany,Wood and Timber,27,3.7
+SUP555,Topicware,Japan,Chemicals,23,1.9
+SUP556,Jaxspan,Turkey,Packaging Materials,30,2.5
+SUP557,Meejo,China,Electronic Components,9,3.1
+SUP558,Zoombeat,Taiwan,Wood and Timber,16,4.7
+SUP559,Dynazzy,Vietnam,Wood and Timber,8,4.5
+SUP560,Oba,India,Paper and Pulp,2,4.2
+SUP561,Eidel,China,Plastics and Polymers,19,4
+SUP562,Riffpath,Germany,Rubber Materials,23,1.8
+SUP563,Vinder,Turkey,Electronic Components,26,4.2
+SUP564,Twinder,Malaysia,Packaging Materials,21,1.2
+SUP565,Rhyloo,Vietnam,Leather,21,4.3
+SUP566,Trilith,Malaysia,Textiles and Fabrics,19,4.2
+SUP567,Jaxworks,India,Textiles and Fabrics,3,3.8
+SUP568,Quimm,Italy,Packaging Materials,15,3.3
+SUP569,Jetwire,Turkey,Leather,18,2.8
+SUP570,Edgeblab,Indonesia,Chemicals,20,3.4
+SUP571,Fivebridge,Turkey,Plastics and Polymers,26,4.8
+SUP572,Jabbertype,Indonesia,Food Ingredients,12,4.5
+SUP573,Fatz,France,Electronic Components,31,4.7
+SUP574,Twitterworks,Malaysia,Plastics and Polymers,11,2.8
+SUP575,Blogtags,Vietnam,Metals and Alloys,19,4.2
+SUP576,Blogpad,Japan,Rubber Materials,18,1.2
+SUP577,Tagtune,India,Metals and Alloys,6,1.7
+SUP578,Realblab,Vietnam,Food Ingredients,15,1
+SUP579,Dabvine,Indonesia,Packaging Materials,13,2.8
+SUP580,Voonte,France,Rubber Materials,32,4.1
+SUP581,Edgewire,Italy,Textiles and Fabrics,32,4.9
+SUP582,Skaboo,Turkey,Leather,34,4.1
+SUP583,Cogidoo,Germany,Leather,15,1.2
+SUP584,Topicshots,Vietnam,Electronic Components,11,4.4
+SUP585,Topicware,Vietnam,Chemicals,10,3.6
+SUP586,Yakitri,Taiwan,Electronic Components,24,3.5
+SUP587,Meembee,United States,Mechanical Components,40,1.1
+SUP588,Mydo,Germany,Mechanical Components,29,1
+SUP589,Kanoodle,France,Leather,26,4.6
+SUP590,Zoomlounge,Indonesia,Glass and Ceramics,12,2.8
+SUP591,Mycat,Indonesia,Rubber Materials,9,4.2
+SUP592,Innotype,Japan,Leather,10,2.9
+SUP593,Npath,Vietnam,Packaging Materials,17,4.1
+SUP594,Tazz,Indonesia,Plastics and Polymers,20,3.2
+SUP595,Meembee,United States,Food Ingredients,43,2.5
+SUP596,Trunyx,Japan,Glass and Ceramics,20,3.8
+SUP597,Dabjam,China,Rubber Materials,17,2.9
+SUP598,Skippad,China,Mechanical Components,15,3.5
+SUP599,Flipstorm,United Kingdom,Chemicals,19,3.3
+SUP600,Vinte,Italy,Electronic Components,23,4.9
+SUP601,Gigashots,Thailand,Rubber Materials,14,1.3
+SUP602,Eadel,Thailand,Food Ingredients,11,4.7
+SUP603,Gabcube,South Korea,Food Ingredients,15,5
+SUP604,Voolith,United States,Food Ingredients,25,1.7
+SUP605,Skipfire,Turkey,Mechanical Components,33,4.4
+SUP606,Photobug,United Kingdom,Mechanical Components,17,2.7
+SUP607,Skivee,India,Packaging Materials,2,4.3
+SUP608,Zazio,Taiwan,Metals and Alloys,25,2.1
+SUP609,Devify,Malaysia,Metals and Alloys,14,2.3
+SUP610,Fivespan,Thailand,Plastics and Polymers,15,2.8
+SUP611,Yodo,United Kingdom,Rubber Materials,33,2.5
+SUP612,Twiyo,Thailand,Rubber Materials,20,4.1
+SUP613,Gabtune,France,Chemicals,28,4.7
+SUP614,Gigabox,Thailand,Plastics and Polymers,9,2.2
+SUP615,Jamia,France,Rubber Materials,24,4.8
+SUP616,Photobean,United Kingdom,Electronic Components,16,3.8
+SUP617,Mybuzz,Malaysia,Electronic Components,10,2.8
+SUP618,Jazzy,South Korea,Textiles and Fabrics,11,2.9
+SUP619,Devify,China,Wood and Timber,14,3.6
+SUP620,Flipbug,China,Rubber Materials,20,4.5
+SUP621,Voomm,Thailand,Wood and Timber,16,2.1
+SUP622,Quatz,Indonesia,Rubber Materials,16,1.4
+SUP623,Layo,Germany,Glass and Ceramics,23,3.2
+SUP624,Photobean,Indonesia,Packaging Materials,11,1.2
+SUP625,Skipstorm,Germany,Wood and Timber,30,2.6
+SUP626,Mynte,United Kingdom,Packaging Materials,19,2
+SUP627,Flashdog,Italy,Electronic Components,18,3
+SUP628,Meemm,United Kingdom,Packaging Materials,30,1.1
+SUP629,Wikizz,Malaysia,Mechanical Components,20,3.6
+SUP630,Centizu,Taiwan,Paper and Pulp,20,2.7
+SUP631,Jatri,France,Leather,24,2.4
+SUP632,Jayo,Taiwan,Food Ingredients,12,4.9
+SUP633,Brainverse,Italy,Chemicals,20,1.7
+SUP634,Flipopia,India,Metals and Alloys,2,2.6
+SUP635,Mydeo,Vietnam,Electronic Components,17,2.4
+SUP636,Oodoo,France,Chemicals,35,1.2
+SUP637,Realcube,China,Rubber Materials,14,4.9
+SUP638,Livetube,India,Food Ingredients,2,3.5
+SUP639,Zoonoodle,Turkey,Plastics and Polymers,30,4.3
+SUP640,Twitterlist,Italy,Metals and Alloys,19,3.8
+SUP641,Dazzlesphere,Taiwan,Textiles and Fabrics,25,1
+SUP642,Tavu,Germany,Leather,25,4.5
+SUP643,Realbuzz,Italy,Glass and Ceramics,17,2
+SUP644,Kwinu,Taiwan,Chemicals,16,4.8
+SUP645,DabZ,Thailand,Mechanical Components,11,4
+SUP646,Edgeclub,India,Leather,2,4.6
+SUP647,Bluejam,France,Packaging Materials,28,1.3
+SUP648,Skilith,Vietnam,Wood and Timber,19,3.6
+SUP649,Mydeo,China,Packaging Materials,16,5
+SUP650,Topicblab,South Korea,Paper and Pulp,13,4.9
+SUP651,Photospace,United States,Leather,32,4.6
+SUP652,Jazzy,Germany,Mechanical Components,34,2
+SUP653,Photolist,Turkey,Paper and Pulp,29,1.2
+SUP654,Edgetag,Indonesia,Mechanical Components,18,4.6
+SUP655,Npath,Italy,Mechanical Components,31,2.3
+SUP656,Brightbean,United Kingdom,Food Ingredients,35,1.5
+SUP657,Janyx,Thailand,Metals and Alloys,17,4.2
+SUP658,Skivee,Turkey,Metals and Alloys,17,4.6
+SUP659,Blogpad,Taiwan,Wood and Timber,24,3.2
+SUP660,Browsedrive,Japan,Wood and Timber,25,3.3
+SUP661,Vipe,United Kingdom,Chemicals,35,1.7
+SUP662,Oba,Vietnam,Mechanical Components,7,4.1
+SUP663,Skipstorm,Germany,Glass and Ceramics,31,4.2
+SUP664,Brightdog,China,Wood and Timber,8,2.6
+SUP665,Devbug,Japan,Paper and Pulp,19,1.1
+SUP666,Quatz,Malaysia,Leather,17,1.6
+SUP667,Rooxo,Thailand,Food Ingredients,10,1
+SUP668,Vitz,Malaysia,Metals and Alloys,19,3.6
+SUP669,Babbleopia,Turkey,Rubber Materials,24,4.4
+SUP670,Bubbletube,Indonesia,Paper and Pulp,9,2.7
+SUP671,Innojam,Turkey,Chemicals,20,4.1
+SUP672,Skyba,United States,Paper and Pulp,27,3.9
+SUP673,Divavu,Germany,Textiles and Fabrics,18,4.8
+SUP674,Skaboo,South Korea,Packaging Materials,10,3.6
+SUP675,Browsezoom,South Korea,Plastics and Polymers,17,2.5
+SUP676,Katz,Turkey,Leather,16,1
+SUP677,Eare,Thailand,Mechanical Components,12,1
+SUP678,Skimia,China,Leather,19,1.7
+SUP679,Agivu,South Korea,Paper and Pulp,14,3.8
+SUP680,Kwinu,Thailand,Wood and Timber,18,4.7
+SUP681,Gabcube,Malaysia,Textiles and Fabrics,13,3.9
+SUP682,Browsedrive,Germany,Packaging Materials,24,3.8
+SUP683,Gabvine,India,Wood and Timber,6,4.9
+SUP684,Youopia,United States,Leather,28,1.8
+SUP685,Vitz,Vietnam,Metals and Alloys,17,2.7
+SUP686,Shufflester,France,Textiles and Fabrics,33,1.7
+SUP687,Jatri,South Korea,Packaging Materials,24,2.3
+SUP688,Camido,China,Paper and Pulp,19,3.7
+SUP689,Thoughtworks,Thailand,Textiles and Fabrics,17,2.1
+SUP690,Meejo,Italy,Plastics and Polymers,25,4.8
+SUP691,Abata,Turkey,Wood and Timber,16,2.5
+SUP692,Skimia,South Korea,Chemicals,19,5
+SUP693,Thoughtblab,United States,Wood and Timber,24,3.6
+SUP694,Podcat,Thailand,Textiles and Fabrics,18,4.7
+SUP695,Flipbug,Japan,Electronic Components,14,4.5
+SUP696,Trupe,Taiwan,Plastics and Polymers,18,3.6
+SUP697,Jaloo,United States,Paper and Pulp,28,2.4
+SUP698,Shufflebeat,Turkey,Chemicals,25,2.3
+SUP699,Lazz,Turkey,Wood and Timber,31,1.8
+SUP700,Skipfire,Germany,Food Ingredients,22,1.1
+SUP701,Dazzlesphere,Germany,Leather,23,4.8
+SUP702,Skyba,United Kingdom,Plastics and Polymers,34,4.4
+SUP703,Meevee,Italy,Paper and Pulp,24,2.6
+SUP704,Topicware,Japan,Chemicals,20,4.8
+SUP705,Realmix,Germany,Metals and Alloys,19,2.1
+SUP706,Wikivu,France,Paper and Pulp,18,1.7
+SUP707,Meetz,France,Textiles and Fabrics,20,4
+SUP708,Jamia,Indonesia,Packaging Materials,17,1.2
+SUP709,Fivechat,Italy,Plastics and Polymers,17,4.7
+SUP710,Zazio,China,Wood and Timber,16,4.2
+SUP711,Rhynyx,China,Mechanical Components,18,1.1
+SUP712,Viva,United Kingdom,Paper and Pulp,24,3.4
+SUP713,Feedfish,Vietnam,Leather,11,4.8
+SUP714,Demizz,Malaysia,Plastics and Polymers,13,2.7
+SUP715,Janyx,Taiwan,Chemicals,17,3.9
+SUP716,Meeveo,India,Leather,5,3.1
+SUP717,Skinder,Germany,Metals and Alloys,18,3.7
+SUP718,Gigashots,China,Plastics and Polymers,8,1.2
+SUP719,Aivee,Vietnam,Electronic Components,19,3.7
+SUP720,Voonix,India,Chemicals,7,3.1
+SUP721,Meeveo,China,Packaging Materials,17,4.1
+SUP722,Gigaclub,Malaysia,Rubber Materials,10,1.2
+SUP723,Yakijo,China,Metals and Alloys,11,1.5
+SUP724,Blogspan,United Kingdom,Textiles and Fabrics,25,2.3
+SUP725,Ooba,France,Paper and Pulp,21,3.8
+SUP726,Kaymbo,South Korea,Packaging Materials,15,3.3
+SUP727,Npath,India,Electronic Components,4,3.5
+SUP728,Ntags,Turkey,Electronic Components,32,3.7
+SUP729,Blognation,Malaysia,Chemicals,7,2.2
+SUP730,Ntags,France,Electronic Components,17,1.2
+SUP731,Chatterbridge,Germany,Mechanical Components,27,4.1
+SUP732,Rhyzio,United States,Rubber Materials,30,3.6
+SUP733,Topicshots,Turkey,Textiles and Fabrics,18,1.8
+SUP734,Flipstorm,Germany,Electronic Components,24,4
+SUP735,Eazzy,South Korea,Mechanical Components,21,3.8
+SUP736,Gevee,South Korea,Paper and Pulp,23,2.4
+SUP737,Dynazzy,Italy,Textiles and Fabrics,24,3.7
+SUP738,Cogibox,United Kingdom,Textiles and Fabrics,29,3.3
+SUP739,Reallinks,Thailand,Metals and Alloys,16,4.3
+SUP740,Divanoodle,United States,Metals and Alloys,31,3.6
+SUP741,Yombu,Japan,Leather,15,3.4
+SUP742,Vipe,Malaysia,Chemicals,9,1
+SUP743,Oyoloo,China,Packaging Materials,17,2.2
+SUP744,Mudo,China,Food Ingredients,16,5
+SUP745,Trupe,France,Rubber Materials,27,4.6
+SUP746,Avavee,Vietnam,Mechanical Components,7,2.2
+SUP747,Quatz,Indonesia,Rubber Materials,7,4
+SUP748,Vitz,United States,Leather,35,2.2
+SUP749,Devpoint,Malaysia,Packaging Materials,20,5
+SUP750,Browsebug,China,Glass and Ceramics,8,4.5
+SUP751,Brainbox,Turkey,Food Ingredients,18,2.6
+SUP752,Meevee,United States,Mechanical Components,24,2.8
+SUP753,Lazzy,Indonesia,Chemicals,20,1.5
+SUP754,Jaxnation,France,Plastics and Polymers,26,4.3
+SUP755,Devpulse,Malaysia,Mechanical Components,8,3.7
+SUP756,Nlounge,Italy,Glass and Ceramics,27,4.3
+SUP757,Twitterbridge,Germany,Mechanical Components,29,3.4
+SUP758,Babbleopia,Japan,Paper and Pulp,13,1.3
+SUP759,Buzzbean,China,Chemicals,9,4.7
+SUP760,Photolist,South Korea,Rubber Materials,24,3.2
+SUP761,Brightbean,Taiwan,Textiles and Fabrics,13,3.4
+SUP762,Linklinks,United States,Textiles and Fabrics,45,2.4
+SUP763,Voonder,United States,Textiles and Fabrics,22,2.9
+SUP764,Latz,Thailand,Paper and Pulp,10,2.4
+SUP765,Gigazoom,France,Rubber Materials,26,4.6
+SUP766,Tekfly,Italy,Textiles and Fabrics,22,2.2
+SUP767,Eadel,Indonesia,Mechanical Components,12,4.9
+SUP768,Gigazoom,Taiwan,Chemicals,11,4.3
+SUP769,Edgeclub,Vietnam,Chemicals,12,1.8
+SUP770,Aibox,Turkey,Leather,28,3.1
+SUP771,Oba,China,Packaging Materials,8,4.9
+SUP772,Centidel,Turkey,Plastics and Polymers,25,4.7
+SUP773,Rhybox,China,Glass and Ceramics,9,1.8
+SUP774,Blogpad,Vietnam,Glass and Ceramics,7,4.5
+SUP775,Midel,Germany,Glass and Ceramics,24,3.8
+SUP776,Gabvine,Taiwan,Wood and Timber,15,4.8
+SUP777,Bluejam,Germany,Plastics and Polymers,31,1.3
+SUP778,Devify,United Kingdom,Food Ingredients,22,1.5
+SUP779,Rooxo,Taiwan,Packaging Materials,11,3.2
+SUP780,Dablist,United Kingdom,Mechanical Components,33,2.6
+SUP781,Aibox,Indonesia,Food Ingredients,19,4
+SUP782,Vidoo,Vietnam,Paper and Pulp,17,1
+SUP783,InnoZ,China,Electronic Components,15,1.3
+SUP784,Skalith,India,Metals and Alloys,6,2.4
+SUP785,Brightdog,Thailand,Chemicals,14,1.3
+SUP786,Photojam,Italy,Leather,17,1.9
+SUP787,Topicshots,Taiwan,Glass and Ceramics,12,2
+SUP788,Tazzy,South Korea,Mechanical Components,16,4.1
+SUP789,Bluejam,United States,Mechanical Components,25,4.4
+SUP790,Pixope,China,Leather,8,4.2
+SUP791,Jatri,Italy,Mechanical Components,26,3.7
+SUP792,Jabbersphere,India,Leather,3,4.6
+SUP793,Tazzy,Japan,Leather,12,1.6
+SUP794,Realbridge,Thailand,Leather,15,3.7
+SUP795,Buzzdog,France,Rubber Materials,28,3.5
+SUP796,Kimia,China,Metals and Alloys,15,4.6
+SUP797,Jabberstorm,Thailand,Leather,8,3.4
+SUP798,Flashdog,Indonesia,Plastics and Polymers,7,4.5
+SUP799,Youspan,Italy,Glass and Ceramics,17,4.8
+SUP800,Mynte,Taiwan,Chemicals,20,2.4
+SUP801,Trilith,Turkey,Metals and Alloys,28,3
+SUP802,Blognation,South Korea,Packaging Materials,10,4.6
+SUP803,Tazz,Indonesia,Metals and Alloys,18,3.6
+SUP804,Jabberbean,France,Chemicals,25,3.9
+SUP805,Brainlounge,Indonesia,Food Ingredients,21,4.9
+SUP806,Pixonyx,Taiwan,Food Ingredients,15,4
+SUP807,Skimia,United Kingdom,Plastics and Polymers,33,4
+SUP808,Twitterworks,Italy,Paper and Pulp,29,4
+SUP809,Latz,Taiwan,Metals and Alloys,19,2.5
+SUP810,Skivee,United States,Plastics and Polymers,38,2.2
+SUP811,Jazzy,China,Leather,15,3.6
+SUP812,Babbleblab,Taiwan,Mechanical Components,15,2
+SUP813,Babblestorm,Taiwan,Rubber Materials,14,2.6
+SUP814,Skalith,United States,Paper and Pulp,42,3.9
+SUP815,Voomm,Malaysia,Mechanical Components,19,4.7
+SUP816,Mycat,United States,Textiles and Fabrics,44,3.4
+SUP817,Thoughtbridge,Indonesia,Chemicals,16,3.5
+SUP818,Meeveo,Japan,Mechanical Components,15,4.3
+SUP819,Browsedrive,Vietnam,Chemicals,11,1.3
+SUP820,Yodel,United Kingdom,Glass and Ceramics,21,1.9
+SUP821,Trilia,Turkey,Chemicals,21,3.6
+SUP822,Trudoo,Turkey,Packaging Materials,15,1
+SUP823,Skimia,South Korea,Rubber Materials,25,4
+SUP824,Demivee,Italy,Paper and Pulp,23,1.9
+SUP825,Skipstorm,Italy,Chemicals,22,4.4
+SUP826,Bubblebox,France,Rubber Materials,31,3
+SUP827,Jabbertype,United Kingdom,Glass and Ceramics,19,2.7
+SUP828,Agimba,United States,Rubber Materials,38,1.2
+SUP829,Jaxbean,Italy,Glass and Ceramics,32,3
+SUP830,Brainsphere,United Kingdom,Wood and Timber,27,2.3
+SUP831,Lazz,Vietnam,Metals and Alloys,8,2.2
+SUP832,Yakitri,France,Rubber Materials,27,1
+SUP833,Tagfeed,Indonesia,Metals and Alloys,19,1.7
+SUP834,Aivee,United States,Wood and Timber,27,3.9
+SUP835,Fatz,Taiwan,Plastics and Polymers,11,3.3
+SUP836,Kwilith,Taiwan,Chemicals,22,3.1
+SUP837,Voomm,Malaysia,Packaging Materials,15,1.9
+SUP838,Babbleblab,Indonesia,Mechanical Components,19,3.4
+SUP839,Midel,United States,Electronic Components,24,3.7
+SUP840,Roomm,Malaysia,Packaging Materials,10,3.3
+SUP841,Ntag,Italy,Metals and Alloys,19,4.4
+SUP842,Eamia,Japan,Food Ingredients,25,1.2
+SUP843,Kayveo,Germany,Mechanical Components,16,1.6
+SUP844,Skiba,Malaysia,Chemicals,9,1.6
+SUP845,Ntags,Thailand,Plastics and Polymers,12,1.3
+SUP846,Fanoodle,South Korea,Electronic Components,17,1.4
+SUP847,Fivebridge,Taiwan,Mechanical Components,12,2.6
+SUP848,Meejo,Thailand,Plastics and Polymers,10,2
+SUP849,Zoomzone,China,Wood and Timber,7,1.2
+SUP850,Eazzy,India,Paper and Pulp,4,4.6
+SUP851,Ntag,Germany,Glass and Ceramics,22,2.2
+SUP852,Trilia,France,Glass and Ceramics,22,4.1
+SUP853,Topdrive,Turkey,Paper and Pulp,25,4.5
+SUP854,Muxo,Malaysia,Plastics and Polymers,21,2.2
+SUP855,Avamm,Vietnam,Paper and Pulp,11,4.5
+SUP856,Dynabox,United Kingdom,Metals and Alloys,21,1.6
+SUP857,Fivespan,Vietnam,Mechanical Components,8,3.4
+SUP858,Leenti,United States,Mechanical Components,45,1.1
+SUP859,Aibox,United Kingdom,Wood and Timber,33,4.2
+SUP860,Yombu,Japan,Rubber Materials,15,1
+SUP861,Youspan,Indonesia,Textiles and Fabrics,11,3.6
+SUP862,Yodo,South Korea,Chemicals,19,3
+SUP863,Layo,Turkey,Mechanical Components,23,4.6
+SUP864,Zoonder,South Korea,Plastics and Polymers,10,1
+SUP865,Flipopia,South Korea,Glass and Ceramics,25,3.7
+SUP866,Zoovu,Vietnam,Glass and Ceramics,13,3
+SUP867,Jayo,Japan,Paper and Pulp,20,3.8
+SUP868,Kwilith,India,Electronic Components,2,1.4
+SUP869,Youtags,Thailand,Leather,8,2.5
+SUP870,Dabjam,France,Glass and Ceramics,23,4
+SUP871,Linklinks,Vietnam,Food Ingredients,13,1.3
+SUP872,Browsezoom,Germany,Paper and Pulp,16,4.3
+SUP873,Divavu,India,Food Ingredients,6,2.2
+SUP874,Youspan,Italy,Paper and Pulp,31,4.7
+SUP875,Agivu,Turkey,Paper and Pulp,18,1.7
+SUP876,Yodoo,Germany,Textiles and Fabrics,31,2
+SUP877,Thoughtbeat,Germany,Plastics and Polymers,31,1.4
+SUP878,Youspan,Taiwan,Rubber Materials,14,1.4
+SUP879,Linkbridge,Indonesia,Electronic Components,15,1.2
+SUP880,Babbleblab,China,Wood and Timber,8,4.7
+SUP881,Meevee,Italy,Leather,32,1.5
+SUP882,Fivechat,France,Paper and Pulp,19,1.3
+SUP883,Fliptune,Indonesia,Packaging Materials,17,4.4
+SUP884,Aibox,Japan,Mechanical Components,20,4.7
+SUP885,Zoomlounge,China,Leather,12,4.6
+SUP886,Skaboo,Thailand,Mechanical Components,16,5
+SUP887,Gigaclub,United Kingdom,Mechanical Components,21,2.9
+SUP888,Browsedrive,Italy,Electronic Components,25,3.4
+SUP889,Camido,Japan,Chemicals,15,1.4
+SUP890,Tambee,Malaysia,Paper and Pulp,10,4.9
+SUP891,Quimm,United States,Mechanical Components,42,4
+SUP892,Geba,China,Mechanical Components,19,2.1
+SUP893,Dabjam,South Korea,Metals and Alloys,11,3.2
+SUP894,Meeveo,United States,Wood and Timber,38,1.3
+SUP895,Izio,Vietnam,Textiles and Fabrics,14,4
+SUP896,Livepath,United States,Packaging Materials,45,2.6
+SUP897,Brainbox,India,Wood and Timber,2,3.6
+SUP898,Vidoo,India,Plastics and Polymers,4,2.2
+SUP899,Blognation,Malaysia,Food Ingredients,10,3.1
+SUP900,Yacero,Taiwan,Wood and Timber,23,2.7
+SUP901,Ntags,Indonesia,Rubber Materials,12,1.4
+SUP902,Skidoo,Indonesia,Leather,20,2.2
+SUP903,Nlounge,Germany,Food Ingredients,34,2.3
+SUP904,Plambee,Japan,Textiles and Fabrics,13,2.1
+SUP905,Jabbersphere,China,Rubber Materials,21,3.2
+SUP906,Bubblebox,Thailand,Electronic Components,13,2.7
+SUP907,Muxo,United States,Rubber Materials,29,3.4
+SUP908,Yodo,Germany,Chemicals,25,2.9
+SUP909,Buzzbean,Germany,Metals and Alloys,31,3.6
+SUP910,Feedspan,Italy,Plastics and Polymers,22,1.4
+SUP911,Twinder,South Korea,Rubber Materials,25,3.6
+SUP912,Buzzshare,Indonesia,Metals and Alloys,20,3.1
+SUP913,Flashset,Vietnam,Paper and Pulp,9,2.5
+SUP914,Zoomcast,Indonesia,Glass and Ceramics,7,2.5
+SUP915,Eidel,Thailand,Metals and Alloys,9,2.3
+SUP916,Browseblab,United Kingdom,Glass and Ceramics,23,3.5
+SUP917,Yozio,China,Electronic Components,20,4.5
+SUP918,Lajo,Malaysia,Glass and Ceramics,19,2.2
+SUP919,Talane,China,Chemicals,18,1.7
+SUP920,Realpoint,Turkey,Wood and Timber,24,3.9
+SUP921,Photofeed,Turkey,Paper and Pulp,26,1.2
+SUP922,Linktype,Germany,Rubber Materials,18,2.9
+SUP923,Shufflester,Japan,Chemicals,15,3.4
+SUP924,Bubblemix,Indonesia,Leather,17,1.6
+SUP925,Wordware,Vietnam,Chemicals,11,4
+SUP926,Brainbox,France,Rubber Materials,32,2.1
+SUP927,Lazz,India,Packaging Materials,3,1.9
+SUP928,Browsebug,Malaysia,Food Ingredients,15,5
+SUP929,Skaboo,India,Paper and Pulp,7,2.7
+SUP930,Voomm,Germany,Packaging Materials,32,4.6
+SUP931,Skajo,Thailand,Rubber Materials,12,3.9
+SUP932,Fanoodle,India,Chemicals,2,2.4
+SUP933,Kanoodle,Vietnam,Mechanical Components,10,2.2
+SUP934,Jaxspan,South Korea,Metals and Alloys,20,3.1
+SUP935,Flashdog,Taiwan,Electronic Components,15,2.1
+SUP936,Brightdog,Germany,Rubber Materials,35,3.9
+SUP937,Voonder,China,Electronic Components,14,4.2
+SUP938,Meetz,Japan,Metals and Alloys,21,2.2
+SUP939,Zazio,Taiwan,Metals and Alloys,18,4.5
+SUP940,Mita,Germany,Leather,29,1.8
+SUP941,Vipe,South Korea,Food Ingredients,10,4.3
+SUP942,Skinte,South Korea,Wood and Timber,21,1.6
+SUP943,Quaxo,Thailand,Metals and Alloys,8,3.1
+SUP944,Yacero,Japan,Glass and Ceramics,16,1
+SUP945,Jaxnation,Taiwan,Paper and Pulp,22,3.5
+SUP946,Bluezoom,India,Packaging Materials,3,1.4
+SUP947,Edgeify,India,Mechanical Components,2,2.8
+SUP948,Twinder,Turkey,Wood and Timber,20,3.3
+SUP949,Divanoodle,Italy,Plastics and Polymers,19,1.2
+SUP950,Dabjam,India,Chemicals,4,4.6
+SUP951,Topicstorm,South Korea,Paper and Pulp,24,2.6
+SUP952,Eayo,United Kingdom,Rubber Materials,23,2.1
+SUP953,Photobug,Japan,Metals and Alloys,13,2.5
+SUP954,Wikivu,Indonesia,Leather,11,3
+SUP955,Trilia,South Korea,Glass and Ceramics,13,4.1
+SUP956,Divavu,India,Mechanical Components,7,1.2
+SUP957,Brainverse,Japan,Glass and Ceramics,15,1.3
+SUP958,Trudeo,United Kingdom,Rubber Materials,17,1
+SUP959,Avamm,China,Packaging Materials,12,1.5
+SUP960,Meembee,United Kingdom,Chemicals,30,3.9
+SUP961,Browsecat,United States,Food Ingredients,27,3.4
+SUP962,Oyoyo,South Korea,Glass and Ceramics,22,2.1
+SUP963,Twitterlist,Indonesia,Mechanical Components,19,2.6
+SUP964,Eimbee,India,Electronic Components,7,1.4
+SUP965,Skimia,South Korea,Chemicals,12,1.8
+SUP966,Feednation,Vietnam,Mechanical Components,18,4.8
+SUP967,Photofeed,Vietnam,Paper and Pulp,17,1.2
+SUP968,Buzzster,China,Plastics and Polymers,8,4.9
+SUP969,Layo,Japan,Leather,23,2.3
+SUP970,Skimia,China,Wood and Timber,14,2.7
+SUP971,Oodoo,China,Rubber Materials,21,4.3
+SUP972,Shufflester,United Kingdom,Mechanical Components,28,4.8
+SUP973,Skyvu,Taiwan,Metals and Alloys,16,1.1
+SUP974,Yakitri,Japan,Packaging Materials,23,1.9
+SUP975,Voomm,South Korea,Rubber Materials,15,4.2
+SUP976,Photojam,India,Rubber Materials,6,1.9
+SUP977,Edgeify,United Kingdom,Food Ingredients,22,4.3
+SUP978,Topicstorm,Germany,Plastics and Polymers,16,4.1
+SUP979,Wikibox,South Korea,Paper and Pulp,14,3.9
+SUP980,Zoomzone,Italy,Glass and Ceramics,33,2.6
+SUP981,Twimbo,India,Electronic Components,7,2.4
+SUP982,Meezzy,Germany,Metals and Alloys,28,3.6
+SUP983,Dabvine,Italy,Packaging Materials,23,4.8
+SUP984,Devshare,Taiwan,Leather,23,2
+SUP985,Trilith,Japan,Paper and Pulp,18,2.7
+SUP986,Linktype,United Kingdom,Glass and Ceramics,20,4.7
+SUP987,Gigazoom,Thailand,Leather,16,2.5
+SUP988,Dabshots,Thailand,Rubber Materials,20,3.6
+SUP989,Jabbertype,Japan,Wood and Timber,20,4.2
+SUP990,Eayo,Malaysia,Metals and Alloys,10,2.9
+SUP991,Topicware,South Korea,Food Ingredients,21,3.1
+SUP992,Riffpedia,Indonesia,Packaging Materials,17,4.2
+SUP993,Blogpad,Turkey,Leather,26,4.5
+SUP994,Voonyx,Thailand,Leather,15,3.3
+SUP995,Skaboo,Vietnam,Plastics and Polymers,20,1.7
+SUP996,Twitternation,United States,Rubber Materials,28,4.8
+SUP997,Omba,United States,Food Ingredients,22,1.4
+SUP998,Jaxspan,United Kingdom,Chemicals,23,2.2
+SUP999,Pixonyx,United States,Leather,31,4
+SUP1000,Skibox,Italy,Paper and Pulp,30,3.6
