@@ -1,0 +1,105 @@
+version: 2
+
+models:
+  - name: dim_products
+    description: "Product dimension with current stock status. One row per product."
+    columns:
+      - name: product_id
+        description: "Primary key."
+        data_tests: [unique, not_null]
+      - name: category
+        description: "Product category."
+        data_tests: [not_null]
+      - name: stock_status
+        description: "LOW_STOCK, OVERSTOCK or OK."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['LOW_STOCK', 'OVERSTOCK', 'OK']
+      - name: units_to_reorder
+        description: "Units needed to reach the maximum stock level (LOW_STOCK only)."
+
+  - name: dim_machines
+    description: "Machine dimension with utilization, downtime and maintenance alert. One row per machine."
+    columns:
+      - name: machine_id
+        description: "Primary key."
+        data_tests: [unique, not_null]
+      - name: production_line
+        description: "Production line."
+        data_tests: [not_null]
+      - name: utilization_pct
+        description: "Run hours / hours in the production window * 100."
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 100
+      - name: is_maintenance_overdue
+        description: "True if maintenance is overdue as of the as_of_date variable."
+        data_tests: [not_null]
+
+  - name: dim_suppliers
+    description: "Supplier dimension with delivery performance and rank. One row per supplier."
+    columns:
+      - name: supplier_id
+        description: "Primary key."
+        data_tests: [unique, not_null]
+      - name: supplier_rank
+        description: "1 = best supplier."
+        data_tests: [not_null]
+
+  - name: fct_production_orders
+    description: "One row per production order with efficiency, yield and defect metrics."
+    columns:
+      - name: production_order_id
+        description: "Primary key."
+        data_tests: [unique, not_null]
+      - name: product_id
+        description: "Foreign key to dim_products."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: product_id
+      - name: machine_id
+        description: "Foreign key to dim_machines."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_machines')
+                field: machine_id
+      - name: status
+        description: "Order status."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['COMPLETED', 'CANCELLED', 'IN_PROGRESS']
+
+  - name: fct_supplier_deliveries
+    description: "One row per supplier delivery with delay and defect measures."
+    columns:
+      - name: delivery_id
+        description: "Primary key."
+        data_tests: [unique, not_null]
+      - name: supplier_id
+        description: "Foreign key to dim_suppliers."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_suppliers')
+                field: supplier_id
+      - name: product_id
+        description: "Foreign key to dim_products."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: product_id
+      - name: is_on_time
+        description: "True when actual_date <= promised_date."
+        data_tests: [not_null]

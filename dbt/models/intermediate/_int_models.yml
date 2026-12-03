@@ -1,0 +1,74 @@
+version: 2
+
+models:
+  - name: int_production_efficiency
+    description: "One row per production order with efficiency %, yield % and defect rate. Metrics are null for non-COMPLETED orders."
+    columns:
+      - name: production_order_id
+        description: "Primary key."
+        data_tests:
+          - unique
+          - not_null
+      - name: efficiency_pct
+        description: "produced_quantity / planned_quantity * 100."
+      - name: yield_pct
+        description: "(produced - defective) / produced * 100."
+      - name: defect_rate_pct
+        description: "defective / produced * 100."
+
+  - name: int_machine_utilization
+    description: "One row per machine with run hours, downtime hours, utilization % and maintenance-overdue flag."
+    columns:
+      - name: machine_id
+        description: "Primary key."
+        data_tests:
+          - unique
+          - not_null
+      - name: run_hours
+        description: "Sum of (end - start - downtime) over COMPLETED orders, in hours."
+      - name: downtime_hours
+        description: "Sum of downtime over COMPLETED orders, in hours."
+      - name: utilization_pct
+        description: "run_hours / hours in the observed production window * 100."
+      - name: is_maintenance_overdue
+        description: "True when last_maintenance_date + interval is before the as_of_date variable."
+        data_tests:
+          - not_null
+
+  - name: int_stock_status
+    description: "One row per product with stock status and units to reorder."
+    columns:
+      - name: product_id
+        description: "Primary key."
+        data_tests:
+          - unique
+          - not_null
+      - name: stock_status
+        description: "LOW_STOCK, OVERSTOCK or OK."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['LOW_STOCK', 'OVERSTOCK', 'OK']
+      - name: units_to_reorder
+        description: "maximum_stock_level - stock_quantity for LOW_STOCK products, else 0."
+
+  - name: int_supplier_performance
+    description: "One row per supplier with on-time %, average delay, defect rate and rank (1 = best)."
+    columns:
+      - name: supplier_id
+        description: "Primary key."
+        data_tests:
+          - unique
+          - not_null
+      - name: on_time_delivery_pct
+        description: "On-time deliveries / total deliveries * 100."
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 100
+      - name: supplier_rank
+        description: "Rank by on-time % (desc), then defect rate (asc)."
+        data_tests:
+          - not_null
