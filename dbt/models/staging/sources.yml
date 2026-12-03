@@ -1,0 +1,33 @@
+version: 2
+
+sources:
+  - name: raw
+    description: "Original CSV data loaded as-is by SP_LOAD_RAW. All columns are VARCHAR."
+    database: MANUFACTURING360
+    schema: RAW
+    tables:
+      - name: products
+        description: "Product master and current stock levels."
+        columns:
+          - name: product_id
+            description: "Product identifier (business key)."
+      - name: machines
+        description: "Machine master with maintenance schedule."
+        columns:
+          - name: machine_id
+            description: "Machine identifier (business key)."
+      - name: suppliers
+        description: "Supplier master."
+        columns:
+          - name: supplier_id
+            description: "Supplier identifier (business key)."
+      - name: production_orders
+        description: "Production orders run on machines."
+        columns:
+          - name: production_order_id
+            description: "Production order identifier (business key)."
+      - name: supplier_deliveries
+        description: "Supplier deliveries of materials/products."
+        columns:
+          - name: delivery_id
+            description: "Delivery identifier (business key)."
