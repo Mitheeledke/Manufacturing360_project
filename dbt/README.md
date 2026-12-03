@@ -87,3 +87,18 @@ dbt docs serve --host 127.0.0.1 --port 8080     # then open http://127.0.0.1:808
 | `Schema 'SNAPSHOTS' does not exist` | Run snowflake/08 |
 | `Object 'RAW.PRODUCTS' does not exist` | Run snowflake/02 and 04 first |
 | A test fails | `dbt test --store-failures`, then query the failure table, or run the test SQL directly |
+
+
+cd "C:\Users\EMitheel\Desktop\MY Courses\Capstone project\Manufacturing360_project"
+.\.venv\Scripts\Activate.ps1
+Copy-Item dbt/profiles.yml.example dbt/profiles.yml
+
+$env:SNOWFLAKE_ACCOUNT  = "<orgname-accountname>"
+$env:SNOWFLAKE_USER     = "<your_username>"
+$env:SNOWFLAKE_PASSWORD = Read-Host "Snowflake password"
+$env:DBT_PROFILES_DIR   = (Resolve-Path ./dbt).Path
+
+cd dbt
+dbt deps
+dbt debug        # must end with "All checks passed!"
+dbt build        # models + tests + snapshots
