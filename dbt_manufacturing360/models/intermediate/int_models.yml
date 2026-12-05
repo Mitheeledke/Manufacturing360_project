@@ -1,0 +1,195 @@
+version: 2
+
+models:
+  - name: int_production_efficiency
+    description: "Order-level production KPIs. One row per production order."
+    columns:
+      - name: production_order_id
+        description: "Primary key of the production order."
+        data_tests:
+          - unique
+          - not_null
+      - name: product_id
+        description: "Product produced by the order."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_products')
+                field: product_id
+      - name: machine_id
+        description: "Machine that ran the order."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_machines')
+                field: machine_id
+      - name: status
+        description: "Standardized order status."
+      - name: start_time
+        description: "Order start timestamp."
+      - name: end_time
+        description: "Order end timestamp."
+      - name: planned_quantity
+        description: "Units planned."
+      - name: produced_quantity
+        description: "Units produced (good + defective)."
+      - name: defective_quantity
+        description: "Units produced that are defective."
+      - name: good_quantity
+        description: "produced_quantity - defective_quantity."
+      - name: efficiency_pct
+        description: "produced_quantity / planned_quantity * 100."
+        data_tests:
+          - not_null
+      - name: yield_pct
+        description: "(produced - defective) / produced * 100."
+      - name: defect_rate_pct
+        description: "defective_quantity / produced_quantity * 100."
+      - name: duration_hours
+        description: "Elapsed hours between start_time and end_time."
+        data_tests:
+          - not_null
+      - name: downtime_minutes
+        description: "Downtime during the order, in minutes."
+      - name: downtime_hours
+        description: "downtime_minutes / 60."
+
+  - name: int_machine_utilization
+    description: "Machine-level utilization and maintenance status. One row per machine."
+    columns:
+      - name: machine_id
+        description: "Primary key of the machine."
+        data_tests:
+          - unique
+          - not_null
+      - name: production_line
+        description: "Production line the machine belongs to."
+      - name: machine_type
+        description: "Machine type."
+      - name: status
+        description: "Standardized machine status."
+      - name: capacity_units_per_hour
+        description: "Rated capacity in units per hour."
+      - name: last_maintenance_date
+        description: "Date of the last maintenance."
+      - name: maintenance_interval_days
+        description: "Required days between maintenance events."
+      - name: next_maintenance_due_date
+        description: "last_maintenance_date + maintenance_interval_days."
+      - name: total_orders
+        description: "Number of production orders run on the machine."
+      - name: total_available_hours
+        description: "Sum of order durations (scheduled hours)."
+      - name: total_downtime_hours
+        description: "Sum of downtime hours, capped at each order's duration."
+      - name: total_run_hours
+        description: "total_available_hours - total_downtime_hours."
+      - name: utilization_pct
+        description: "total_run_hours / total_available_hours * 100. Null when the machine has no orders."
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 100
+      - name: is_maintenance_overdue
+        description: "True when next_maintenance_due_date is before the current date."
+        data_tests:
+          - not_null
+
+  - name: int_stock_status
+    description: "Product-level stock analytics. One row per product."
+    columns:
+      - name: product_id
+        description: "Primary key of the product."
+        data_tests:
+          - unique
+          - not_null
+      - name: product_name
+        description: "Product name."
+      - name: category
+        description: "Product category."
+      - name: unit_cost
+        description: "Unit cost."
+      - name: stock_quantity
+        description: "Units currently in stock."
+      - name: reorder_level
+        description: "Reorder trigger level."
+      - name: maximum_stock_level
+        description: "Maximum desired stock level."
+      - name: stock_status
+        description: "LOW_STOCK (stock <= reorder level), OVERSTOCK (stock > maximum level) or OK."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['LOW_STOCK', 'OVERSTOCK', 'OK']
+      - name: units_to_reorder
+        description: "Units needed to refill to maximum_stock_level for LOW_STOCK products; 0 otherwise."
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+      - name: stock_health_score
+        description: "0-100 score. OK = 100; LOW_STOCK 0-50; OVERSTOCK 50-100 decreasing with excess."
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 100
+      - name: stock_value
+        description: "stock_quantity * unit_cost."
+
+  - name: int_supplier_performance
+    description: "Supplier-level delivery performance. One row per supplier."
+    columns:
+      - name: supplier_id
+        description: "Primary key of the supplier."
+        data_tests:
+          - unique
+          - not_null
+      - name: supplier_name
+        description: "Supplier name."
+      - name: country
+        description: "Supplier country."
+      - name: material_category
+        description: "Material category supplied."
+      - name: contracted_lead_time_days
+        description: "Contracted lead time in days."
+      - name: rating
+        description: "Supplier rating (0-5)."
+      - name: total_deliveries
+        description: "Number of deliveries received from the supplier."
+      - name: on_time_deliveries
+        description: "Deliveries with actual_date <= promised_date."
+      - name: on_time_delivery_pct
+        description: "on_time_deliveries / total_deliveries * 100."
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+                max_value: 100
+      - name: avg_delay_days
+        description: "Average days late per delivery (early and on-time deliveries count as 0)."
+        data_tests:
+          - dbt_utils.accepted_range:
+              arguments:
+                min_value: 0
+      - name: total_received_quantity
+        description: "Units received across all deliveries."
+      - name: total_defective_quantity
+        description: "Defective units across all deliveries."
+      - name: supplier_defect_rate_pct
+        description: "total_defective_quantity / total_received_quantity * 100."
+      - name: performance_score
+        description: "Weighted score: 50% on-time, 30% quality, 20% punctuality (0-100)."
+      - name: supplier_performance_rank
+        description: "Dense rank by performance_score (1 = best)."
+      - name: supplier_performance_tier
+        description: "PREFERRED (score >= 90), STANDARD (>= 75), AT_RISK (< 75) or NO_DATA."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['PREFERRED', 'STANDARD', 'AT_RISK', 'NO_DATA']

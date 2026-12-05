@@ -35,7 +35,7 @@ FROM (SELECT $1, $2, $3, $4, $5, $6, $7, $8, $9, METADATA$FILENAME, CURRENT_TIME
       FROM @STG_MANUFACTURING360/batch1/)
 FILES = ('supplier_deliveries.csv') FILE_FORMAT = (FORMAT_NAME = FF_CSV) ON_ERROR = ABORT_STATEMENT;
 
--- ---------- Verify: expected 240 / 30 / 50 / 10011 / 3000 ----------
+-- ---------- Verify: expected 200 / 100 / 50 / 3000 / 1650 ----------
 SELECT 'PRODUCTS' AS tbl, COUNT(*) AS row_count FROM PRODUCTS
 UNION ALL SELECT 'MACHINES',            COUNT(*) FROM MACHINES
 UNION ALL SELECT 'SUPPLIERS',           COUNT(*) FROM SUPPLIERS

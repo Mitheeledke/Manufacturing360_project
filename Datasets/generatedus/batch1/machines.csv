@@ -1,0 +1,101 @@
+machine_id,production_line,type,capacity_units_per_hour,installation_date,last_maintenance_date,maintenance_interval_days,status
+M001,L09,Stamping Press,302,2016-06-01,2026-05-08,60,Operational
+M002,L09,Drilling Machine,157,2023-08-09,2026-06-19,90,Operational
+M003,L08,Welding Robot,33,2020-12-15,2026-06-16,30,Operational
+M004,L06,Assembly Machine,153,2015-02-11,2026-06-27,60,Under Maintenance
+M005,L02,CNC Milling Machine,59,2019-04-01,2026-06-02,90,Breakdown
+M006,L04,Stamping Press,232,2024-02-27,2026-03-04,180,Under Maintenance
+M007,L05,Stamping Press,380,2022-09-14,2026-06-10,30,Operational
+M008,L09,CNC Milling Machine,100,2024-11-29,2026-03-10,120,Operational
+M009,L02,Welding Robot,52,2019-04-12,2026-06-27,60,Operational
+M010,L03,Assembly Machine,197,2024-12-26,2026-06-07,30,Operational
+M011,L09,Inspection Station,168,2022-03-12,2026-06-25,90,Operational
+M012,L07,Inspection Station,167,2019-11-02,2026-05-17,120,Operational
+M013,L07,Assembly Machine,162,2024-04-01,2026-04-15,180,Operational
+M014,L06,Inspection Station,210,2018-07-04,2026-06-06,30,Breakdown
+M015,L06,Assembly Machine,192,2025-01-04,2026-06-25,30,Operational
+M016,L03,Inspection Station,233,2016-11-04,2026-05-13,90,Operational
+M017,L01,Assembly Machine,179,2015-02-27,2026-04-24,120,Operational
+M018,L08,Packaging Machine,368,2024-07-27,2026-06-25,30,Operational
+M019,L06,Welding Robot,64,2022-02-22,2026-06-12,30,Idle
+M020,L09,Packaging Machine,352,2023-11-05,2026-06-23,30,Operational
+M021,L03,Drilling Machine,110,2017-05-12,2026-06-20,30,Operational
+M022,L02,Inspection Station,252,2021-07-15,2026-04-03,120,Operational
+M023,L09,CNC Milling Machine,59,2021-12-28,2026-06-13,30,Operational
+M024,L02,Injection Molding Machine,241,2022-04-28,2026-05-20,60,Operational
+M025,L03,Assembly Machine,166,2015-12-14,2025-10-11,180,Idle
+M026,L05,Packaging Machine,308,2018-03-27,2026-03-15,180,Operational
+M027,L07,Injection Molding Machine,276,2024-09-23,2026-06-20,120,Operational
+M028,L06,Welding Robot,78,2021-03-31,2026-06-13,120,Operational
+M029,L01,Injection Molding Machine,257,2020-09-17,2026-03-11,120,Operational
+M030,L03,Inspection Station,247,2015-07-18,2026-03-02,180,Operational
+M031,L06,CNC Milling Machine,103,2018-09-13,2026-04-20,30,Idle
+M032,L05,Welding Robot,32,2020-11-28,2026-05-14,120,Operational
+M033,L09,Injection Molding Machine,256,2024-01-26,2026-01-06,180,Operational
+M034,L03,Packaging Machine,252,2019-10-17,2026-02-19,180,Operational
+M035,L09,Assembly Machine,161,2023-07-31,2026-04-12,90,Operational
+M036,L08,Injection Molding Machine,104,2021-04-09,2026-03-17,120,Operational
+M037,L01,Inspection Station,178,2017-04-24,2026-01-03,90,Operational
+M038,L04,CNC Milling Machine,64,2025-03-10,2026-06-01,180,Operational
+M039,L08,CNC Milling Machine,66,2019-02-10,2026-05-27,60,Operational
+M040,L06,Welding Robot,60,2023-03-31,2026-01-08,90,Breakdown
+M041,L04,Inspection Station,209,2019-02-12,2026-04-29,90,Breakdown
+M042,L07,Welding Robot,32,2022-03-05,2026-06-11,60,Breakdown
+M043,L09,Injection Molding Machine,169,2023-11-11,2026-01-02,180,Operational
+M044,L04,CNC Milling Machine,82,2017-05-10,2026-06-16,30,Operational
+M045,L08,Inspection Station,193,2021-10-19,2026-05-12,60,Operational
+M046,L01,Assembly Machine,125,2014-12-05,2026-03-09,120,Idle
+M047,L05,CNC Milling Machine,112,2018-08-23,2026-06-20,30,Operational
+M048,L03,Inspection Station,148,2021-09-10,2026-03-03,90,Operational
+M049,L10,Packaging Machine,369,2018-03-28,2026-02-07,60,Idle
+M050,L03,Inspection Station,121,2022-06-23,2026-05-29,90,Operational
+M051,L05,Welding Robot,72,2024-01-28,2026-06-26,60,Operational
+M052,L02,Injection Molding Machine,156,2022-12-11,2026-04-12,90,Breakdown
+M053,L08,Packaging Machine,343,2018-09-20,2026-05-17,60,Idle
+M054,L01,Packaging Machine,188,2023-07-23,2026-02-12,180,Operational
+M055,L09,Inspection Station,153,2019-08-24,2026-06-15,30,Operational
+M056,L05,CNC Milling Machine,49,2024-11-22,2026-05-23,60,Operational
+M057,L08,CNC Milling Machine,63,2016-10-11,2026-02-03,90,Operational
+M058,L08,Stamping Press,476,2023-11-29,2026-06-19,120,Operational
+M059,L04,CNC Milling Machine,99,2017-11-06,2026-06-20,30,Operational
+M060,L04,Drilling Machine,113,2018-07-04,2026-03-03,30,Under Maintenance
+M061,L10,CNC Milling Machine,91,2020-06-24,2026-04-21,60,Operational
+M062,L10,Welding Robot,79,2017-11-10,2026-01-27,180,Under Maintenance
+M063,L05,CNC Milling Machine,62,2018-05-19,2026-01-29,180,Operational
+M064,L09,Welding Robot,39,2022-01-14,2026-05-08,120,Operational
+M065,L08,CNC Milling Machine,93,2019-02-25,2026-03-16,180,Operational
+M066,L06,Drilling Machine,66,2022-05-23,2026-05-12,180,Operational
+M067,L09,Packaging Machine,372,2015-03-25,2026-06-03,120,Operational
+M068,L08,Packaging Machine,251,2015-02-20,2026-05-08,180,Operational
+M069,L06,Inspection Station,240,2016-11-10,2026-06-17,120,Under Maintenance
+M070,L03,CNC Milling Machine,114,2018-11-27,2026-04-20,90,Operational
+M071,L09,Welding Robot,76,2018-03-16,2026-04-28,90,Operational
+M072,L03,CNC Milling Machine,49,2014-10-20,2026-06-21,180,Under Maintenance
+M073,L03,CNC Milling Machine,98,2021-03-20,2026-05-28,60,Operational
+M074,L09,Stamping Press,471,2017-04-20,2026-05-24,30,Operational
+M075,L03,Drilling Machine,79,2022-09-12,2026-06-13,30,Operational
+M076,L07,Inspection Station,177,2022-01-14,2026-04-28,180,Operational
+M077,L07,Stamping Press,228,2018-04-05,2026-02-28,180,Operational
+M078,L02,CNC Milling Machine,112,2020-01-26,2026-06-16,60,Operational
+M079,L03,Welding Robot,67,2023-10-14,2026-06-23,30,Under Maintenance
+M080,L07,Welding Robot,77,2023-10-31,2026-03-25,120,Under Maintenance
+M081,L04,Drilling Machine,158,2018-07-08,2026-04-13,90,Breakdown
+M082,L08,Packaging Machine,390,2021-03-11,2026-04-20,90,Operational
+M083,L02,Drilling Machine,108,2017-06-02,2026-06-10,90,Under Maintenance
+M084,L08,Welding Robot,38,2024-06-03,2026-06-16,90,Operational
+M085,L02,Welding Robot,48,2020-10-05,2026-06-28,120,Operational
+M086,L03,Stamping Press,337,2022-01-09,2026-06-21,60,Operational
+M087,L06,Injection Molding Machine,226,2018-09-28,2026-02-05,60,Operational
+M088,L07,Welding Robot,57,2016-04-03,2026-05-18,120,Under Maintenance
+M089,L08,Welding Robot,50,2022-02-18,2026-06-04,60,Operational
+M090,L07,Welding Robot,42,2018-10-05,2026-06-11,30,Breakdown
+M091,L04,Inspection Station,137,2016-03-20,2026-04-02,90,Under Maintenance
+M092,L03,Stamping Press,429,2018-09-11,2026-06-20,120,Operational
+M093,L06,Drilling Machine,91,2018-01-10,2026-06-05,30,Operational
+M094,L06,Stamping Press,250,2022-07-02,2026-06-29,30,Operational
+M095,L08,Assembly Machine,203,2024-03-24,2026-06-26,90,Operational
+M096,L06,Inspection Station,243,2021-06-30,2026-05-27,60,Operational
+M097,L02,CNC Milling Machine,53,2017-10-22,2026-04-08,90,Under Maintenance
+M098,L07,Inspection Station,223,2018-05-04,2026-05-09,60,Operational
+M099,L10,Stamping Press,309,2023-02-04,2026-02-25,120,Operational
+M100,L06,Welding Robot,37,2022-06-17,2026-02-27,60,Operational

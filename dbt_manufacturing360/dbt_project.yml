@@ -1,0 +1,41 @@
+name: 'dbt_manufacturing360'
+version: '1.0.0'
+
+# Profile name must match the top-level key in profiles.yml
+profile: 'dbt_manufacturing360'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  dbt_manufacturing360:
+    staging:
+      +materialized: view
+      +schema: STAGING
+      +tags: ['staging']
+    intermediate:
+      +materialized: view
+      +schema: INTERMEDIATE
+      +tags: ['intermediate']
+    marts:
+      +materialized: table
+      +schema: MARTS
+      +tags: ['marts']
+
+snapshots:
+  dbt_manufacturing360:
+    +target_database: MANUFACTURING360
+    +target_schema: SNAPSHOTS
+    +tags: ['snapshots']
+
+seeds:
+  dbt_manufacturing360:
+    +schema: STAGING

@@ -1,0 +1,238 @@
+version: 2
+
+models:
+  - name: dim_products
+    description: "Product dimension enriched with stock status and aggregated production/defect metrics. One row per product."
+    columns:
+      - name: product_id
+        description: "Primary key."
+        data_tests:
+          - unique
+          - not_null
+      - name: product_name
+        description: "Product name."
+      - name: category
+        description: "Product category."
+      - name: unit_cost
+        description: "Unit cost."
+      - name: stock_quantity
+        description: "Units in stock."
+      - name: reorder_level
+        description: "Reorder trigger level."
+      - name: maximum_stock_level
+        description: "Maximum desired stock level."
+      - name: stock_status
+        description: "LOW_STOCK, OVERSTOCK or OK."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['LOW_STOCK', 'OVERSTOCK', 'OK']
+      - name: units_to_reorder
+        description: "Units to reorder to reach maximum stock level (LOW_STOCK only)."
+      - name: stock_health_score
+        description: "0-100 stock health score."
+      - name: stock_value
+        description: "stock_quantity * unit_cost."
+      - name: total_production_orders
+        description: "Number of production orders for the product."
+      - name: total_planned_quantity
+        description: "Total planned units."
+      - name: total_produced_quantity
+        description: "Total produced units."
+      - name: total_defective_quantity
+        description: "Total defective units."
+      - name: avg_efficiency_pct
+        description: "Total produced / total planned * 100."
+      - name: defect_rate_pct
+        description: "Total defective / total produced * 100."
+
+  - name: dim_machines
+    description: "Machine dimension enriched with utilization and maintenance status. One row per machine."
+    columns:
+      - name: machine_id
+        description: "Primary key."
+        data_tests:
+          - unique
+          - not_null
+      - name: production_line
+        description: "Production line."
+      - name: machine_type
+        description: "Machine type."
+      - name: status
+        description: "Operational status."
+      - name: capacity_units_per_hour
+        description: "Rated capacity in units per hour."
+      - name: last_maintenance_date
+        description: "Date of last maintenance."
+      - name: maintenance_interval_days
+        description: "Required days between maintenance."
+      - name: next_maintenance_due_date
+        description: "last_maintenance_date + maintenance_interval_days."
+      - name: total_orders
+        description: "Number of production orders run."
+      - name: total_available_hours
+        description: "Scheduled hours."
+      - name: total_run_hours
+        description: "Scheduled hours minus downtime."
+      - name: total_downtime_hours
+        description: "Downtime hours."
+      - name: utilization_pct
+        description: "total_run_hours / total_available_hours * 100."
+      - name: is_maintenance_overdue
+        description: "True when maintenance is past due."
+        data_tests:
+          - not_null
+      - name: maintenance_status
+        description: "Overdue, Due Soon (within 14 days) or Up To Date."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Overdue', 'Due Soon', 'Up To Date']
+
+  - name: dim_suppliers
+    description: "Supplier dimension enriched with ratings and delivery performance. One row per supplier."
+    columns:
+      - name: supplier_id
+        description: "Primary key."
+        data_tests:
+          - unique
+          - not_null
+      - name: supplier_name
+        description: "Supplier name."
+      - name: country
+        description: "Supplier country."
+      - name: material_category
+        description: "Material category supplied."
+      - name: contracted_lead_time_days
+        description: "Contracted lead time in days."
+      - name: rating
+        description: "Supplier rating."
+      - name: total_deliveries
+        description: "Number of deliveries."
+      - name: on_time_delivery_pct
+        description: "Percentage of deliveries on or before the promised date."
+      - name: avg_delay_days
+        description: "Average days late per delivery."
+      - name: supplier_defect_rate_pct
+        description: "Defective units / received units * 100."
+      - name: performance_score
+        description: "Weighted performance score (0-100)."
+      - name: supplier_performance_rank
+        description: "Dense rank by performance score (1 = best)."
+      - name: supplier_performance_tier
+        description: "PREFERRED, STANDARD, AT_RISK or NO_DATA."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['PREFERRED', 'STANDARD', 'AT_RISK', 'NO_DATA']
+
+  - name: fct_production_orders
+    description: "Production order fact. One row per production order."
+    columns:
+      - name: production_order_id
+        description: "Primary key."
+        data_tests:
+          - unique
+          - not_null
+      - name: product_id
+        description: "Foreign key to dim_products."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: product_id
+      - name: machine_id
+        description: "Foreign key to dim_machines."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_machines')
+                field: machine_id
+      - name: status
+        description: "Order status."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Completed', 'Partially Completed', 'Failed']
+      - name: start_time
+        description: "Order start timestamp."
+      - name: end_time
+        description: "Order end timestamp."
+      - name: start_date
+        description: "Date of start_time."
+      - name: planned_quantity
+        description: "Units planned."
+      - name: produced_quantity
+        description: "Units produced."
+      - name: defective_quantity
+        description: "Defective units."
+      - name: good_quantity
+        description: "Produced minus defective units."
+      - name: efficiency_pct
+        description: "Produced / planned * 100."
+      - name: yield_pct
+        description: "Good / produced * 100."
+      - name: defect_rate_pct
+        description: "Defective / produced * 100."
+      - name: duration_hours
+        description: "Order duration in hours."
+      - name: downtime_minutes
+        description: "Downtime in minutes."
+      - name: downtime_hours
+        description: "Downtime in hours."
+
+  - name: fct_supplier_deliveries
+    description: "Supplier delivery fact. One row per delivery."
+    columns:
+      - name: delivery_id
+        description: "Primary key."
+        data_tests:
+          - unique
+          - not_null
+      - name: supplier_id
+        description: "Foreign key to dim_suppliers."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_suppliers')
+                field: supplier_id
+      - name: product_id
+        description: "Foreign key to dim_products."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: product_id
+      - name: status
+        description: "Delivery status."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['On Time', 'Early', 'Delayed']
+      - name: promised_date
+        description: "Promised delivery date."
+      - name: actual_date
+        description: "Actual delivery date."
+      - name: ordered_quantity
+        description: "Units ordered."
+      - name: received_quantity
+        description: "Units received."
+      - name: defective_quantity
+        description: "Defective units received."
+      - name: fulfillment_pct
+        description: "Received / ordered * 100."
+      - name: defect_rate_pct
+        description: "Defective / received * 100."
+      - name: delay_days
+        description: "actual_date - promised_date in days (negative = early)."
+      - name: is_on_time
+        description: "True when actual_date <= promised_date."
+      - name: is_late
+        description: "True when actual_date > promised_date."
+      - name: is_early
+        description: "True when actual_date < promised_date."

@@ -1,0 +1,216 @@
+version: 2
+
+models:
+  - name: stg_products
+    description: "Cleaned products. One row per product_id (most recent _loaded_at wins)."
+    columns:
+      - name: product_id
+        description: "Primary key of the product (e.g. P0001)."
+        data_tests:
+          - unique
+          - not_null
+      - name: product_name
+        description: "Product name with trimmed/collapsed whitespace."
+        data_tests:
+          - not_null
+      - name: category
+        description: "Standardized product category (trimmed, title case)."
+        data_tests:
+          - not_null
+      - name: unit_cost
+        description: "Unit cost, DECIMAL(12,2)."
+        data_tests:
+          - not_null
+      - name: stock_quantity
+        description: "Current units in stock (integer)."
+        data_tests:
+          - not_null
+      - name: reorder_level
+        description: "Stock level at or below which a reorder is triggered (integer)."
+        data_tests:
+          - not_null
+      - name: maximum_stock_level
+        description: "Maximum desired stock level (integer)."
+        data_tests:
+          - not_null
+      - name: _source_file
+        description: "Source CSV file the winning record was loaded from."
+      - name: _loaded_at
+        description: "Timestamp the record was loaded into RAW."
+
+  - name: stg_machines
+    description: "Cleaned machines. One row per machine_id (most recent _loaded_at wins)."
+    columns:
+      - name: machine_id
+        description: "Primary key of the machine (e.g. M001)."
+        data_tests:
+          - unique
+          - not_null
+      - name: production_line
+        description: "Production line the machine belongs to (e.g. L09)."
+        data_tests:
+          - not_null
+      - name: machine_type
+        description: "Machine type (e.g. Stamping Press, CNC Milling Machine)."
+        data_tests:
+          - not_null
+      - name: capacity_units_per_hour
+        description: "Rated capacity in units per hour (integer)."
+        data_tests:
+          - not_null
+      - name: installation_date
+        description: "Date the machine was installed."
+        data_tests:
+          - not_null
+      - name: last_maintenance_date
+        description: "Date of the last maintenance."
+        data_tests:
+          - not_null
+      - name: maintenance_interval_days
+        description: "Required days between maintenance events (integer)."
+        data_tests:
+          - not_null
+      - name: status
+        description: "Standardized machine status."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Operational', 'Under Maintenance', 'Breakdown', 'Idle']
+      - name: _source_file
+        description: "Source CSV file the winning record was loaded from."
+      - name: _loaded_at
+        description: "Timestamp the record was loaded into RAW."
+
+  - name: stg_suppliers
+    description: "Cleaned suppliers. One row per supplier_id (most recent _loaded_at wins)."
+    columns:
+      - name: supplier_id
+        description: "Primary key of the supplier (e.g. SUP001)."
+        data_tests:
+          - unique
+          - not_null
+      - name: supplier_name
+        description: "Supplier name with trimmed/collapsed whitespace."
+        data_tests:
+          - not_null
+      - name: country
+        description: "Standardized supplier country (trimmed, title case)."
+        data_tests:
+          - not_null
+      - name: material_category
+        description: "Category of materials supplied."
+        data_tests:
+          - not_null
+      - name: contracted_lead_time_days
+        description: "Contracted delivery lead time in days (integer)."
+        data_tests:
+          - not_null
+      - name: rating
+        description: "Supplier rating, DECIMAL(3,2)."
+        data_tests:
+          - not_null
+      - name: _source_file
+        description: "Source CSV file the winning record was loaded from."
+      - name: _loaded_at
+        description: "Timestamp the record was loaded into RAW."
+
+  - name: stg_production_orders
+    description: "Cleaned production orders. One row per production_order_id (most recent _loaded_at wins)."
+    columns:
+      - name: production_order_id
+        description: "Primary key of the production order (e.g. PO00001)."
+        data_tests:
+          - unique
+          - not_null
+      - name: product_id
+        description: "Product being produced; references stg_products."
+        data_tests:
+          - not_null
+      - name: machine_id
+        description: "Machine used; references stg_machines."
+        data_tests:
+          - not_null
+      - name: planned_quantity
+        description: "Units planned (integer)."
+        data_tests:
+          - not_null
+      - name: produced_quantity
+        description: "Units actually produced (integer)."
+        data_tests:
+          - not_null
+      - name: defective_quantity
+        description: "Defective units produced (integer)."
+        data_tests:
+          - not_null
+      - name: start_time
+        description: "Production start (TIMESTAMP_NTZ)."
+        data_tests:
+          - not_null
+      - name: end_time
+        description: "Production end (TIMESTAMP_NTZ)."
+        data_tests:
+          - not_null
+      - name: downtime_minutes
+        description: "Minutes of machine downtime during the order (integer)."
+        data_tests:
+          - not_null
+      - name: status
+        description: "Standardized order status."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Completed', 'Partially Completed', 'Failed']
+      - name: _source_file
+        description: "Source CSV file the winning record was loaded from."
+      - name: _loaded_at
+        description: "Timestamp the record was loaded into RAW."
+
+  - name: stg_supplier_deliveries
+    description: "Cleaned supplier deliveries. One row per delivery_id (most recent _loaded_at wins)."
+    columns:
+      - name: delivery_id
+        description: "Primary key of the delivery (e.g. SD00001)."
+        data_tests:
+          - unique
+          - not_null
+      - name: supplier_id
+        description: "Supplier that made the delivery; references stg_suppliers."
+        data_tests:
+          - not_null
+      - name: product_id
+        description: "Product delivered; references stg_products."
+        data_tests:
+          - not_null
+      - name: ordered_quantity
+        description: "Units ordered (integer)."
+        data_tests:
+          - not_null
+      - name: received_quantity
+        description: "Units received (integer)."
+        data_tests:
+          - not_null
+      - name: defective_quantity
+        description: "Defective units received (integer)."
+        data_tests:
+          - not_null
+      - name: promised_date
+        description: "Promised delivery date."
+        data_tests:
+          - not_null
+      - name: actual_date
+        description: "Actual delivery date."
+        data_tests:
+          - not_null
+      - name: status
+        description: "Standardized delivery status."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['On Time', 'Early', 'Delayed']
+      - name: _source_file
+        description: "Source CSV file the winning record was loaded from."
+      - name: _loaded_at
+        description: "Timestamp the record was loaded into RAW."

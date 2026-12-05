@@ -1,0 +1,33 @@
+version: 2
+
+sources:
+  - name: raw
+    description: "Raw CSV data loaded as-is (all VARCHAR) into Snowflake by SP_LOAD_RAW()."
+    database: MANUFACTURING360
+    schema: RAW
+    tables:
+      - name: products
+        description: "Raw product master and inventory levels."
+        columns:
+          - name: product_id
+          - name: _loaded_at
+      - name: machines
+        description: "Raw machine master data."
+        columns:
+          - name: machine_id
+          - name: _loaded_at
+      - name: suppliers
+        description: "Raw supplier master data."
+        columns:
+          - name: supplier_id
+          - name: _loaded_at
+      - name: production_orders
+        description: "Raw production order transactions."
+        columns:
+          - name: production_order_id
+          - name: _loaded_at
+      - name: supplier_deliveries
+        description: "Raw supplier delivery transactions."
+        columns:
+          - name: delivery_id
+          - name: _loaded_at

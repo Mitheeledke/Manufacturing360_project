@@ -12,16 +12,16 @@ USE SCHEMA RAW;
 -- ---------------------------------------------------------------------
 -- A. TIME TRAVEL: simulate a bad update, then query / recover the old data
 -- ---------------------------------------------------------------------
-SELECT product_id, name, unit_cost FROM PRODUCTS WHERE product_id = 'P1';   -- original value
+SELECT product_id, name, unit_cost FROM PRODUCTS WHERE product_id = 'P0001';   -- original value
 
 -- "Accident": wrong unit cost written to the table
-UPDATE PRODUCTS SET unit_cost = '0.01' WHERE product_id = 'P1';
+UPDATE PRODUCTS SET unit_cost = '0.01' WHERE product_id = 'P0001';
 SET bad_query_id = LAST_QUERY_ID();
 
-SELECT product_id, unit_cost FROM PRODUCTS WHERE product_id = 'P1';         -- shows 0.01
+SELECT product_id, unit_cost FROM PRODUCTS WHERE product_id = 'P0001';         -- shows 0.01
 
 -- Time Travel: read the table as it was BEFORE the bad statement
-SELECT product_id, unit_cost FROM PRODUCTS BEFORE (STATEMENT => $bad_query_id) WHERE product_id = 'P1';
+SELECT product_id, unit_cost FROM PRODUCTS BEFORE (STATEMENT => $bad_query_id) WHERE product_id = 'P0001';
 
 -- Other ways to travel back (default retention is 1 day):
 -- SELECT COUNT(*) FROM PRODUCTS AT (OFFSET => -60*5);                          -- 5 minutes ago
@@ -30,10 +30,10 @@ SELECT product_id, unit_cost FROM PRODUCTS BEFORE (STATEMENT => $bad_query_id) W
 -- Recover the row from history
 UPDATE PRODUCTS p
    SET unit_cost = h.unit_cost
-  FROM (SELECT product_id, unit_cost FROM PRODUCTS BEFORE (STATEMENT => $bad_query_id)) h
- WHERE p.product_id = h.product_id AND p.product_id = 'P1';
+  FROM (SELECT product_id, _source_file, unit_cost FROM PRODUCTS BEFORE (STATEMENT => $bad_query_id)) h
+ WHERE p.product_id = h.product_id AND p._source_file = h._source_file AND p.product_id = 'P0001';
 
-SELECT product_id, unit_cost FROM PRODUCTS WHERE product_id = 'P1';         -- original again
+SELECT product_id, unit_cost FROM PRODUCTS WHERE product_id = 'P0001';         -- original again
 
 -- ---------------------------------------------------------------------
 -- B. ZERO-COPY CLONE: instant copy that shares storage until data changes
@@ -44,10 +44,10 @@ SELECT (SELECT COUNT(*) FROM PRODUCTS)       AS source_rows,
        (SELECT COUNT(*) FROM PRODUCTS_CLONE) AS clone_rows;
 
 -- Changing the clone does not touch the source
-UPDATE PRODUCTS_CLONE SET unit_cost = '999' WHERE product_id = 'P2';
-SELECT 'source' AS tbl, unit_cost FROM PRODUCTS       WHERE product_id = 'P2'
+UPDATE PRODUCTS_CLONE SET unit_cost = '999' WHERE product_id = 'P0002';
+SELECT 'source' AS tbl, unit_cost FROM PRODUCTS       WHERE product_id = 'P0002'
 UNION ALL
-SELECT 'clone',        unit_cost FROM PRODUCTS_CLONE WHERE product_id = 'P2';
+SELECT 'clone',        unit_cost FROM PRODUCTS_CLONE WHERE product_id = 'P0002';
 
 -- Clean up the demo object
 DROP TABLE IF EXISTS PRODUCTS_CLONE;

@@ -1,0 +1,18 @@
+dbt_manufacturing360:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT', 'dummy_account') }}"
+      user: "{{ env_var('SNOWFLAKE_USER', 'dummy_user') }}"
+      password: "{{ env_var('SNOWFLAKE_PASSWORD', 'dummy_password') }}"
+      role: ROLE_ENGINEER
+      warehouse: WH_MANUFACTURING360
+      database: MANUFACTURING360
+      schema: STAGING
+      threads: 4
+      client_session_keep_alive: false
+      query_tag: dbt_manufacturing360
+      connect_timeout: 30
+      retry_on_database_errors: true
+      retry_all: false

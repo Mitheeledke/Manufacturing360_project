@@ -1,26 +1,17 @@
-﻿# Secrets / credentials - never commit
-.env
-*.env
-profiles.yml
-.snowsql/
-*.pem
-*.p8
-
-# dbt artifacts
-target/
-dbt_packages/
-logs/
-
 # Python
-__pycache__/
-*.pyc
 .venv/
-venv/
+__pycache__/
+*.py[cod]
 
-# OS / editor
-.DS_Store
-Thumbs.db
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# dbt generated files
+dbt_manufacturing360/target/
+dbt_manufacturing360/dbt_packages/
+dbt_manufacturing360/logs/
+
+# IDE
 .vscode/
-
-# dbt local user id
-.user.yml

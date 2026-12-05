@@ -1,0 +1,201 @@
+product_id,name,category,unit_cost,stock_quantity,reorder_level,maximum_stock_level
+P0001,Purpose Capacitor Pack PO-104,Electronic Components,107.14,118,122,730
+P0002,Chair Washer Assortment LB-181,Industrial Fasteners,24.21,340,83,304
+P0003,Almost Brake Pad Set OG-013,Automotive Parts,93.79,215,76,229
+P0004,Play Shrink Wrap Roll TP-083,Packaging Materials,5.93,72,91,455
+P0005,Science Pipe Fitting CL-863,Plastic Goods,16.84,67,220,972
+P0006,Fall Work Glove Pack VR-026,Textile Products,7.93,599,110,469
+P0007,Clearly Steel Bracket FY-351,Metal Components,33.71,393,106,572
+P0008,Bill Heater Element QZ-559,Consumer Appliances,70.40,407,128,454
+P0009,Animal Syringe Pack YF-781,Medical Supplies,24.62,389,160,526
+P0010,Old Sealant Tube KM-495,Furniture Components,16.05,77,74,413
+P0011,Sea Hinge Set XS-103,Furniture Components,7.08,217,136,524
+P0012,Base Label Roll RD-316,Food Processing Supplies,39.32,155,68,264
+P0013,Prove Power Supply WN-525,Electronic Components,55.81,155,100,317
+P0014,Religious Washer Assortment OK-419,Industrial Fasteners,12.2,146,60,190
+P0015,None Brake Pad Set YR-327,Automotive Parts,18.21,57,165,616
+P0016,Wish Corrugated Box XX-835,Packaging Materials,10.30,787,169,793
+P0017,Arrive Plastic Tray ZR-305,Plastic Goods,6.14,92,81,307
+P0018,Attorney Safety Vest NP-395,Textile Products,13.12,106,38,115
+P0019,Money Steel Bracket QI-672,Metal Components,37.68,65,87,295
+P0020,Employee Blender Motor VL-884,Consumer Appliances,201.04,30,60,258
+P0021,Later Sterile Dressing Kit OI-965,Medical Supplies,51.6,505,189,625
+P0022,Mr Cleaning Solvent HJ-710,Chemical Products,29.81,359,174,631
+P0023,Product Table Leg Set EY-269,Furniture Components,18.11,596,236,743
+P0024,I Conveyor Belt Segment QJ-978,Food Processing Supplies,14.68,24,53,260
+P0025,Traditional Capacitor Pack WR-018,Electronic Components,71.39,169,129,604
+P0026,Specific Hex Bolt Set BK-514,Industrial Fasteners,9.34,181,130,439
+P0027,Long Piston Ring WL-048,Automotive Parts,70.17,139,46,186
+P0028,Movement Bubble Mailer MM-148,Packaging Materials,6.11,1307,224,1216
+P0029,Claim Bottle Cap Set XH-528,Plastic Goods,21.58,1196,221,1127
+P0030,Why Cotton Fabric Roll FB-095,Textile Products,32.68,375,229,1317
+P0031,Brother Spring Set DP-543,Metal Components,29.82,209,122,486
+P0032,Unit Fan Assembly UF-911,Consumer Appliances,112.85,360,193,1147
+P0033,Team Sterile Dressing Kit IQ-182,Medical Supplies,60.07,116,47,225
+P0034,May Cleaning Solvent HM-824,Chemical Products,24.98,881,226,1043
+P0035,Land Hinge Set TT-383,Furniture Components,15.88,414,190,1094
+P0036,Inside Conveyor Belt Segment CH-578,Food Processing Supplies,35.21,307,250,975
+P0037,End Relay Switch BL-315,Electronic Components,27.5,553,161,544
+P0038,Once Washer Assortment AE-393,Industrial Fasteners,13.83,570,160,880
+P0039,Second Piston Ring CV-031,Automotive Parts,26.64,391,175,868
+P0040,Avoid Pallet Strap QF-834,Packaging Materials,13.29,867,223,1271
+P0041,Difficult Storage Container KE-829,Plastic Goods,8.64,840,178,712
+P0042,Eight Safety Vest GG-763,Textile Products,18.84,67,26,81
+P0043,Reason Copper Coupling AD-656,Metal Components,49.21,204,69,355
+P0044,Treat Control Panel ZU-010,Consumer Appliances,63.37,13,21,119
+P0045,Group Syringe Pack MI-133,Furniture Components,47.52,1042,225,1321
+P0046,List Coating Resin RD-262,Chemical Products,16.75,378,237,797
+P0047,Enjoy Cabinet Handle Pack GD-178,Furniture Components,92.68,341,248,1073
+P0048,Reach Label Roll WP-801,Food Processing Supplies,13.45,290,134,762
+P0049,Compare Relay Switch NZ-677,Electronic Components,34.2,615,183,701
+P0050,Weight Anchor Screw Kit AY-026,Industrial Fasteners,9.73,191,93,344
+P0051,Evidence Piston Ring SU-746,Automotive Parts,52.31,178,59,302
+P0052,Step Pallet Strap MS-872,Packaging Materials,6.73,131,126,401
+P0053,Director Bottle Cap Set DV-098,Plastic Goods,34.57,256,198,605
+P0054,Former Woven Belt EG-009,Textile Products,13.13,1337,238,1350
+P0055,Wide Copper Coupling GF-820,Metal Components,95.79,961,174,990
+P0056,Today Fan Assembly ER-219,Consumer Appliances,153.08,256,106,530
+P0057,Training Surgical Glove Box KP-361,Medical Supplies,82.32,421,189,582
+P0058,Particular Coating Resin FA-909,Chemical Products,15.67,29,32,120
+P0059,Really Hinge Set UQ-998,Furniture Components,16.97,514,245,1013
+P0060,Democratic Seal Ring Kit ZI-534,Food Processing Supplies,23.8,121,24,125
+P0061,Remain Sensor Module WE-475,Electronic Components,34.91,814,186,580
+P0062,Act Anchor Screw Kit GE-799,Industrial Fasteners,8.53,114,191,638
+P0063,Note Gasket Kit IW-384,Automotive Parts,177.09,191,62,298
+P0064,Upon Corrugated Box SK-135,Packaging Materials,12.98,425,99,329
+P0065,Left Plastic Tray ZP-849,Plastic Goods,30.42,392,116,486
+P0066,Newspaper Work Glove Pack QG-084,Textile Products,24.84,760,217,847
+P0067,Wrong Steel Bracket GV-241,Metal Components,107.74,106,30,121
+P0068,On Fan Assembly MN-244,Consumer Appliances,58.36,154,145,480
+P0069,Series Test Tube Rack GF-534,Medical Supplies,47.96,133,207,945
+P0070,Enter Sealant Tube RC-016,Chemical Products,49.63,568,143,628
+P0071,About Caster Wheel Set KV-524,Furniture Components,4.71,722,232,1346
+P0072,Letter Seal Ring Kit AH-868,Food Processing Supplies,17.51,1026,176,880
+P0073,Bag Circuit Board XL-280,Electronic Components,44.68,187,144,523
+P0074,Old Rivet Pack CT-262,Industrial Fasteners,7.52,315,245,938
+P0075,His Wheel Bearing RP-053,Automotive Parts,150.00,345,214,796
+P0076,Reflect Pallet Strap AN-158,Packaging Materials,7.65,337,95,348
+P0077,So Molded Housing ZZ-232,Plastic Goods,10.08,412,141,657
+P0078,Cost Canvas Cover VV-602,Textile Products,17.43,314,98,367
+P0079,Stay Aluminium Plate KY-634,Metal Components,32.43,767,215,1090
+P0080,Science Heater Element EO-160,Consumer Appliances,214.96,900,170,1008
+P0081,Decision Face Mask Box YO-754,Medical Supplies,28.46,240,69,268
+P0082,Dog Adhesive Cartridge VR-036,Chemical Products,15.66,164,52,198
+P0083,Treatment Caster Wheel Set PG-145,Furniture Components,29.04,161,46,258
+P0084,Instead Conveyor Belt Segment HQ-850,Food Processing Supplies,28.63,27,67,395
+P0085,Could Relay Switch GM-940,Electronic Components,44.25,44,195,616
+P0086,Leader Threaded Rod MG-556,Industrial Fasteners,7.36,243,126,607
+P0087,Business Oil Filter QC-693,Automotive Parts,124.5,136,133,517
+P0088,Section Pallet Strap ZI-608,Food Processing Supplies,4.53,52,176,1034
+P0089,Right Molded Housing EQ-356,Plastic Goods,17.37,82,40,138
+P0090,Wife Woven Belt QH-595,Textile Products,19.82,48,94,291
+P0091,Service Spring Set QA-484,Metal Components,82.54,692,195,721
+P0092,General Kettle Base IM-648,Consumer Appliances,104.22,671,185,637
+P0093,Kitchen Surgical Glove Box KT-629,Medical Supplies,18.14,749,165,950
+P0094,Into Industrial Lubricant SN-804,Chemical Products,26.94,371,123,716
+P0095,Law Caster Wheel Set DC-995,Furniture Components,17.9,134,30,170
+P0096,Letter Label Roll YY-387,Food Processing Supplies,22.51,148,192,1057
+P0097,Simply Power Supply GQ-214,Electronic Components,55.09,135,30,158
+P0098,Property Threaded Rod WP-951,Industrial Fasteners,56.45,93,66,395
+P0099,Remember Gasket Kit JB-433,Automotive Parts,245.16,454,124,495
+P0100,Any Corrugated Box XE-379,Packaging Materials,12.65,142,197,883
+P0101,Lose Bottle Cap Set TS-693,Plastic Goods,27.27,191,136,443
+P0102,If Safety Vest JP-763,Textile Products,21.25,669,152,620
+P0103,Rise Machined Shaft OL-016,Metal Components,79.39,231,160,542
+P0104,Summer Control Panel JP-870,Consumer Appliances,156.02,354,60,235
+P0105,Whose Face Mask Box ZD-172,Medical Supplies,31.61,1585,235,1348
+P0106,Region Industrial Lubricant UW-889,Chemical Products,32.52,180,203,786
+P0107,Vote Cabinet Handle Pack BJ-798,Furniture Components,11.03,106,118,421
+P0108,Like Stainless Mixing Bowl QW-277,Food Processing Supplies,46.18,1078,222,1235
+P0109,End Power Supply OP-487,Electronic Components,148.37,56,168,1007
+P0110,Face Anchor Screw Kit PR-714,Industrial Fasteners,10.98,226,105,488
+P0111,Government Gasket Kit IJ-581,Automotive Parts,80.33,529,68,404
+P0112,During Bubble Mailer EA-623,Packaging Materials,4.58,494,125,391
+P0113,Involve Bottle Cap Set AD-587,Plastic Goods,11.22,398,230,1139
+P0114,Design Cotton Fabric Roll SB-669,Textile Products,18.74,635,236,1019
+P0115,Tough Machined Shaft AW-967,Metal Components,35.14,522,121,598
+P0116,Fire Fan Assembly VV-668,Consumer Appliances,103.22,495,203,1149
+P0117,Office Face Mask Box OR-937,Medical Supplies,145.21,362,78,408
+P0118,Least Industrial Lubricant VQ-706,Chemical Products,59.53,169,45,194
+P0119,Respond Drawer Slide Pair IN-627,Furniture Components,13.56,288,57,212
+P0120,None Label Roll KQ-069,Electronic Components,34.47,202,64,207
+P0121,Agreement Power Supply DL-162,Electronic Components,61.52,113,169,579
+P0122,Apply Rivet Pack ND-465,Industrial Fasteners,10.81,199,250,1353
+P0123,General Wheel Bearing WA-564,Automotive Parts,50.26,269,108,643
+P0124,Entire Pallet Strap VI-170,Packaging Materials,10.8,84,97,348
+P0125,Area Bottle Cap Set XP-531,Plastic Goods,8.69,45,111,524
+P0126,Amount Safety Vest BN-033,Textile Products,20.1,65,241,1218
+P0127,Claim Steel Bracket QH-327,Metal Components,81.58,465,225,912
+P0128,Organization Heater Element XX-374,Consumer Appliances,190.38,185,204,1081
+P0129,Computer Surgical Glove Box XK-991,Medical Supplies,109.31,729,185,576
+P0130,Foreign Industrial Lubricant TK-190,Chemical Products,31.79,150,43,246
+P0131,Research Cabinet Handle Pack EL-663,Furniture Components,13.06,736,158,889
+P0132,Rock Label Roll RM-314,Food Processing Supplies,30.06,128,62,233
+P0133,Support Relay Switch WI-190,Electronic Components,79.47,1155,242,971
+P0134,Later Washer Assortment PV-518,Industrial Fasteners,6.92,56,23,87
+P0135,Actually Gasket Kit BX-671,Automotive Parts,54.25,240,87,413
+P0136,Prove Foam Insert LU-726,Packaging Materials,5.93,122,26,126
+P0137,Nearly Plastic Tray XE-498,Plastic Goods,23.7,38,36,176
+P0138,Make Safety Vest UP-694,Textile Products,25.43,175,31,181
+P0139,Then Machined Shaft PW-147,Metal Components,39.02,194,157,534
+P0140,Majority Fan Assembly VB-996,Consumer Appliances,212.05,429,158,672
+P0141,Miss Test Tube Rack NW-527,Medical Supplies,77.82,124,177,747
+P0142,Subject Industrial Lubricant MS-454,Chemical Products,34.49,383,133,778
+P0143,Up Drawer Slide Pair HM-480,Furniture Components,34.55,573,250,1483
+P0144,Bed Seal Ring Kit JW-367,Food Processing Supplies,22.11,492,183,876
+P0145,Effect Circuit Board YB-777,Electronic Components,62.29,258,52,278
+P0146,Better Hex Bolt Set SP-436,Industrial Fasteners,22.64,174,170,620
+P0147,Follow Oil Filter JH-957,Automotive Parts,71.53,817,250,1196
+P0148,Guy Shrink Wrap Roll WS-685,Packaging Materials,10.67,580,241,741
+P0149,Long Molded Housing OH-444,Plastic Goods,16.21,34,87,274
+P0150,Set Woven Belt VI-351,Textile Products,20.52,225,171,568
+P0151,Sound Copper Coupling VE-233,Metal Components,115.83,296,137,675
+P0152,Factor Blender Motor SG-989,Consumer Appliances,120.73,417,202,1157
+P0153,There Syringe Pack XL-343,Medical Supplies,29.26,104,52,198
+P0154,Five Sealant Tube RC-082,Chemical Products,37.57,442,172,789
+P0155,Arm Caster Wheel Set OW-842,Furniture Components,19.9,327,199,665
+P0156,Military Label Roll SE-109,Food Processing Supplies,38.19,187,135,764
+P0157,Measure Sensor Module DQ-752,Electronic Components,71.79,149,206,676
+P0158,Yeah Rivet Pack ZF-711,Industrial Fasteners,10.57,163,141,451
+P0159,Back Brake Pad Set JZ-902,Automotive Parts,67.62,39,115,625
+P0160,Order Corrugated Box HJ-413,Packaging Materials,12.78,186,104,521
+P0161,South Plastic Tray YN-699,Plastic Goods,6.84,174,33,194
+P0162,Draw Safety Vest CT-867,Textile Products,16.27,217,74,256
+P0163,Trade Aluminium Plate KN-964,Metal Components,94.89,51,162,664
+P0164,As Kettle Base ON-913,Consumer Appliances,79.52,870,163,965
+P0165,Everything Face Mask Box LJ-123,Medical Supplies,46.64,553,175,1012
+P0166,Bad Cleaning Solvent CS-206,Chemical Products,16.06,366,215,844
+P0167,Phone Table Leg Set OS-740,Furniture Components,19.79,66,56,292
+P0168,Seat Packaging Film RO-471,Food Processing Supplies,42.40,534,127,553
+P0169,Window Sensor Module BH-493,Electronic Components,105.47,205,165,790
+P0170,Off Anchor Screw Kit JE-324,Industrial Fasteners,5.56,299,192,622
+P0171,As Gasket Kit VK-249,Automotive Parts,83.15,259,89,324
+P0172,Will Corrugated Box DS-471,Packaging Materials,6.89,181,193,971
+P0173,Fly Pipe Fitting IF-648,Plastic Goods,17.43,537,121,720
+P0174,Left Cotton Fabric Roll BV-190,Textile Products,58.17,173,94,374
+P0175,Future Machined Shaft FO-940,Packaging Materials,77.59,526,117,537
+P0176,Represent Kettle Base WR-990,Consumer Appliances,132.68,116,110,353
+P0177,Term Syringe Pack WW-490,Medical Supplies,31.63,454,39,217
+P0178,Continue Coating Resin RL-787,Chemical Products,34.78,336,126,487
+P0179,Pay Drawer Slide Pair EW-671,Furniture Components,36.65,1080,196,1128
+P0180,Issue Seal Ring Kit KV-551,Food Processing Supplies,44.33,424,170,714
+P0181,Its Relay Switch WJ-746,Electronic Components,15.26,66,39,176
+P0182,Although Threaded Rod QU-715,Industrial Fasteners,13.14,128,109,441
+P0183,Business Oil Filter QI-680,Automotive Parts,65.21,126,70,246
+P0184,Maintain Corrugated Box HX-603,Packaging Materials,7.45,685,214,1014
+P0185,Prevent Pipe Fitting NR-770,Plastic Goods,11.32,560,140,605
+P0186,Often Safety Vest SF-247,Textile Products,24.83,67,38,149
+P0187,Campaign Steel Bracket TK-093,Metal Components,132.41,787,149,618
+P0188,Foreign Kettle Base AF-808,Consumer Appliances,129.44,855,174,770
+P0189,Down Syringe Pack PJ-171,Medical Supplies,27.96,305,234,943
+P0190,Moment Sealant Tube AE-484,Chemical Products,34.45,722,201,866
+P0191,Marriage Caster Wheel Set JY-378,Furniture Components,18.42,454,115,661
+P0192,Cut Conveyor Belt Segment ER-982,Food Processing Supplies,31.04,102,181,894
+P0193,Spring Sensor Module RA-658,Electronic Components,23.02,1354,188,1107
+P0194,Fear Anchor Screw Kit QF-499,Industrial Fasteners,8.52,75,56,322
+P0195,Tree Gasket Kit EW-278,Automotive Parts,28.49,35,41,161
+P0196,Go Foam Insert DU-886,Packaging Materials,18.06,874,232,1355
+P0197,True Storage Container YO-339,Plastic Goods,18.64,242,112,342
+P0198,Total Work Glove Pack VE-605,Textile Products,39.6,190,216,963
+P0199,Season Aluminium Plate FC-662,Metal Components,39.41,742,221,730
+P0200,Card Kettle Base GC-895,Consumer Appliances,89.10,748,216,1048

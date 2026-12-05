@@ -76,13 +76,13 @@ BEGIN
 
       -- 3. Audit: one row per file loaded in this run
       INSERT INTO AUDIT_LOG (run_id, table_name, file_name, rows_loaded, rows_rejected, status, error_message)
-        SELECT :run_id, :full_name, file_name, row_count, row_parsed - row_count,
+        SELECT :run_id, :full_name, file_name, row_count, rows_parsed - row_count,
                CASE WHEN error_count = 0 AND UPPER(status) = 'LOADED' THEN 'SUCCESS'
                     WHEN row_count > 0 THEN 'PARTIAL'
                     ELSE 'FAILED' END,
                first_error_message
         FROM TABLE(MANUFACTURING360.INFORMATION_SCHEMA.COPY_HISTORY(
-               TABLE_NAME => :full_name, START_TIME => :run_start));
+               TABLE_NAME => :rec.tbl_name, START_TIME => :run_start));
 
       IF (SQLROWCOUNT = 0) THEN
         INSERT INTO AUDIT_LOG (run_id, table_name, rows_loaded, rows_rejected, status, error_message)

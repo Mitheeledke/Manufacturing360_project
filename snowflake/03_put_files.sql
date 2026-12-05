@@ -4,7 +4,7 @@
 -- Usage (PowerShell, from the project root):
 --   $env:SNOWSQL_PWD = Read-Host "Snowflake password"      # never hardcode it
 --   snowsql -a <account_identifier> -u <username> -r ROLE_ENGINEER `
---           -D data_dir="$((Resolve-Path Datasets/igenerated).Path -replace '\\','/')" `
+--           -D data_dir="$((Resolve-Path Datasets/generatedus).Path -replace '\\','/')" `
 --           -o variable_substitution=true -f snowflake/03_put_files.sql
 -- =====================================================================
 

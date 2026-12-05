@@ -1,0 +1,51 @@
+supplier_id,name,country,material_category,contracted_lead_time_days,rating
+SUP001,Fox Group,Brazil,Textiles and Fabrics,42,4.4
+SUP002,Bowen Group,India,Plastics and Polymers,14,4.1
+SUP003,"Booker, Jones and Harrington",Vietnam,Paper and Pulp,30,3.8
+SUP004,Morgan-Schwartz,Mexico,Electronic Components,38,3.8
+SUP005,"Miller, Murphy and Craig",Poland,Raw Metals,25,4.9
+SUP006,"James, Stewart and Higgins",United States,Rubber and Seals,35,4.5
+SUP007,Brennan-Johnson,Japan,Machinery Parts,34,3.8
+SUP008,Young Ltd,India,Raw Metals,20,2.1
+SUP009,Bright-Francis,Vietnam,Machinery Parts,38,4.3
+SUP010,Good-Hodges,Vietnam,Chemicals,37,4.7
+SUP011,"Brennan, Wallace and Benson",Vietnam,Paper and Pulp,9,4.6
+SUP012,Williams Inc,Poland,Raw Metals,31,2.1
+SUP013,Howard-Jordan,Poland,Plastics and Polymers,18,3.8
+SUP014,Schmidt PLC,Poland,Paper and Pulp,13,4.4
+SUP015,"Sparks, Jackson and Miller",Brazil,Chemicals,37,3.9
+SUP016,Harvey-Allen,Japan,Textiles and Fabrics,39,3.9
+SUP017,"Thomas, Murray and King",Mexico,Plastics and Polymers,11,4.9
+SUP018,Estrada-Nolan,Indonesia,Electronic Components,11,3.9
+SUP019,Santana-Byrd,South Korea,Paper and Pulp,34,3.7
+SUP020,Jones LLC,United States,Plastics and Polymers,43,4.7
+SUP021,"Evans, Hayden and Vaughn",South Korea,Chemicals,32,4.9
+SUP022,Bruce-Gonzalez,South Korea,Plastics and Polymers,32,4.5
+SUP023,Castaneda-Rodriguez,Brazil,Paper and Pulp,16,3.0
+SUP024,Armstrong-Andrews,United States,Textiles and Fabrics,24,4.3
+SUP025,"Phillips, Spence and Barrett",South Korea,Raw Metals,5,3.6
+SUP026,Smith-Grimes,China,Electronic Components,31,4.2
+SUP027,"Beltran, Lozano and Mcgee",Indonesia,Electronic Components,44,4.0
+SUP028,Parsons-Hall,China,Chemicals,19,3.6
+SUP029,Robinson-Lee,China,Textiles and Fabrics,17,4.1
+SUP030,Byrd-Le,India,Plastics and Polymers,11,2.5
+SUP031,"Becker, Taylor and Davis",China,Chemicals,10,5.0
+SUP032,"Lucas, Parker and Alexander",China,Paper and Pulp,8,4.6
+SUP033,"Diaz, Anderson and Browning",Turkey,Electronic Components,27,4.7
+SUP034,Burgess-Thompson,Indonesia,Electronic Components,7,4.3
+SUP035,Buchanan LLC,Germany,Packaging Materials,43,4.6
+SUP036,"Shaw, Nelson and Martin",Germany,Packaging Materials,8,4.8
+SUP037,Coffey-Phillips,Japan,Chemicals,30,4.0
+SUP038,Brock-Mcdonald,China,Rubber and Seals,41,4.4
+SUP039,Taylor and Sons,Japan,Textiles and Fabrics,16,4.3
+SUP040,"Ramsey, Whitney and Coffey",India,Raw Metals,18,2.4
+SUP041,"Diaz, Gibbs and Smith",Vietnam,Rubber and Seals,3,5.0
+SUP042,"Martinez, Richardson and Curry",Poland,Paper and Pulp,26,4.3
+SUP043,Richards-Carson,Indonesia,Plastics and Polymers,4,4.4
+SUP044,Rodriguez-Hall,United Kingdom,Paper and Pulp,35,3.9
+SUP045,Harvey PLC,United States,Paper and Pulp,8,4.5
+SUP046,Herman-Walker,China,Plastics and Polymers,35,4.9
+SUP047,Reid Group,United States,Plastics and Polymers,22,4.5
+SUP048,"Turner, Ortiz and Taylor",China,Plastics and Polymers,30,3.7
+SUP049,Torres Group,Mexico,Electronic Components,10,3.5
+SUP050,Davis PLC,Germany,Chemicals,36,4.3

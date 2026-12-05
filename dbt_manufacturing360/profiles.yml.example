@@ -1,0 +1,23 @@
+# Copy this file to profiles.yml (git-ignored) or to ~/.dbt/profiles.yml.
+# All credentials are read from environment variables - never hardcode secrets.
+# See .env.example for the variables to set.
+dbt_manufacturing360:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"   # e.g. xy12345.eu-west-1
+      user: "{{ env_var('SNOWFLAKE_USER') }}"
+      password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
+      # For SSO instead of a password, remove `password` and uncomment:
+      # authenticator: externalbrowser
+      role: ROLE_ENGINEER
+      warehouse: WH_MANUFACTURING360
+      database: MANUFACTURING360
+      schema: STAGING          # default schema; models override via +schema in dbt_project.yml
+      threads: 4
+      client_session_keep_alive: false
+      query_tag: dbt_manufacturing360
+      connect_timeout: 30
+      retry_on_database_errors: true
+      retry_all: false
