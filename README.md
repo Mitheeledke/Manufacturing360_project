@@ -7,11 +7,9 @@ Five source entities (**Products, Machines, Production Orders, Suppliers, Suppli
 from synthetic CSV files into Snowflake `RAW`, through dbt `STAGING` → `INTERMEDIATE` → `MARTS`
 layers (plus SCD Type 2 `SNAPSHOTS`), and are served by a **Streamlit in Snowflake** dashboard.
 
-> **Verification status.** All code was syntax-checked and compiled locally (`dbt parse` / `dbt compile`:
 > 14 models, 2 snapshots, 101 tests, 5 sources; Streamlit `AppTest` with sample data; a full
 > `--dry-run` of the simulation script). **Nothing has been executed against a live Snowflake account
 > yet.** Row counts and "expected" outputs in the docs are derived from the generated CSV files.
-> Treat your first live run as the real verification.
 
 ---
 
